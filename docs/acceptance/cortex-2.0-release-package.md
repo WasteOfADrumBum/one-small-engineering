@@ -1,6 +1,6 @@
 # Cortex 2.0: release package
 
-Prepared 2026-11-12 by Claude Code for Joshua Small's review; refreshed 2026-11-22 to match main at 42c8c7a, after Finances moved to reading the P&L sheet. Status: **prepared, not attested**. Nothing here is verified until Joshua Small signs off on the PR that refreshes this page. AI assistants never record approval on their own.
+Prepared 2026-11-12 by Claude Code for Joshua Small's review; refreshed 2026-11-22 to match main at 42c8c7a, after Finances moved to reading the P&L sheet. Status: **signed off by Joshua Small on 2026-12-02** ([comment on #295](https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246)), with the approve-and-Undo check and its audit-log line still open because no morning briefing exists yet. AI assistants never record approval on their own.
 
 Joshua Small picked "Cortex 2.0 prep" on 2026-11-12 (project chat). This follows [the Cortex 1.0 closeout](cortex-1.0-closeout.md): Joshua Small, the assigned human verifier, reviews the linked evidence, does the checks listed below, and records one attestation. Builder evidence keeps its provenance; no test is represented as newly run.
 
