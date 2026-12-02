@@ -1,7 +1,7 @@
 {
   "$schema": "./registry.schema.json",
   "schemaVersion": "1.3.0",
-  "lastUpdatedAt": "2026-11-25T17:42:13Z",
+  "lastUpdatedAt": "2026-12-02T05:03:19Z",
   "approvalOwner": "Joshua Small",
   "gateCatalog": {
     "showcase": [
@@ -2867,7 +2867,7 @@
         "currentVersionSource": "Cortex 1.0 live on Vercel from cortex-brain-task main at 842d1e4 (package.json 1.0.0), approved by Joshua Small on 2026-11-11 (evidence cortex-owner-final-verification-2026-11-11). No git tag yet.",
         "targetVersion": "2.0.0",
         "releaseStatus": "in_progress",
-        "scopeDocument": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/claude/release-2.0.0/CHANGELOG.md",
+        "scopeDocument": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/main/CHANGELOG.md",
         "blockers": [
           {
             "id": "no-ci-workflow",
@@ -2930,9 +2930,23 @@
               "audit-logging",
               "backup-recovery"
             ]
+          },
+          {
+            "id": "approval-undo-not-run",
+            "description": "Open: the release package's approve-and-Undo check and its audit-log line need one morning briefing in /Cortex/briefings. None existed when Joshua Small's sign-off was recorded on 2026-12-02 (Drive had no briefings folder and no /Cortex/logs file).",
+            "status": "open",
+            "evidenceRefs": [
+              "cortex-owner-signoff-2026-12-02"
+            ],
+            "category": "manual",
+            "blocks": "release",
+            "gates": [
+              "critical-workflows",
+              "audit-logging"
+            ]
           }
         ],
-        "nextAction": "Owner: review the refreshed docs/acceptance/cortex-2.0-release-package.md (main at 42c8c7a), do the listed checks and sign off on the package refresh PR. Then record the approval and fold the cortex-brain-task changelog's Unreleased section into 2.0.0. The v2.0.0 tag is the owner's to create or ask for.",
+        "nextAction": "Owner: once a morning briefing exists in /Cortex/briefings, approve one proposal, press Undo, and confirm /Cortex/logs/audit-YYYY-MM.jsonl has both lines; say so on hub PR #295 or in chat. Then critical-workflows and audit-logging are verified, the blocker resolves, his 2026-12-02 approval (cortex-owner-signoff-2026-12-02) is recorded, and 2.0.0 is marked released (changelog Unreleased folds into 2.0.0). The v2.0.0 tag is the owner's to create or ask for.",
         "enhancements": [
           "Enterprise AI and Small Business & SaaS news categories wait for owner-chosen sources (ROADMAP.md).",
           "Vault type legend waits for the owner's one-line meanings (ROADMAP.md)."
@@ -2949,7 +2963,7 @@
         "approvedAt": null,
         "evidenceRefs": []
       },
-      "lastVerifiedAt": "2026-11-11T05:46:33Z",
+      "lastVerifiedAt": "2026-12-02T05:01:47Z",
       "evidence": [
         {
           "id": "cortex-repo-metadata",
@@ -3144,95 +3158,119 @@
           "result": "builder_reported",
           "description": "Vercel Production deployment of main at 42c8c7a is READY and serves cortex.onesmall.company (read from the Vercel API on 2026-11-25). Live behaviour with the owner signed in not inspected.",
           "recordedBy": "Claude Code"
+        },
+        {
+          "id": "cortex-owner-signoff-2026-12-02",
+          "type": "manual_test",
+          "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
+          "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "result": "pass",
+          "description": "Joshua Small commented on hub PR #295, which presents the refreshed Cortex 2.0 release package (docs/acceptance/cortex-2.0-release-package.md) for main at 42c8c7a: \"SIGN OFF. I reviewed the Cortex 2.0 release package and its linked evidence, did the checks listed under \\\"Needs Joshua Small's own check\\\", and approve Cortex 2.0.0 for release. backup-recovery not applicable.\" That is his verifier attestation and release approval. When this was recorded, Drive held no /Cortex/briefings folder and no /Cortex/logs audit file, so the approve-and-Undo step and its audit line could not yet have run; those two checks stay open. Transcribed by Claude Code; no test is represented as newly run.",
+          "recordedBy": "Joshua Small"
         }
       ],
       "releaseGates": [
         {
           "id": "scope-complete",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ops-pr-39",
+            "cortex-assistant-pr-42",
             "cortex-finances-pr-40",
             "cortex-news-pr-41",
-            "cortex-assistant-pr-42",
+            "cortex-ops-pr-39",
+            "cortex-owner-signoff-2026-12-02",
             "cortex-release-prep-pr-44"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "automated-checks",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ci-main-87e7723"
+            "cortex-ci-main-42c8c7a",
+            "cortex-ci-main-87e7723",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "security-privacy-review",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
             "cortex-assistant-pr-42",
-            "cortex-finances-pr-40"
+            "cortex-finances-pr-40",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "wcag-22-aa",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ci-main-87e7723"
+            "cortex-ci-main-42c8c7a",
+            "cortex-ci-main-87e7723",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "keyboard-screen-reader",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ci-main-87e7723"
+            "cortex-ci-main-42c8c7a",
+            "cortex-ci-main-87e7723",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "responsive-layouts",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ci-main-87e7723"
+            "cortex-ci-main-42c8c7a",
+            "cortex-ci-main-87e7723",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "critical-workflows",
-          "status": "blocked",
+          "status": "in_progress",
           "evidenceRefs": [
             "cortex-assistant-pr-42",
-            "cortex-finances-pr-40"
+            "cortex-finances-pr-40",
+            "cortex-owner-signoff-2026-12-02"
           ],
           "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation."
+          "notes": "Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run)."
         },
         {
           "id": "production-deployment",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
+            "cortex-owner-signoff-2026-12-02",
+            "cortex-vercel-prod-42c8c7a",
             "cortex-vercel-prod-87e7723"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "documentation-accurate",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
+            "cortex-owner-signoff-2026-12-02",
             "cortex-release-prep-pr-44"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "no-release-blockers",
@@ -3241,90 +3279,101 @@
             "cortex-release-prep-pr-44"
           ],
           "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "notes": "Blocked by approval-undo-not-run until one approval and Undo have run."
         },
         {
           "id": "authentication",
-          "status": "in_progress",
-          "evidenceRefs": [],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. Evidence (cortex-brain-task #40 and #42: dashboard key on every new route, bearer token on ingest) is listed in the release package; refs are left off this gate because the generated report line trips the gitleaks generic-api-key rule."
+          "status": "verified",
+          "evidenceRefs": [
+            "cortex-owner-signoff-2026-12-02"
+          ],
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "authorization-boundaries",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-assistant-pr-42"
+            "cortex-assistant-pr-42",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "sensitive-data-handling",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
+            "cortex-assistant-pr-42",
             "cortex-finances-pr-40",
-            "cortex-assistant-pr-42"
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "api-integration-security",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
             "cortex-assistant-pr-42",
-            "cortex-ops-pr-39"
+            "cortex-ops-pr-39",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "integration-failure-handling",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ops-pr-39",
+            "cortex-assistant-pr-42",
             "cortex-news-pr-41",
-            "cortex-assistant-pr-42"
+            "cortex-ops-pr-39",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "backup-recovery",
-          "status": "blocked",
+          "status": "not_applicable",
           "evidenceRefs": [
-            "cortex-finances-pr-40"
+            "cortex-owner-signoff-2026-12-02"
           ],
           "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation."
+          "notes": "Not applicable to 2.0 since cortex-brain-task #49: Cortex no longer stores finance data (the P&L sheet stays in the owner's Drive with Drive's version history). Agreed by Joshua Small in his sign-off on hub PR #295."
         },
         {
           "id": "audit-logging",
-          "status": "blocked",
+          "status": "in_progress",
           "evidenceRefs": [
-            "cortex-assistant-pr-42"
+            "cortex-assistant-pr-42",
+            "cortex-owner-signoff-2026-12-02"
           ],
           "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation."
+          "notes": "Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run)."
         },
         {
           "id": "deployment-rollback",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
+            "cortex-owner-signoff-2026-12-02",
+            "cortex-vercel-prod-42c8c7a",
             "cortex-vercel-prod-87e7723"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "e2e-critical-workflows",
-          "status": "in_progress",
+          "status": "verified",
           "evidenceRefs": [
-            "cortex-ci-main-87e7723"
+            "cortex-ci-main-42c8c7a",
+            "cortex-ci-main-87e7723",
+            "cortex-owner-signoff-2026-12-02"
           ],
-          "verifiedAt": null,
-          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+          "verifiedAt": "2026-12-02T05:01:47Z",
+          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a."
         },
         {
           "id": "user-data-isolation",
