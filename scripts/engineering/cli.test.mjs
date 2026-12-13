@@ -6,7 +6,8 @@ import { tmpdir } from 'node:os'
 import { fileURLToPath } from 'node:url'
 import { main, parseArgs, UsageError } from './cli.mjs'
 import { prepareOne, executeRefusals, executeProposal, proposalDigest, selectForPrepare, branchFor } from './prepare.mjs'
-import { liveEv as ev, fixtureRegistry, realRegistry, policy, fakeRunner, SHA, SHA2, LIVE } from '../../fixtures/verify/helpers.mjs'
+import { liveEv as ev, fixtureRegistry, realRegistry, policy, dodText, fakeRunner, SHA, SHA2, LIVE } from '../../fixtures/verify/helpers.mjs'
+import { assessRegistry } from '../release/engine.mjs'
 import { digestOf } from '../verify/evidence.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
@@ -48,8 +49,9 @@ test('observe run without network is idempotent: same inputs, same state and rep
   assert.equal(await main(['report', '--check'], { ...c, root: dir, env: LOCAL, now: NOW }), 0, 'an observe run is reproducible offline from what it saved')
   const d = JSON.parse(first[0][1])
   assert.equal(d.overview.activeProjects, 8)
-  const verified = realRegistry().projects.filter(p => p.tier !== 'legacy')
-    .flatMap(p => p.releaseGates).filter(g => g.status === 'verified').length
+  // The engine's count at the same date: evidence older than the stale window no longer counts as verified.
+  const verified = assessRegistry(realRegistry(), { dodText: dodText(), asOf: new Date(T) }).projects
+    .filter(p => p.tier !== 'legacy').reduce((n, p) => n + p.derived.readiness.verifiedGates, 0)
   assert.equal(d.overview.verificationCoverage.verified, verified, 'offline observation preserves recorded owner verification without inventing new passes')
   assert.equal(d.projects.length, 8)
   assert.ok(d.queue.every((i, n) => i.rank === n + 1))
