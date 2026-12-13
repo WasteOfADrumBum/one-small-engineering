@@ -1,6 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { verificationAssessment, applyVerifications, GATE_STATES, registryEvidenceId } from './overlay.mjs'
+import { assessRegistry } from '../release/engine.mjs'
 import { liveEv as ev, liveVerification as verification, fixtureRegistry, realRegistry, policy, schema, dodText, SHA, SHA2, LIVE } from '../../fixtures/verify/helpers.mjs'
 
 const AS_OF = new Date(LIVE.asOf)
@@ -117,9 +118,10 @@ test('empty ledgers preserve recorded registry verification without inventing ad
   const ids = r.projects.filter(p => p.tier !== 'legacy').map(p => p.id)
   const a = verificationAssessment({ registry: r, schema: sch, dodText: dod, asOf: AS_OF, policy: pol, ledgers: new Map(ids.map(i => [i, []])), verifications: new Map(ids.map(i => [i, []])), targets: new Map() })
   assert.equal(a.projects.length, 8)
+  // Compare with the engine's view at the same date: evidence older than the stale window no longer counts as verified.
+  const base = assessRegistry(r, { dodText: dod, asOf: AS_OF })
   for (const p of a.projects) {
-    const source = r.projects.find(x => x.id === p.id)
-    const verified = source.releaseGates.filter(g => g.status === 'verified').length
+    const verified = base.projects.find(x => x.id === p.id).derived.readiness.verifiedGates
     assert.equal(p.readiness.verifiedGates, verified, p.id)
     assert.equal(p.gateStates.independently_verified, verified, p.id)
     if (verified === 0) assert.equal(p.releaseEligible, false, p.id)
