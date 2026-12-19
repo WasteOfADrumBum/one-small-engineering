@@ -1,6 +1,6 @@
 # Registry sync setup (owner steps)
 
-No new credentials are needed for the seven public projects: the workflow's own `GITHUB_TOKEN` can read public repositories and write to this one. Only private One Small AI Workforce needs a read-only reader credential (step 5). Nothing below is done by an AI tool. Day-to-day operation: [operations.md](operations.md).
+No new credentials are needed for public projects (all eight are public since AI Workforce was made public on 2026-11-10): the workflow's own `GITHUB_TOKEN` can read public repositories and write to this one. A private project is read with the sync App's read-only token (step 5); no personal access token is used. Nothing below is done by an AI tool. Day-to-day operation: [operations.md](operations.md).
 
 Activation is staged with one repository variable, `SYNC_STAGE` (unset = A): **A** read-only, **B** draft PRs on manual runs, **C** the six-hour schedule with writes. Details and the checks for each stage: [operations.md](operations.md#activation-stages).
 
@@ -76,16 +76,19 @@ Two sync PRs back to back: when Auto-merge merges the first, the second is stale
 
 ModsPack stays in observe mode, with no files added, until you say its PR #3 testing is complete. Observe mode already tracks it fully: head, PRs, CI, tags, releases and `package.json` are read without anything in its repository.
 
-## 5. Later: private projects (One Small AI Workforce)
+<a id="private-projects"></a>
+## 5. Private projects: the sync App's read-only token
 
-The job token cannot read a private repository other than this one. When AI Workforce is onboarded, add one **read-only** credential, after reviewing it:
+The job token cannot read a private repository other than this one. Since 2026-12-19 the read jobs (Registry sync collect, Change watch, Engineering orchestrator observe, Project state) mint a **read-only** installation token of the sync App from step 3a (`permission-contents: read`, `permission-pull-requests: read`, scoped to exactly the registry projects whose `visibility` is not `public` as listed by `scripts/sync/private-repos.mjs`, main only, revoked when the job ends) and use it as the reader for private projects. No token is minted while every project is public, and no personal access token is needed. Every project is public today, so nothing more is needed now. If a project goes private:
 
-- Preferred: a GitHub App with Metadata, Contents, Pull requests and Actions set to **Read-only** (nothing else), installed only on the private project repositories, no webhook. Mint its token in the collect job and pass it as `READER_TOKEN` (one step added to `registry-sync.yml`).
-- Simpler: a fine-grained personal access token, read-only for those repositories, 90-day expiry, stored as the secret `SYNC_READER_TOKEN` (already wired into the collect job).
+1. [github.com/settings/installations](https://github.com/settings/installations) → **One Small Registry Sync** → Configure → **Repository access** → add that repository → Save.
+2. Only if its CI results should be monitored: [the App's settings](https://github.com/settings/apps) → Permissions → Repository → **Actions: Read-only** and **Checks: Read-only**, then accept the new permissions on the installation page. (The token step asks only for contents and pull requests; the extra read permissions come with the installation.)
+3. Set the project's `visibility` to `private` in the registry (a manual PR; the validator requires it to match what sync observes).
+4. Run Registry sync by hand; the project should collect instead of reporting `needs-reader-token`.
 
-Until then a private project reports `needs-reader-token` in the status issue. Once the credential exists, pin the repository id with `GITHUB_TOKEN=<reader token> npm run onboard -- one-small-ai-workforce` in a hub PR (its `repositoryId` is `null` until then, and collection refuses with `identity-unpinned`).
+If the token cannot be minted (App not configured, key rotated), the jobs continue with the job token: public projects are unaffected and a private one reports `needs-reader-token` / not readable, never empty.
 
-Status 2026-10-30: done. `SYNC_READER_TOKEN` is set and AI Workforce's repository id is pinned (`1417207069`); sync and the orchestrator both read it. A 401 later means the token expired: rotate it.
+History: from 2026-10-30 to 2026-12-19 a fine-grained personal access token in the secret `SYNC_READER_TOKEN` did this; AI Workforce's repository id was pinned with it (`1417207069`). No workflow reads that secret any more; delete it (Settings → Secrets and variables → Actions → `SYNC_READER_TOKEN` → Remove) and revoke the token at [github.com/settings/personal-access-tokens](https://github.com/settings/personal-access-tokens).
 
 ## Optional hardening
 

@@ -137,11 +137,31 @@ jobs:
         with:
           name: engineering-execute-${{ github.run_id }}-${{ github.run_attempt }}
           path: .
+      # Read-only installation token of the sync GitHub App; it replaced the SYNC_READER_TOKEN
+      # personal access token (docs/sync-setup.md#private-projects). Minted only on main, only when
+      # the registry lists a non-public project, for exactly those repositories, with read
+      # permissions only; masked and revoked when the job ends. If it cannot be minted the job goes
+      # on with the job token, and a private project reports needs-reader-token / not readable.
+      - id: private
+        name: Private projects to read
+        run: node scripts/sync/private-repos.mjs >> "$GITHUB_OUTPUT"
+      - id: reader
+        name: Sync App read-only token
+        if: github.ref == 'refs/heads/main' && vars.SYNC_APP_CLIENT_ID != '' && steps.private.outputs.repos != ''
+        continue-on-error: true
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        with:
+          client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ steps.private.outputs.repos }}
+          permission-contents: read
+          permission-pull-requests: read
       - name: Observe all projects (read-only)
         env:
           GITHUB_TOKEN: ${{ github.token }}
           # Schedule and manual dispatch only (no pull_request trigger), so the reader is never given to PR code.
-          SYNC_READER_TOKEN: ${{ secrets.SYNC_READER_TOKEN }}
+          READER_TOKEN: ${{ steps.reader.outputs.token }}
           ENGINEERING_PROJECT: ${{ inputs.project }}
         run: |
           set -euo pipefail
