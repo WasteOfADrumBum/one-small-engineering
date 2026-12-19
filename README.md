@@ -130,7 +130,7 @@ npm run sync:preview  # read-only: what registry sync would propose right now (n
 npm run sync:pilot    # read-only ModsPack pilot: seven checks against live GitHub
 npm run readiness     # release readiness for every project, from the registry alone
 npm run release:reports -- --as-of <UTC time>  # dashboard, per-project readiness and release prep (reports/)
-npm run release:check   # are the committed reports current?
+npm run release:check   # are the committed reports current? (refreshed weekly by reports-refresh.yml)
 npm run engineering:check   # observe all projects: sync, collect, verify, evaluate, prioritize (read-only on GitHub)
 npm run engineering:report -- --check   # are the committed engineering reports current? (offline)
 npm run engineering:prepare  # candidate fixes as local proposal files; writes nothing to GitHub

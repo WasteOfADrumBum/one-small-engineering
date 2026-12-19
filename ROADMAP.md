@@ -32,7 +32,9 @@ The owner resumed ModsPack 2.0.0 release closure on 2026-11-04; hub roadmap item
 - **Acceptance criteria:** the six criteria in the handoff kit pass from the CLI; transcript reviewed; branch deleted.
 - **Dependencies:** owner runs Codex CLI with a scoped token.
 
-### E3. Committed evidence ledgers refreshed from workflow artifacts (P2)
+### E3. Committed evidence ledgers refreshed from workflow artifacts (P2): workflow added 2026-12-19
+
+- **Done:** `reports-refresh.yml` opens a weekly PR (branch `reports/refresh`) with the ledgers from the newest scheduled orchestrator artifact and every report regenerated on main, limited to `REFRESH_PATHS` ([docs](docs/release-readiness.md#weekly-refresh)). **Open:** auto-merge for that branch, in a separate PR that needs the owner's review.
 
 - **Purpose:** `verification/evidence/*.json`, `verification/runs/latest.json` and `engineering/state.json` on main are snapshots from 2026-10-28 (the last one recorded a local run whose token was rejected). Scheduled runs are current but keep their results in 30-day artifacts and job summaries.
 - **Scope:** a scheduled, read-only job that opens a single PR refreshing the ledgers and reports from the latest orchestrator artifact, eligible for the existing auto-merge only if the field-ownership and path rules are extended in a reviewed PR.
