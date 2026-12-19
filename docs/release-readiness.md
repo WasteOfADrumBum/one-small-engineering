@@ -125,6 +125,16 @@ Declare them in the dependent project's `dependencies` (schema 1.3.0); nothing i
 | "does not match its recorded sha256" | A changelog snapshot was edited. Re-copy it from the pinned commit and update the hash |
 | Snapshot dates look old | Registry sync refreshes snapshots and CI evidence once stage B or C is on ([operations.md](operations.md)); the readiness tooling never fetches anything itself |
 
+<a id="weekly-refresh"></a>
+## Weekly refresh
+
+[`reports-refresh.yml`](../.github/workflows/reports-refresh.yml) runs every Monday at 06:37 UTC (and on demand) so the committed reports and ledgers are never more than a week old (roadmap E3):
+
+1. **build** (read-only, no secret) restores `engineering/state.json`, `verification/evidence/` and `verification/runs/` from the newest successful scheduled orchestrator run's artifact, regenerates `reports/verification/`, `reports/engineering/` and the release reports on the current `main`, checks them (`engineering:report --check`, `release:check`), runs `npm run check`, and refuses any change outside `REFRESH_PATHS` in [`scripts/ci/refresh.mjs`](../scripts/ci/refresh.mjs) (generated reports and those three ledgers; never the registry, policies, workflows or code).
+2. **publish** (main only, needs the sync GitHub App) applies that change to the same `main` commit, re-checks the paths, force-pushes it as one commit to `reports/refresh` with the App's installation token and opens one PR if none is open. It never merges.
+
+Auto-merge only takes `sync/*` PRs, so a refresh PR waits for a person until the auto-merge policy is extended for `reports/refresh` in a PR the owner reviews. The released projects' readiness reads 0% once their gate evidence is older than the 30-day staleness window; that is the engine's rule, and a refresh makes it visible rather than causing it.
+
 ## Operating with minimal effort
 
 - Let registry sync keep snapshots and CI evidence current (stage C). It never changes gates, blockers, approval, the candidate or dependencies.

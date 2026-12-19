@@ -1,0 +1,171 @@
+name: Refresh reports
+
+# Weekly refresh of generated files (docs/release-readiness.md#weekly-refresh, roadmap E3).
+#   build    read-only, no secret: restores engineering/state.json and the verification ledgers
+#            from the newest successful scheduled orchestrator run's artifact, regenerates the
+#            verification, engineering and release reports on the current main, checks them, runs
+#            npm run check, and refuses any change outside scripts/ci/refresh.mjs REFRESH_PATHS.
+#   publish  main only: commits that change on top of the same main commit and pushes it to the
+#            reports/refresh branch with the sync GitHub App's installation token (so the PR's
+#            Validate registry run starts without an "Approve and run" tap), then opens one PR if
+#            none is open. Nothing is merged here; a person merges the PR (auto-merge only takes
+#            sync/* PRs unless sync/automerge.json is extended in a reviewed PR).
+# Without the App (vars.SYNC_APP_CLIENT_ID unset) publish is skipped and the refreshed files stay
+# in the build artifact for 14 days.
+on:
+  schedule:
+    - cron: '37 6 * * 1'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: reports-refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read   # list orchestrator runs and download their artifact
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+      as-of: ${{ steps.asof.outputs.as-of }}
+      ledger-run: ${{ steps.restore.outputs.run-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+      - id: asof
+        name: Pick the report time
+        run: echo "as-of=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+      - id: restore
+        name: Restore ledgers from the newest scheduled orchestrator run (E3)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          run_id=$(gh run list --repo "$REPO" --workflow engineering.yml --branch main --event schedule --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -z "$run_id" ]; then
+            echo "::warning::no successful scheduled orchestrator run on main; ledgers stay as committed"
+            exit 0
+          fi
+          name=$(gh api "repos/$REPO/actions/runs/$run_id/artifacts" --jq '[.artifacts[] | select(.expired == false and (.name | test("^engineering-[0-9]+-[0-9]+$")))][0].name // empty')
+          if [ -z "$name" ]; then
+            echo "::warning::orchestrator run $run_id has no unexpired engineering artifact; ledgers stay as committed"
+            exit 0
+          fi
+          gh run download "$run_id" --repo "$REPO" --name "$name" --dir "$RUNNER_TEMP/orchestrator"
+          node scripts/ci/refresh.mjs restore "$RUNNER_TEMP/orchestrator"
+          echo "run-id=$run_id" >> "$GITHUB_OUTPUT"
+      - name: Regenerate reports on this main
+        env:
+          AS_OF: ${{ steps.asof.outputs.as-of }}
+        run: |
+          set -euo pipefail
+          node scripts/verify/cli.mjs report
+          node scripts/engineering/cli.mjs report
+          node scripts/engineering/cli.mjs report --check
+          node scripts/release/cli.mjs reports --as-of "$AS_OF"
+          node scripts/release/cli.mjs check
+      - name: Registry and test suite
+        run: npm run check
+      - id: diff
+        name: Only refresh paths changed
+        run: |
+          set -euo pipefail
+          node scripts/ci/refresh.mjs paths > "$RUNNER_TEMP/changed.txt"
+          if [ -s "$RUNNER_TEMP/changed.txt" ]; then
+            git add -A
+            git diff --cached --binary > "$RUNNER_TEMP/refresh.patch"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing to refresh." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: steps.diff.outputs.changed == 'true'
+        with:
+          name: reports-refresh-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/refresh.patch
+            ${{ runner.temp }}/changed.txt
+          retention-days: 14
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: needs.build.outputs.changed == 'true' && github.ref == 'refs/heads/main' && vars.SYNC_APP_CLIENT_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read   # checkout only; the push and the PR use the App token below
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: reports-refresh-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/refresh
+      - name: Apply the refresh and re-check its paths
+        env:
+          PATCH: ${{ runner.temp }}/refresh/refresh.patch
+          AS_OF: ${{ needs.build.outputs.as-of }}
+          LEDGER_RUN: ${{ needs.build.outputs.ledger-run }}
+        run: |
+          set -euo pipefail
+          git apply --index "$PATCH"
+          node scripts/ci/refresh.mjs paths > /dev/null
+          git -c user.name="One Small Reports Refresh" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit --quiet -m "reports: weekly refresh as of $AS_OF" -m "Ledgers from orchestrator run ${LEDGER_RUN:-none (kept as committed)}; reports regenerated on this main."
+      # v3.3.0, the same pinned action Registry sync uses; scoped to this repository, masked,
+      # revoked when the job ends.
+      - id: app-token
+        name: Sync App installation token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        with:
+          client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Push reports/refresh and open its PR
+        env:
+          APP_TOKEN: ${{ steps.app-token.outputs.token }}
+          REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          AS_OF: ${{ needs.build.outputs.as-of }}
+          LEDGER_RUN: ${{ needs.build.outputs.ledger-run }}
+          CHANGED: ${{ runner.temp }}/refresh/changed.txt
+        run: |
+          set -euo pipefail
+          auth=$(printf 'x-access-token:%s' "$APP_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          # The branch belongs to this workflow; each refresh replaces it with one commit on main.
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
+            push --force "https://github.com/$REPO.git" HEAD:refs/heads/reports/refresh
+          open=$(GH_TOKEN="$APP_TOKEN" gh api "repos/$REPO/pulls?state=open&base=main&head=$OWNER:reports/refresh" --jq 'length')
+          if [ "$open" != "0" ]; then
+            echo "reports/refresh updated; its open PR now shows this refresh." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          {
+            echo "Weekly refresh of generated files as of $AS_OF (workflow Refresh reports)."
+            echo
+            echo "- Ledgers: engineering/state.json, verification/evidence/ and verification/runs/ from orchestrator run ${LEDGER_RUN:-none (kept as committed)}."
+            echo "- Reports: verification, engineering and release reports regenerated on main and checked (report --check, release:check), then npm run check."
+            echo "- Only scripts/ci/refresh.mjs REFRESH_PATHS may change; the registry cannot."
+            echo
+            echo "$(wc -l < "$CHANGED") file(s) changed."
+          } > "$RUNNER_TEMP/body.md"
+          GH_TOKEN="$APP_TOKEN" gh api "repos/$REPO/pulls" -f title="reports: weekly refresh as of $AS_OF" \
+            -f head=reports/refresh -f base=main -F body=@"$RUNNER_TEMP/body.md" --jq '"opened #\(.number)"' >> "$GITHUB_STEP_SUMMARY"

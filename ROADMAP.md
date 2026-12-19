@@ -32,7 +32,9 @@ The owner resumed ModsPack 2.0.0 release closure on 2026-11-04; hub roadmap item
 - **Acceptance criteria:** the six criteria in the handoff kit pass from the CLI; transcript reviewed; branch deleted.
 - **Dependencies:** owner runs Codex CLI with a scoped token.
 
-### E3. Committed evidence ledgers refreshed from workflow artifacts (P2)
+### E3. Committed evidence ledgers refreshed from workflow artifacts (P2): workflow added 2026-12-19
+
+- **Done:** `reports-refresh.yml` opens a weekly PR (branch `reports/refresh`) with the ledgers from the newest scheduled orchestrator artifact and every report regenerated on main, limited to `REFRESH_PATHS` ([docs](docs/release-readiness.md#weekly-refresh)). **Open:** auto-merge for that branch, in a separate PR that needs the owner's review.
 
 - **Purpose:** `verification/evidence/*.json`, `verification/runs/latest.json` and `engineering/state.json` on main are snapshots from 2026-10-28 (the last one recorded a local run whose token was rejected). Scheduled runs are current but keep their results in 30-day artifacts and job summaries.
 - **Scope:** a scheduled, read-only job that opens a single PR refreshing the ledgers and reports from the latest orchestrator artifact, eligible for the existing auto-merge only if the field-ownership and path rules are extended in a reviewed PR.
@@ -81,6 +83,7 @@ The owner resumed ModsPack 2.0.0 release closure on 2026-11-04; hub roadmap item
 ### E9. Checkpoint contract check in project CI (P2): done 2026-11-12
 
 - **Done:** a `Checkpoint contract` workflow in all six project repositories (Photo #45, Portfolio #45, UI #48, Studio #33, Cortex #43, ModsPack #14) validates `.engineering/state.json` with this repository's validator at a pinned commit, without a hub credential. Four checkpoints that failed the schema were repaired in the same PRs, recording the same facts.
+- **Extended 2026-12-19:** the same command now warns (does not fail) when a checkpoint is older than 21 days or its `activePr` is merged or closed ([docs](docs/agent-continuity.md#freshness)). Each project picks it up when its `HUB_REF` moves to a hub commit that contains it.
 
 - **Purpose:** catch an invalid `.engineering/state.json` in the project PR that introduces it. On 2026-11-02, three hand-written checkpoints reached `main` and showed as `invalid` in the hub aggregate (closeout finding R18).
 - **Scope:** a small step in each project's CI that runs the hub's `scripts/state/cli.mjs validate` (or a vendored copy of the schema) against `.engineering/state.json`, and fails on an error.
