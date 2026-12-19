@@ -41,7 +41,7 @@ The only workflow that merges is Auto-merge, and only routine sync PRs ([automer
 | Credential | Where | Permissions | Used by |
 | --- | --- | --- | --- |
 | `GITHUB_TOKEN` | automatic, per job | Declared per job; read-only everywhere except the sync write job (`contents`, `pull-requests`, `issues`, `actions`: write, hub only) | All workflows |
-| Sync App token (`SYNC_APP_CLIENT_ID` variable, `SYNC_APP_PRIVATE_KEY` secret) | minted per job, main only | Write jobs: contents and pull requests write, this repository only (sync branches and PRs). Read jobs: contents and pull requests read on the repositories the App is installed on | Sync write; sync collect, change watch, orchestrator observe and project state as the private-project reader. Never given to a job that runs project code. (Replaced the `SYNC_READER_TOKEN` personal access token on 2026-12-19) |
+| Sync App token (`SYNC_APP_CLIENT_ID` variable, `SYNC_APP_PRIVATE_KEY` secret) | minted per job, main only | Write jobs: contents and pull requests write, this repository only (sync branches and PRs). Read jobs: contents and pull requests read on exactly the registry projects that are not public (none today) | Sync write; sync collect, change watch, orchestrator observe and project state as the private-project reader. Never given to a job that runs project code. (Replaced the `SYNC_READER_TOKEN` personal access token on 2026-12-19) |
 | `REMEDIATION_TOKEN` | repository secret, optional | `contents` + `pull-requests` write on one target repository | Remediation only |
 
 ### Pausing and stopping

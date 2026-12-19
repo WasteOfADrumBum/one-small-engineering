@@ -152,9 +152,9 @@ test('no workflow holds the SYNC_READER_TOKEN personal access token; private rea
       // Every App token minted for reading: gated to main, read permissions only, and a failure
       // falls back to the job token instead of failing the job.
       for (const step of t.split(/\r?\n(?= {6}- )/).filter(s => /^ {6}- id: reader\r?$/m.test(s))) {
-        assert.match(step, /if: github\.ref == 'refs\/heads\/main' && vars\.SYNC_APP_CLIENT_ID != ''/, `${f} ${eol}`)
+        assert.match(step, /if: github\.ref == 'refs\/heads\/main' && vars\.SYNC_APP_CLIENT_ID != '' && steps\.private\.outputs\.repos != ''/, `${f} ${eol}`)
         assert.match(step, /continue-on-error: true/, `${f} ${eol}`)
-        assert.match(step, /owner: \$\{\{ github\.repository_owner \}\}/, `${f} ${eol}`)
+        assert.match(step, /owner: \$\{\{ github\.repository_owner \}\}\r?\n {10}repositories: \$\{\{ steps\.private\.outputs\.repos \}\}/, `${f} ${eol}`)
         assert.doesNotMatch(step, /permission-[a-z-]+: write/, `${f} ${eol}`)
         assert.deepEqual([...step.matchAll(/permission-([a-z-]+): read/g)].map(m => m[1]), ['contents', 'pull-requests'], `${f} ${eol}`)
       }
@@ -166,4 +166,19 @@ test('no workflow holds the SYNC_READER_TOKEN personal access token; private rea
   const eng = read('.github/workflows/engineering.yml').replace(/\r\n/g, '\n')
   const execute = eng.split(/\n(?= {2}[a-z]+:$)/m).find(j => /^ {2}execute:/m.test(j))
   assert.doesNotMatch(execute, /reader|READER_TOKEN|secrets\./)
+})
+
+test('the reader token covers exactly the registry projects that are not public', async () => {
+  const { privateRepos } = await import('./private-repos.mjs')
+  const reg = JSON.parse(read('projects/registry.json'))
+  const pub = structuredClone(reg)
+  for (const p of pub.projects) p.visibility = 'public'
+  assert.deepEqual(privateRepos(pub), [])
+  const one = structuredClone(pub)
+  one.projects.find(p => p.id === 'taskforge').visibility = 'private'
+  one.projects.find(p => p.id === 'cortex').visibility = 'internal'
+  assert.deepEqual(privateRepos(one), ['TaskForge', 'cortex-brain-task'])
+  // Another owner's repository is never put in the token's scope.
+  one.projects.find(p => p.id === 'cortex').repository = 'https://github.com/someone-else/cortex-brain-task'
+  assert.deepEqual(privateRepos(one), ['TaskForge'])
 })

@@ -79,11 +79,12 @@ ModsPack stays in observe mode, with no files added, until you say its PR #3 tes
 <a id="private-projects"></a>
 ## 5. Private projects: the sync App's read-only token
 
-The job token cannot read a private repository other than this one. Since 2026-12-19 the read jobs (Registry sync collect, Change watch, Engineering orchestrator observe, Project state) mint a **read-only** installation token of the sync App from step 3a (`permission-contents: read`, `permission-pull-requests: read`, account-wide over the repositories the App is installed on, main only, revoked when the job ends) and use it as the reader for private projects. No personal access token is needed. Every project is public today, so nothing more is needed now. If a project goes private:
+The job token cannot read a private repository other than this one. Since 2026-12-19 the read jobs (Registry sync collect, Change watch, Engineering orchestrator observe, Project state) mint a **read-only** installation token of the sync App from step 3a (`permission-contents: read`, `permission-pull-requests: read`, scoped to exactly the registry projects whose `visibility` is not `public` as listed by `scripts/sync/private-repos.mjs`, main only, revoked when the job ends) and use it as the reader for private projects. No token is minted while every project is public, and no personal access token is needed. Every project is public today, so nothing more is needed now. If a project goes private:
 
 1. [github.com/settings/installations](https://github.com/settings/installations) → **One Small Registry Sync** → Configure → **Repository access** → add that repository → Save.
 2. Only if its CI results should be monitored: [the App's settings](https://github.com/settings/apps) → Permissions → Repository → **Actions: Read-only** and **Checks: Read-only**, then accept the new permissions on the installation page. (The token step asks only for contents and pull requests; the extra read permissions come with the installation.)
-3. Run Registry sync by hand; the project should collect instead of reporting `needs-reader-token`.
+3. Set the project's `visibility` to `private` in the registry (a manual PR; the validator requires it to match what sync observes).
+4. Run Registry sync by hand; the project should collect instead of reporting `needs-reader-token`.
 
 If the token cannot be minted (App not configured, key rotated), the jobs continue with the job token: public projects are unaffected and a private one reports `needs-reader-token` / not readable, never empty.
 
