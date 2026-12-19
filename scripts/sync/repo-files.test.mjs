@@ -132,7 +132,7 @@ test('change watch: hourly, read-only detection, dispatches only the existing sy
     const detect = jobs.find(j => /^ {2}detect:/m.test(j))
     assert.doesNotMatch(detect, /: write/, eol)
     assert.match(t, /actions: write/, eol)
-    assert.doesNotMatch(t, /contents: write|pull-requests: write|secrets\.(?!SYNC_READER_TOKEN)/, eol)
+    assert.doesNotMatch(t, /contents: write|pull-requests: write|secrets\.(?!SYNC_APP_PRIVATE_KEY)/, eol)
     assert.match(t, /vars\.SYNC_STAGE == 'C'/, eol)
     assert.match(t, /registry-sync\.yml\/dispatches/, eol)
   }
@@ -143,4 +143,27 @@ test('validate: only pull_request runs share a cancellable concurrency group', (
   for (const [eol, t] of both(read('.github/workflows/validate.yml'))) {
     assert.match(t, /^ {2}group: validate-\$\{\{ github\.event_name == 'pull_request' && github\.ref \|\| github\.run_id \}\}\r?$/m, eol)
   }
+})
+
+test('no workflow holds the SYNC_READER_TOKEN personal access token; private reads use the sync App, read-only and only on main', () => {
+  for (const [f, text] of workflows) {
+    for (const [eol, t] of both(text)) {
+      assert.doesNotMatch(t, /secrets\.SYNC_READER_TOKEN/, `${f} ${eol}`)
+      // Every App token minted for reading: gated to main, read permissions only, and a failure
+      // falls back to the job token instead of failing the job.
+      for (const step of t.split(/\r?\n(?= {6}- )/).filter(s => /^ {6}- id: reader\r?$/m.test(s))) {
+        assert.match(step, /if: github\.ref == 'refs\/heads\/main' && vars\.SYNC_APP_CLIENT_ID != ''/, `${f} ${eol}`)
+        assert.match(step, /continue-on-error: true/, `${f} ${eol}`)
+        assert.match(step, /owner: \$\{\{ github\.repository_owner \}\}/, `${f} ${eol}`)
+        assert.doesNotMatch(step, /permission-[a-z-]+: write/, `${f} ${eol}`)
+        assert.deepEqual([...step.matchAll(/permission-([a-z-]+): read/g)].map(m => m[1]), ['contents', 'pull-requests'], `${f} ${eol}`)
+      }
+    }
+  }
+  const readers = workflows.filter(([, t]) => /- id: reader\r?\n/.test(t)).map(([f]) => f).sort()
+  assert.deepEqual(readers, ['engineering.yml', 'registry-sync.yml', 'state.yml', 'watch.yml'])
+  // In the orchestrator only the observe job gets it; the job that runs project code never does.
+  const eng = read('.github/workflows/engineering.yml').replace(/\r\n/g, '\n')
+  const execute = eng.split(/\n(?= {2}[a-z]+:$)/m).find(j => /^ {2}execute:/m.test(j))
+  assert.doesNotMatch(execute, /reader|READER_TOKEN|secrets\./)
 })

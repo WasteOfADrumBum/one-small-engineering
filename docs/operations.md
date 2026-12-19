@@ -27,7 +27,7 @@ Every workflow in this repository, what starts it, and what it may change. "Hub"
 | Registry sync (`registry-sync.yml`) | `23 */6 * * *` UTC; runs only at stage C, otherwise the scheduled run shows as **skipped** | Run workflow (optionally one project, dry run) | All eight project repositories | Stage B/C only, hub only: `sync/<id>` branches, draft PRs, the **Registry sync status** issue (#5), a Validate registry dispatch | Job summary; status issue |
 | Main integrity (`main-integrity.yml`) | Push to main and `47 */6 * * *` | Run workflow | Hub commits, PRs, activity log | Nothing | Red run when main changed without a merged PR |
 | Validate registry (`validate.yml`) | Every PR and push to main | Run workflow (sync dispatches it on `sync/*`) | Hub checkout | Nothing | Check on the PR |
-| Engineering orchestrator (`engineering.yml`) | `17 */6 * * *`, observe only | `mode: observe` (optionally `execute: true`) or `mode: prepare` | All eight projects; `SYNC_READER_TOKEN` for AI Workforce | Nothing on GitHub. State in the Actions cache | Job summary; `engineering-<run>` artifact, 30 days |
+| Engineering orchestrator (`engineering.yml`) | `17 */6 * * *`, observe only | `mode: observe` (optionally `execute: true`) or `mode: prepare` | All eight projects; the sync App's read-only token for any private project | Nothing on GitHub. State in the Actions cache | Job summary; `engineering-<run>` artifact, 30 days |
 | Verify (`verify.yml`) | PRs touching verification code, policy or the registry | Run workflow | Projects at the evaluated commit | Nothing | Artifact, 30 days |
 | Auto-merge registry sync (`automerge.yml`) | `41 */3 * * *` and dispatched by Registry sync | Run workflow (optional dry run) | Open `sync/*` PRs, their checks | Hub only: merges an eligible sync PR into main (`contents`, `pull-requests`: write) | Job summary |
 | Change watch (`watch.yml`) | `11 * * * *` | Run workflow | Project heads and open PRs | Nothing; dispatches Registry sync on change | Job summary |
@@ -41,7 +41,7 @@ The only workflow that merges is Auto-merge, and only routine sync PRs ([automer
 | Credential | Where | Permissions | Used by |
 | --- | --- | --- | --- |
 | `GITHUB_TOKEN` | automatic, per job | Declared per job; read-only everywhere except the sync write job (`contents`, `pull-requests`, `issues`, `actions`: write, hub only) | All workflows |
-| `SYNC_READER_TOKEN` | repository secret | Read-only, scoped to `one-small-ai-workforce` | Sync collect and orchestrator observe. Never given to a job that runs project code |
+| Sync App token (`SYNC_APP_CLIENT_ID` variable, `SYNC_APP_PRIVATE_KEY` secret) | minted per job, main only | Write jobs: contents and pull requests write, this repository only (sync branches and PRs). Read jobs: contents and pull requests read on the repositories the App is installed on | Sync write; sync collect, change watch, orchestrator observe and project state as the private-project reader. Never given to a job that runs project code. (Replaced the `SYNC_READER_TOKEN` personal access token on 2026-12-19) |
 | `REMEDIATION_TOKEN` | repository secret, optional | `contents` + `pull-requests` write on one target repository | Remediation only |
 
 ### Pausing and stopping
@@ -67,7 +67,7 @@ Unavailable, stale and inconclusive are never treated as a pass.
 
 1. Read the project's row in the status issue or the orchestrator job summary: the error names the call, HTTP status and missing permission.
 2. Public project: check the repository still exists under the registry URL (renamed or made private gives 404).
-3. AI Workforce: a 401 means `SYNC_READER_TOKEN` expired; rotate it. A 403/404 means it no longer covers the repository.
+3. A private project: a 401/403/404 means the sync App is not installed on it or lacks a read permission (docs/sync-setup.md#private-projects).
 4. A `repo-id-mismatch` means the repository was recreated or transferred: investigate before re-pinning.
 5. Re-run the orchestrator by hand with `mode: observe`; the project's Access column should read `readable`.
 
@@ -149,7 +149,7 @@ Manual changes the suggestions point at (verifying a gate, resolving a blocker, 
 | `repo-unreachable` / `not-visible` (404) | Renamed, deleted, made private, or the token cannot see it | Check the repository; update the registry URL by hand if renamed |
 | `repo-id-mismatch` | Repository recreated or transferred | Investigate before re-pinning; never re-pin blindly |
 | `permission-denied` (403) | Token lacks the named permission | Add exactly that read permission, nothing more |
-| `token-rejected` (401) | Reader secret expired or revoked | Rotate `SYNC_READER_TOKEN` |
+| `token-rejected` (401) | The App's key was rotated or the App was uninstalled | Update `SYNC_APP_PRIVATE_KEY`, or reinstall the App (docs/sync-setup.md#private-projects) |
 | `rate-limited`, `github-unavailable`, `network-error` | Transient | None: the next run catches up (level-triggered) |
 | `Unavailable: tags` / `package` / `head-comparison` | That call failed after retries | The previous value is kept; the next run retries |
 | A sync PR exists but its description is stale, or validation never ran | A run stopped half-way | Nothing: the next run repairs only what is missing |
