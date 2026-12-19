@@ -28,7 +28,7 @@ The single source of truth for the status, release readiness and quality evidenc
 | One Small Photography | [one-small-photography](https://github.com/WasteOfADrumBum/one-small-photography) | Showcase |
 | TaskForge | [TaskForge](https://github.com/WasteOfADrumBum/TaskForge) | Application |
 | Cortex | [cortex-brain-task](https://github.com/WasteOfADrumBum/cortex-brain-task) | Application |
-| One Small AI Workforce | [one-small-ai-workforce](https://github.com/WasteOfADrumBum/one-small-ai-workforce) (private) | Application |
+| One Small AI Workforce | [one-small-ai-workforce](https://github.com/WasteOfADrumBum/one-small-ai-workforce) | Application |
 
 Legacy and profile repositories (`one-small-photo`, `README-Generator`, `i18next_translation`, `react-flask-edu`, `WasteOfADrumBum`) are inventoried under `legacyRepositories`. Every other repository found on the account is listed under `otherRepositories` as `unclassified` until evidence supports a classification; none is assumed to be legacy.
 
@@ -66,6 +66,7 @@ Beyond the schema (required fields, enums, UTC timestamps, https URLs, SHAs):
 13. Automated evidence links inside the project's own repository and names a commit.
 14. A blocker's `gates` belong to the project, and `severity` is only used for `category: security`. A release `candidate` needs a `targetVersion` and is not dated after `lastUpdatedAt`.
 15. Dependencies name another registry project once, cite evidence, and release-required dependencies never form a cycle.
+16. A project's `visibility` equals the visibility registry sync last observed (`repositorySnapshot.visibility`), so the registry cannot keep calling a public repository private, or the reverse.
 
 ## How AI assistants should use it
 
@@ -136,7 +137,11 @@ npm run engineering:prepare  # candidate fixes as local proposal files; writes n
 npm run ai -- status          # AI standards: applied policy version per repository (offline)
 ```
 
-CI ([`.github/workflows/validate.yml`](.github/workflows/validate.yml)) runs on every pull request, push to `main`, merge-queue group and sync branch, with read-only permissions: `npm run check`, the field-ownership guard on `sync/*` branches, security scans, a project-code isolation test, and a final `ci-gate` job that is the one result a merge depends on ([docs/ci-cd.md](docs/ci-cd.md)). [Main integrity](.github/workflows/main-integrity.yml) runs on push and every six hours and flags any change to `main` that did not come from a merged PR. These are detection and code-level controls, not branch protection, which GitHub Free does not enforce on this private repository.
+CI ([`.github/workflows/validate.yml`](.github/workflows/validate.yml)) runs on every pull request, push to `main`, merge-queue group and sync branch, with read-only permissions: `npm run check`, the field-ownership guard on `sync/*` branches, security scans, a project-code isolation test, and a final `ci-gate` job that is the one result a merge depends on ([docs/ci-cd.md](docs/ci-cd.md)). [Main integrity](.github/workflows/main-integrity.yml) runs on push and every six hours and flags any change to `main` that did not come from a merged PR. These are detection and code-level controls on top of the **Protect main** ruleset (required `ci-gate`), which GitHub Free enforces only while this repository is public.
+
+## Reporting a vulnerability
+
+Report privately through a GitHub security advisory, never in a public issue: see [SECURITY.md](SECURITY.md).
 
 ## Proposing changes
 
@@ -169,4 +174,5 @@ agents/                         shared AI specs: project assessor, onboarding
 fixtures/sync/                  in-memory GitHub used by the tests
 docs/                           sync, readiness, verification and orchestrator docs; operations runbook; owner setup
 .github/                        PR template, workflows, Copilot instructions and prompts
+SECURITY.md                     how to report a vulnerability privately
 ```

@@ -83,6 +83,7 @@ The owner resumed ModsPack 2.0.0 release closure on 2026-11-04; hub roadmap item
 ### E9. Checkpoint contract check in project CI (P2): done 2026-11-12
 
 - **Done:** a `Checkpoint contract` workflow in all six project repositories (Photo #45, Portfolio #45, UI #48, Studio #33, Cortex #43, ModsPack #14) validates `.engineering/state.json` with this repository's validator at a pinned commit, without a hub credential. Four checkpoints that failed the schema were repaired in the same PRs, recording the same facts.
+- **Extended 2026-12-19:** the same command now warns (does not fail) when a checkpoint is older than 21 days or its `activePr` is merged or closed ([docs](docs/agent-continuity.md#freshness)). Each project picks it up when its `HUB_REF` moves to a hub commit that contains it.
 
 - **Purpose:** catch an invalid `.engineering/state.json` in the project PR that introduces it. On 2026-11-02, three hand-written checkpoints reached `main` and showed as `invalid` in the hub aggregate (closeout finding R18).
 - **Scope:** a small step in each project's CI that runs the hub's `scripts/state/cli.mjs validate` (or a vendored copy of the schema) against `.engineering/state.json`, and fails on an error.
