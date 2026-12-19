@@ -1,7 +1,7 @@
 {
   "$schema": "./registry.schema.json",
   "schemaVersion": "1.3.0",
-  "lastUpdatedAt": "2026-12-19T18:29:59Z",
+  "lastUpdatedAt": "2026-12-19T19:00:00Z",
   "approvalOwner": "Joshua Small",
   "gateCatalog": {
     "showcase": [
@@ -93,7 +93,7 @@
       "openPullRequests": [],
       "release": {
         "currentVersion": "2.0.0",
-        "currentVersionSource": "one-small-modspack 2.0.0 on npm (dist-tag latest, provenance) from one-small-mods-pack 03ab44a, approved by Joshua Small on 2026-11-11 (evidence msp-owner-final-verification-2026-11-11). No git tag or GitHub release yet.",
+        "currentVersionSource": "one-small-modspack 2.0.0 on npm (dist-tag latest, provenance) from one-small-mods-pack 03ab44a, approved by Joshua Small on 2026-11-11 (evidence msp-owner-final-verification-2026-11-11). Git tag v2.0.0 and GitHub release v2.0.0 point at 03ab44a (evidence msp-tag-release-v2-0-0).",
         "targetVersion": "2.0.0",
         "releaseStatus": "released",
         "scopeDocument": "https://github.com/WasteOfADrumBum/one-small-mods-pack/blob/03ab44a4f4be78e8298371eaabdb4d35cf1874a0/release/2.0.0/tracker.md",
@@ -221,7 +221,7 @@
             "gates": []
           }
         ],
-        "nextAction": "Owner, optional: GitHub release v2.0.0 and the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
+        "nextAction": "Owner, optional: the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
         "enhancements": [
           "Plugin icon artwork and plugin-directory submission (not needed for npm or local use); ModsPack ROADMAP.md R1.",
           "Live Codex, Copilot and Gemini CLI enforcement evidence; ModsPack ROADMAP.md R2.",
@@ -468,6 +468,16 @@
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
           "eventKey": "one-small-mods-pack:workflow_run:ci.yml/35b0ab9/n5gypm9/1"
+        },
+        {
+          "id": "msp-tag-release-v2-0-0",
+          "type": "release",
+          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/releases/tag/v2.0.0",
+          "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "Tag v2.0.0 resolves to commit 03ab44a, the published npm 2.0.0 commit, and GitHub release v2.0.0 was published on 2026-11-11 (read from the GitHub API on 2026-12-19). Corrects the 'no git tag or GitHub release yet' text.",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
         }
       ],
       "releaseGates": [
@@ -2943,7 +2953,7 @@
       "tier": "application",
       "visibility": "public",
       "lifecycle": "active",
-      "productionUrl": "https://cortex-brain-nu.vercel.app",
+      "productionUrl": "https://cortex.onesmall.company",
       "repositorySnapshot": {
         "defaultBranch": "main",
         "headSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
@@ -3241,6 +3251,16 @@
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
           "eventKey": "cortex:workflow_run:ci.yml/8b58e2c/n5gyfg6/1"
+        },
+        {
+          "id": "cortex-production-domain-2026-12-19",
+          "type": "document",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/8b58e2c67fac57519117c49dff65370f0fd61183/config/ops.json",
+          "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "Cortex's own ops config (config/ops.json), README and v2 spec at 8b58e2c name https://cortex.onesmall.company as the Cortex site; the registry's productionUrl still pointed at the cortex-brain-nu.vercel.app deployment alias, which the hub's deployment-health collector could not reach. Live domain not probed from this session (network-restricted).",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
         }
       ],
       "releaseGates": [
@@ -3482,7 +3502,7 @@
       "name": "One Small AI Workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
       "tier": "application",
-      "visibility": "private",
+      "visibility": "public",
       "lifecycle": "active",
       "productionUrl": null,
       "repositorySnapshot": {
@@ -3590,6 +3610,16 @@
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
           "eventKey": "one-small-ai-workforce:workflow_run:ci.yml/d5c0977/n5gkka1/1"
+        },
+        {
+          "id": "aiw-visibility-public-2026-12-19",
+          "type": "repository_metadata",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+          "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "GitHub reports the repository as public: registry sync's repositorySnapshot observed visibility public at d5c0977 on 2026-12-18 (the owner made it public on 2026-11-10). The hand-kept visibility field still said private.",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
         }
       ],
       "releaseGates": [
@@ -3820,7 +3850,7 @@
       "name": "one-small-engineering",
       "repository": "https://github.com/WasteOfADrumBum/one-small-engineering",
       "classification": "governance",
-      "visibility": "private",
+      "visibility": "public",
       "archived": false,
       "defaultBranch": "main",
       "lastPushedAt": "2026-10-22T16:22:43Z",
