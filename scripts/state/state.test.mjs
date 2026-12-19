@@ -165,3 +165,73 @@ test('the state CLI answers a missing target or flag with usage (exit 2), not a 
     assert.doesNotMatch(r.stderr, /TypeError/, args.join(' '))
   }
 })
+
+// ---- Checkpoint contract freshness (warn first, never fail by default) ----
+
+const { contractFreshness, CONTRACT_WARN_AFTER_DAYS } = await import('./lib.mjs')
+const { lookupPr } = await import('./cli.mjs')
+const checkpointed = (at, activePr = null) => {
+  const s = base()
+  s.handoff.checkpointedAt = at
+  s.recorded.recordedAt = at
+  s.development.activePr = activePr
+  return s
+}
+
+test('freshness: a checkpoint older than 21 days warns; one inside the window does not', () => {
+  assert.equal(CONTRACT_WARN_AFTER_DAYS, 21)
+  const now = new Date('2026-12-19T00:00:00Z')
+  assert.deepEqual(contractFreshness(checkpointed('2026-12-01T00:00:00Z'), { now }), [])
+  assert.deepEqual(contractFreshness(checkpointed('2026-11-28T00:00:00Z'), { now }), [], 'exactly 21 days is still fresh')
+  const w = contractFreshness(checkpointed('2026-11-19T22:39:51Z'), { now })
+  assert.equal(w.length, 1)
+  assert.match(w[0], /29 days old/)
+  assert.match(contractFreshness(base(), { now })[0], /never been written/)
+})
+
+test('freshness: a merged or closed activePr warns; an open one, or none looked up, does not', () => {
+  const now = new Date('2026-11-20T00:00:00Z')
+  const s = checkpointed('2026-11-19T22:39:51Z', 50)
+  assert.deepEqual(contractFreshness(s, { now, pr: null }), [])
+  assert.deepEqual(contractFreshness(s, { now, pr: { state: 'open', merged_at: null } }), [])
+  assert.match(contractFreshness(s, { now, pr: { state: 'closed', merged_at: '2026-11-20T01:00:00Z' } })[0], /activePr #50 was merged on 2026-11-20T01:00:00Z/)
+  assert.match(contractFreshness(s, { now, pr: { state: 'closed', merged_at: null, closed_at: '2026-11-20T02:00:00Z' } })[0], /closed without merging on 2026-11-20T02:00:00Z/)
+  assert.match(contractFreshness(s, { now, pr: { unavailable: 'HTTP 403 rate limited' } })[0], /could not check whether activePr #50/)
+  // Without an activePr nothing is looked at, whatever pr says.
+  assert.deepEqual(contractFreshness(checkpointed('2026-11-19T22:39:51Z'), { now, pr: { merged_at: 'x' } }), [])
+})
+
+test('freshness: the activePr lookup reads one pull request, without retries, and reports failures instead of throwing', async () => {
+  const calls = []
+  const make = res => opts => ({ get: async (path, o) => { calls.push({ path, opts, o }); if (res instanceof Error) throw res; return res } })
+  const s = checkpointed('2026-11-19T22:39:51Z', 50)
+  assert.equal(await lookupPr(checkpointed('2026-11-19T22:39:51Z'), 't', make({})), null)
+  assert.equal(calls.length, 0)
+  assert.deepEqual(await lookupPr(s, 't', make({ state: 'closed', merged_at: 'm' })), { state: 'closed', merged_at: 'm' })
+  assert.equal(calls[0].path, '/repos/WasteOfADrumBum/cortex-brain-task/pulls/50')
+  assert.equal(calls[0].opts.maxRetries, 0)
+  assert.match((await lookupPr(s, '', make(null))).unavailable, /not found/)
+  assert.match((await lookupPr(s, '', make(new Error('HTTP 403')))).unavailable, /403/)
+})
+
+test('freshness: the contract CLI warns (exit 0) by default and fails only when asked', async () => {
+  const { spawnSync } = await import('node:child_process')
+  const { mkdtempSync, writeFileSync } = await import('node:fs')
+  const { tmpdir } = await import('node:os')
+  const { join } = await import('node:path')
+  const cli = fileURLToPath(new URL('./cli.mjs', import.meta.url))
+  const file = join(mkdtempSync(join(tmpdir(), 'ckpt-')), 'state.json')
+  writeFileSync(file, serializeState(checkpointed('2026-01-01T00:00:00Z')))
+  const env = { PATH: process.env.PATH, GITHUB_ACTIONS: 'true' }
+  const warn = spawnSync(process.execPath, [cli, 'validate', file, '--offline'], { encoding: 'utf8', env })
+  assert.equal(warn.status, 0, warn.stderr)
+  assert.match(warn.stdout, /^::warning title=Checkpoint freshness::the checkpoint is \d+ days old/m)
+  const fail = spawnSync(process.execPath, [cli, 'validate', file, '--offline', '--freshness', 'fail'], { encoding: 'utf8', env })
+  assert.equal(fail.status, 1)
+  assert.match(fail.stdout, /^::error title=Checkpoint freshness::/m)
+  const off = spawnSync(process.execPath, [cli, 'validate', file, '--freshness', 'off'], { encoding: 'utf8', env })
+  assert.equal(off.status, 0)
+  assert.equal(off.stdout, '')
+  const bad = spawnSync(process.execPath, [cli, 'validate', file, '--freshness', 'loud'], { encoding: 'utf8', env })
+  assert.equal(bad.status, 2)
+})
