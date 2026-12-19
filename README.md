@@ -138,6 +138,10 @@ npm run ai -- status          # AI standards: applied policy version per reposit
 
 CI ([`.github/workflows/validate.yml`](.github/workflows/validate.yml)) runs on every pull request, push to `main`, merge-queue group and sync branch, with read-only permissions: `npm run check`, the field-ownership guard on `sync/*` branches, security scans, a project-code isolation test, and a final `ci-gate` job that is the one result a merge depends on ([docs/ci-cd.md](docs/ci-cd.md)). [Main integrity](.github/workflows/main-integrity.yml) runs on push and every six hours and flags any change to `main` that did not come from a merged PR. These are detection and code-level controls, not branch protection, which GitHub Free does not enforce on this private repository.
 
+## Reporting a vulnerability
+
+Report privately through a GitHub security advisory, never in a public issue: see [SECURITY.md](SECURITY.md).
+
 ## Proposing changes
 
 Open a pull request against `main` and fill in [the template](.github/PULL_REQUEST_TEMPLATE.md). Structural changes to the schema bump `schemaVersion` and update the validator and its tests in the same PR. Changes to tier gates update `standards/definition-of-done.md`, `gateCatalog` and the schema's gate list together; the validator fails if they differ.
@@ -169,4 +173,5 @@ agents/                         shared AI specs: project assessor, onboarding
 fixtures/sync/                  in-memory GitHub used by the tests
 docs/                           sync, readiness, verification and orchestrator docs; operations runbook; owner setup
 .github/                        PR template, workflows, Copilot instructions and prompts
+SECURITY.md                     how to report a vulnerability privately
 ```
