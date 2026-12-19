@@ -143,6 +143,8 @@ test('CI collection for a private project uses the reader credential, a public o
   const reposFor = ids => Object.fromEntries(ids.map(id => [repoUrl(id), { sha: SHA }]))
   const ciRun = async (ids, clients, execute = false) => {
     const { registry, deps } = setup({ repos: reposFor(ids), execute })
+    // Pin a private project, whatever the live registry records (AI Workforce went public on 2026-11-10).
+    registry.projects.find(p => p.id === 'one-small-ai-workforce').visibility = 'private'
     Object.assign(deps, clients)
     seen.length = 0
     await collect({ registry, policy: pol, policyHash: 'h', profiles: { projects: {} }, ledgers: new Map(), projectIds: ids, onlyCollectors: ['ci-results'], deps })
