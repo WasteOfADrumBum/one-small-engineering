@@ -9,6 +9,8 @@ import { readJson, cleanText } from '../sync/lib.mjs'
 export const STATE_PATHS = Object.freeze({ state: '.engineering/state.json', status: '.engineering/STATUS.md', handoff: '.engineering/HANDOFF.md' })
 export const SUPPORTED_VERSION = 1
 export const STALE_AFTER_DAYS = 14
+// The Checkpoint contract job in project CI warns past this age (docs/agent-continuity.md#freshness).
+export const CONTRACT_WARN_AFTER_DAYS = 21
 
 export class StateError extends Error {}
 export class ConflictError extends StateError {}
@@ -168,6 +170,27 @@ export const viewDigest = text => createHash('sha256').update(text).digest('hex'
 
 // Compares the record with what GitHub says. `github` = { head, branchExists, openPrs: [numbers], checkedAt }.
 // Anything that cannot be confirmed is reported, never assumed.
+// Freshness warnings for the Checkpoint contract job: the checkpoint is older than
+// CONTRACT_WARN_AFTER_DAYS, or its activePr is already merged or closed. `pr` is the GitHub pull
+// request for development.activePr (merged_at, state, closed_at), null when it was not looked up,
+// or { unavailable: reason } when the lookup failed. Never throws on a valid state; warnings only.
+export function contractFreshness(state, { now = new Date(), pr = null, warnAfterDays = CONTRACT_WARN_AFTER_DAYS } = {}) {
+  const warnings = []
+  const at = state.handoff.checkpointedAt || state.recorded.recordedAt
+  if (!at) warnings.push('the checkpoint has never been written (handoff.checkpointedAt is null): record one before handing off')
+  else {
+    const days = Math.floor((now - new Date(at)) / 86_400_000)
+    if (days > warnAfterDays) warnings.push(`the checkpoint is ${days} days old (checkpointedAt ${at}, limit ${warnAfterDays}): refresh it so the next agent does not resume from stale state`)
+  }
+  const n = state.development.activePr
+  if (n && pr) {
+    if (pr.unavailable) warnings.push(`could not check whether activePr #${n} is still open: ${cleanText(pr.unavailable, 120)}`)
+    else if (pr.merged_at) warnings.push(`activePr #${n} was merged on ${pr.merged_at}, but the checkpoint still names it as active: record a checkpoint that clears or replaces it`)
+    else if (pr.state === 'closed') warnings.push(`activePr #${n} was closed without merging${pr.closed_at ? ` on ${pr.closed_at}` : ''}, but the checkpoint still names it as active`)
+  }
+  return warnings
+}
+
 export function assess(state, github, now = new Date()) {
   const flags = []
   const age = state.handoff.checkpointedAt ? (now - new Date(state.handoff.checkpointedAt)) / 86_400_000 : null
