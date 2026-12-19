@@ -29,12 +29,12 @@ Every workflow in this repository, what starts it, and what it may change. "Hub"
 | Validate registry (`validate.yml`) | Every PR and push to main | Run workflow (sync dispatches it on `sync/*`) | Hub checkout | Nothing | Check on the PR |
 | Engineering orchestrator (`engineering.yml`) | `17 */6 * * *`, observe only | `mode: observe` (optionally `execute: true`) or `mode: prepare` | All eight projects; `SYNC_READER_TOKEN` for AI Workforce | Nothing on GitHub. State in the Actions cache | Job summary; `engineering-<run>` artifact, 30 days |
 | Verify (`verify.yml`) | PRs touching verification code, policy or the registry | Run workflow | Projects at the evaluated commit | Nothing | Artifact, 30 days |
-| Auto-merge registry sync (`automerge.yml`) | `41 */3 * * *` and dispatched by Registry sync | Run workflow (optional dry run) | Open `sync/*` PRs, their checks | Hub only: merges an eligible sync PR into main (`contents`, `pull-requests`: write) | Job summary |
+| Auto-merge registry sync (`automerge.yml`) | `41 */3 * * *` and dispatched by Registry sync | Run workflow (optional dry run) | Open `sync/*` and `reports/refresh` PRs, their checks | Hub only: merges an eligible sync or reports refresh PR into main (`contents`, `pull-requests`: write); may dispatch Registry sync or Refresh reports to rebuild a stale PR | Job summary |
 | Change watch (`watch.yml`) | `11 * * * *` | Run workflow | Project heads and open PRs | Nothing; dispatches Registry sync on change | Job summary |
 | Project state (`state.yml`) | `53 */6 * * *` | Run workflow | Each project's `.engineering/state.json` | Nothing | Job summary; artifact, 30 days |
 | Remediation (`remediation.yml`) | Never | By hand from main, with confirmation text | One target repository | One draft PR, only when `REMEDIATION_WRITE_ENABLED=true` and `REMEDIATION_TOKEN` are set. **Off by default**: `REMEDIATION_WRITE_ENABLED` is unset | The draft PR |
 
-The only workflow that merges is Auto-merge, and only routine sync PRs ([automerge.md](automerge.md)); pause it with the `AUTOMERGE_PAUSED=true` variable or a `hold` label. No workflow approves, tags, publishes or deploys. Release approval is Joshua Small's alone and is recorded by hand ([release.md](../standards/release.md)).
+The only workflow that merges is Auto-merge, and only routine sync PRs and the weekly reports refresh PR ([automerge.md](automerge.md)); pause it with the `AUTOMERGE_PAUSED=true` variable or a `hold` label. No workflow approves, tags, publishes or deploys. Release approval is Joshua Small's alone and is recorded by hand ([release.md](../standards/release.md)).
 
 ### Credentials
 

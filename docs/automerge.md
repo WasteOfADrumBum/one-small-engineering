@@ -1,6 +1,6 @@
 # Registry auto-merge
 
-Routine registry sync PRs merge without the owner. Everything else still needs a human.
+Routine registry sync PRs, and the weekly reports refresh PR, merge without the owner. Everything else still needs a human.
 
 **Workflow:** `.github/workflows/automerge.yml` · **Script:** `scripts/sync/automerge.mjs` · **Policy:** `sync/automerge.json`
 
@@ -23,6 +23,13 @@ A PR merges only if all of these hold, judged from API data (no PR code is check
 7. The PR head is re-read just before merging, and the merge call carries the head SHA, so a push in between fails the merge instead of merging new content.
 
 Merge method is squash. The result and merge commit are recorded as a PR comment and in the job summary.
+
+<a id="reports-refresh"></a>
+## Weekly reports refresh PRs
+
+`reportsRefresh` in the policy lets the same script merge the PR that [Refresh reports](release-readiness.md#weekly-refresh) opens on branch `reports/refresh`. Rules 1, 2, 5, 6 and 7 above apply unchanged, with the branch `reports/refresh` and the commit author `One Small Reports Refresh`. Rules 3 and 4 are replaced by: at least one changed file, every file added, modified or removed (no renames) and matching `allowedPaths` (generated `reports/**/*.md|json`, `engineering/state.json`, `verification/evidence/*.json`, `verification/runs/*.json`), up to `maxFiles` (300). The policy loader refuses a pattern that is unanchored or would match the registry, the schema, `sync/` policies, `verification/policy.json`, the Definition of Done, a workflow, auto-merge's own code or `package.json`, so the registry is always main's registry and needs no re-validation.
+
+A stale refresh PR (main moved) waits. When this run merged something, or on the scheduled healing run, auto-merge dispatches `reports-refresh.yml` (ref `main`, no inputs: the only new write it may send), which rebuilds the PR on the new main. Set `reportsRefresh.enabled` to `false` (a reviewed PR) or label the PR `hold` to leave it to a person.
 
 ## What can never merge this way
 
