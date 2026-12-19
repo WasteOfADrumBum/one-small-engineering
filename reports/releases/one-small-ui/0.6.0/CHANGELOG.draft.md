@@ -1,6 +1,6 @@
 # Changelog draft for OneSmallUI 0.6.0
 
-> Draft generated 2026-11-25T17:42:13Z. Review it against verified evidence before copying it into the project repository. Status: Released and approved. 21 of 21 applicable gates independently verified (100%); 0 open blocker(s).
+> Draft generated 2026-12-19T19:30:00Z. Review it against verified evidence before copying it into the project repository. Status: Not eligible for release. 0 of 21 applicable gates independently verified (0%); 22 open blocker(s).
 
 ## 0.6.0 (unreleased)
 
