@@ -1,37 +1,37 @@
 {
   "kind": "one-small-engineering/verification-project",
-  "asOf": "2026-11-11T13:12:06Z",
+  "asOf": "2026-12-21T06:51:17Z",
   "id": "one-small-studio",
   "name": "One Small Studio",
   "tier": "showcase",
   "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
   "target": {
-    "sha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+    "sha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
     "source": "live head of main",
-    "liveSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
-    "drift": "registry snapshot is 923fb11; live head is d6854de (registry sync refreshes it)"
+    "liveSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
+    "drift": null
   },
   "readiness": {
-    "percentage": 100,
-    "previousPercentage": 100,
+    "percentage": 0,
+    "previousPercentage": 0,
     "applicableGates": 10,
-    "verifiedGates": 10,
-    "eligibility": "released",
+    "verifiedGates": 0,
+    "eligibility": "not-eligible",
     "ownershipValid": true
   },
   "gateStates": {
-    "independently_verified": 10,
-    "passed_by_builder": 0,
+    "independently_verified": 0,
+    "passed_by_builder": 1,
     "failed": 0,
-    "inconclusive": 0,
+    "inconclusive": 9,
     "not_tested": 0,
     "not_applicable": 0
   },
   "gates": [
     {
       "id": "scope-complete",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -39,148 +39,252 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "current evidence: studio-owner-approval-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "automated-checks",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "full",
       "manualReviewRequired": false,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-build-test-d6854de-f7c2444f",
+          "id": "ev-one-small-studio-build-test-b1b598c-a5f790a9",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:18Z",
+          "executedAt": "2026-12-20T00:38:56Z",
           "summary": "build and test: project code was not executed"
         },
         {
-          "id": "ev-one-small-studio-ci-results-d6854de-fa913bb0",
+          "id": "ev-one-small-studio-ci-results-b1b598c-521d8c83",
           "collector": "ci-results",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:54Z",
-          "summary": "CI results: not readable"
+          "result": "pass",
+          "executedAt": "2026-12-20T00:38:57Z",
+          "summary": "CI check runs: 15 check(s) passed"
         },
         {
-          "id": "ev-one-small-studio-lint-format-types-d6854de-e3c97668",
+          "id": "ev-one-small-studio-lint-format-types-b1b598c-1107fbca",
           "collector": "lint-format-types",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:18Z",
+          "executedAt": "2026-12-20T00:38:56Z",
           "summary": "lint, format and types: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-studio-lint-format-types-175cef6-cf237cfb",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-ci-results-5659a69-892db26e",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-build-test-175cef6-516f03e4",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-build-test-5659a69-52cf6619",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-build-test-175cef6-294dde20",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-lint-format-types-5659a69-0a567b8f",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-lint-format-types-175cef6-90de18f0",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-build-test-67bc5ff-cc40ffab",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-build-test-175cef6-b269e3ac",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-ci-results-67bc5ff-deb80c91",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-lint-format-types-67bc5ff-662876c2",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-build-test-755fe39-11ad629b",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-ci-results-755fe39-dff51705",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-lint-format-types-755fe39-cee81891",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-build-test-dab409c-e214c272",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-ci-results-dab409c-636306f1",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-lint-format-types-dab409c-8a07361e",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-ci-results-a511365-276f8aab",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-build-test-a511365-5714c492",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-lint-format-types-a511365-f3a85f52",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-ci-main is 59 days old (window 30 days)",
+        "current evidence: studio-ci-run-9310334 is 48 days old (window 30 days)",
+        "current evidence: studio-ci-run-4c46d0d is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "security-privacy-review",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "passed_by_builder",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-secret-scan-d6854de-d3926880",
+          "id": "ev-one-small-studio-dependency-audit-b1b598c-cec1a1c5",
+          "collector": "dependency-audit",
+          "result": "pass",
+          "executedAt": "2026-12-20T00:38:57Z",
+          "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0"
+        },
+        {
+          "id": "ev-one-small-studio-secret-scan-b1b598c-dcfb64c5",
           "collector": "secret-scan",
           "result": "pass",
-          "executedAt": "2026-10-28T21:04:19Z",
+          "executedAt": "2026-12-20T00:38:57Z",
           "summary": "secret scan: 3 check(s) passed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-studio-dependency-audit-d6854de-6ed21926",
-          "reason": "expired 2026-11-04"
+          "id": "ev-one-small-studio-dependency-audit-5659a69-3787b942",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-dependency-audit-175cef6-0f866491",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-secret-scan-5659a69-a0f2686a",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-secret-scan-175cef6-fb6abe5b",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-dependency-audit-67bc5ff-a59e5fd4",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-dependency-audit-175cef6-fd8b01aa",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-secret-scan-67bc5ff-8d474aa6",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-secret-scan-175cef6-7a3a0299",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-dependency-audit-755fe39-e5b71622",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-secret-scan-755fe39-99525692",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-dependency-audit-dab409c-d543f1b3",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-secret-scan-dab409c-8a5106a0",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-dependency-audit-a511365-14ae3e6c",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-secret-scan-a511365-5b98afd7",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "current evidence: studio-owner-checks-ab-2026-11-02 is 48 days old (window 30 days)",
+        "current evidence: studio-owner-approval-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "wcag-22-aa",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-accessibility-d6854de-a3117ac6",
+          "id": "ev-one-small-studio-accessibility-b1b598c-a773f2af",
           "collector": "accessibility",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:19Z",
+          "executedAt": "2026-12-20T00:38:57Z",
           "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-studio-accessibility-175cef6-fb594e90",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-accessibility-5659a69-4f878479",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-accessibility-175cef6-363512db",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-accessibility-67bc5ff-5cec8846",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-accessibility-755fe39-6491f3f4",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-accessibility-dab409c-f3c9ba48",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-accessibility-a511365-954e5dd1",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "keyboard-screen-reader",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -188,14 +292,20 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "current evidence: studio-owner-checks-ab-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "responsive-layouts",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -203,105 +313,166 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "critical-workflows",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-build-test-d6854de-f7c2444f",
+          "id": "ev-one-small-studio-build-test-b1b598c-a5f790a9",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:18Z",
+          "executedAt": "2026-12-20T00:38:56Z",
           "summary": "build and test: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-studio-build-test-175cef6-516f03e4",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-build-test-5659a69-52cf6619",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-build-test-175cef6-294dde20",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-build-test-67bc5ff-cc40ffab",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-build-test-175cef6-b269e3ac",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-build-test-755fe39-11ad629b",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-build-test-dab409c-e214c272",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-build-test-a511365-5714c492",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "current evidence: one-small-studio-owner-report-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "production-deployment",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-deployment-health-d6854de-970cfe92",
+          "id": "ev-one-small-studio-deployment-health-b1b598c-cedcb290",
           "collector": "deployment-health",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:55Z",
-          "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive"
+          "result": "inconclusive",
+          "executedAt": "2026-12-21T00:46:32Z",
+          "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-studio-deployment-health-b1b598c-00d602d8",
+          "reason": "expired 2026-12-21"
+        },
+        {
+          "id": "ev-one-small-studio-deployment-health-5659a69-83903985",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-deployment-health-5659a69-b335deb4",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-deployment-health-5659a69-c3015905",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-deployment-health-5659a69-ba3ae724",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "current evidence: studio-vercel-4c46d0d is 48 days old (window 30 days)",
+        "current evidence: one-small-studio-vercel-9310334 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "documentation-accurate",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-studio-documentation-d6854de-f5f494e3",
+          "id": "ev-one-small-studio-documentation-b1b598c-41999e7a",
           "collector": "documentation",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:19Z",
+          "executedAt": "2026-12-20T00:38:57Z",
           "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-studio-documentation-175cef6-5daa9695",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-documentation-5659a69-e639a0d0",
+          "reason": "collected for 5659a69, not the evaluated commit b1b598c"
         },
         {
-          "id": "ev-one-small-studio-documentation-175cef6-4ba9575d",
-          "reason": "collected for 175cef6, not the evaluated commit d6854de"
+          "id": "ev-one-small-studio-documentation-67bc5ff-62eab96e",
+          "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-documentation-755fe39-78b1c3bb",
+          "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-documentation-dab409c-a5cdfa55",
+          "reason": "collected for dab409c, not the evaluated commit b1b598c"
+        },
+        {
+          "id": "ev-one-small-studio-documentation-a511365-52776c11",
+          "reason": "collected for a511365, not the evaluated commit b1b598c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: studio-owner-docs-2026-10-31 is 50 days old (window 30 days)",
+        "current evidence: studio-release-record-9310334 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "no-release-blockers",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -309,91 +480,298 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     }
   ],
-  "missingVerification": [],
+  "missingVerification": [
+    "scope-complete",
+    "automated-checks",
+    "security-privacy-review",
+    "wcag-22-aa",
+    "keyboard-screen-reader",
+    "responsive-layouts",
+    "critical-workflows",
+    "production-deployment",
+    "documentation-accurate",
+    "no-release-blockers"
+  ],
   "staleEvidence": [
     {
-      "id": "ev-one-small-studio-lint-format-types-175cef6-cf237cfb",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-ci-results-5659a69-892db26e",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-build-test-175cef6-516f03e4",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-build-test-5659a69-52cf6619",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-build-test-175cef6-294dde20",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-lint-format-types-5659a69-0a567b8f",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-lint-format-types-175cef6-90de18f0",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-build-test-67bc5ff-cc40ffab",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-build-test-175cef6-b269e3ac",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-ci-results-67bc5ff-deb80c91",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-dependency-audit-d6854de-6ed21926",
-      "reason": "expired 2026-11-04"
+      "id": "ev-one-small-studio-lint-format-types-67bc5ff-662876c2",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-dependency-audit-175cef6-0f866491",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-build-test-755fe39-11ad629b",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-secret-scan-175cef6-fb6abe5b",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-ci-results-755fe39-dff51705",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-dependency-audit-175cef6-fd8b01aa",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-lint-format-types-755fe39-cee81891",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-secret-scan-175cef6-7a3a0299",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-build-test-dab409c-e214c272",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-accessibility-175cef6-fb594e90",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-ci-results-dab409c-636306f1",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-accessibility-175cef6-363512db",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-lint-format-types-dab409c-8a07361e",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-documentation-175cef6-5daa9695",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-ci-results-a511365-276f8aab",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
     },
     {
-      "id": "ev-one-small-studio-documentation-175cef6-4ba9575d",
-      "reason": "collected for 175cef6, not the evaluated commit d6854de"
+      "id": "ev-one-small-studio-build-test-a511365-5714c492",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-lint-format-types-a511365-f3a85f52",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-dependency-audit-5659a69-3787b942",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-secret-scan-5659a69-a0f2686a",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-dependency-audit-67bc5ff-a59e5fd4",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-secret-scan-67bc5ff-8d474aa6",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-dependency-audit-755fe39-e5b71622",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-secret-scan-755fe39-99525692",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-dependency-audit-dab409c-d543f1b3",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-secret-scan-dab409c-8a5106a0",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-dependency-audit-a511365-14ae3e6c",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-secret-scan-a511365-5b98afd7",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-accessibility-5659a69-4f878479",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-accessibility-67bc5ff-5cec8846",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-accessibility-755fe39-6491f3f4",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-accessibility-dab409c-f3c9ba48",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-accessibility-a511365-954e5dd1",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-deployment-health-b1b598c-00d602d8",
+      "reason": "expired 2026-12-21"
+    },
+    {
+      "id": "ev-one-small-studio-deployment-health-5659a69-83903985",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-deployment-health-5659a69-b335deb4",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-deployment-health-5659a69-c3015905",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-deployment-health-5659a69-ba3ae724",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-documentation-5659a69-e639a0d0",
+      "reason": "collected for 5659a69, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-documentation-67bc5ff-62eab96e",
+      "reason": "collected for 67bc5ff, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-documentation-755fe39-78b1c3bb",
+      "reason": "collected for 755fe39, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-documentation-dab409c-a5cdfa55",
+      "reason": "collected for dab409c, not the evaluated commit b1b598c"
+    },
+    {
+      "id": "ev-one-small-studio-documentation-a511365-52776c11",
+      "reason": "collected for a511365, not the evaluated commit b1b598c"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "id": "auto-critical-workflows-unverified",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "workflow",
+      "description": "Critical workflows are not independently verified (critical-workflows)."
+    },
+    {
+      "id": "auto-stale-automated-checks",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "automated-checks: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-ci-main is 59 days old (window 30 days); current evidence: studio-ci-run-9310334 is 48 days old (window 30 days); current evidence: studio-ci-run-4c46d0d is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-critical-workflows",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "critical-workflows: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); current evidence: one-small-studio-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-documentation-accurate",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "documentation-accurate: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-owner-docs-2026-10-31 is 50 days old (window 30 days); current evidence: studio-release-record-9310334 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-keyboard-screen-reader",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "keyboard-screen-reader: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-release-record-9310334 is 48 days old (window 30 days); current evidence: studio-owner-checks-ab-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-no-release-blockers",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "no-release-blockers: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-production-deployment",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "production-deployment: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); current evidence: studio-vercel-4c46d0d is 48 days old (window 30 days); current evidence: one-small-studio-vercel-9310334 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-responsive-layouts",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "responsive-layouts: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-release-record-9310334 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-scope-complete",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "scope-complete: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-release-record-9310334 is 48 days old (window 30 days); current evidence: studio-owner-approval-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-security-privacy-review",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "security-privacy-review: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-release-record-9310334 is 48 days old (window 30 days); current evidence: studio-owner-checks-ab-2026-11-02 is 48 days old (window 30 days); current evidence: studio-owner-approval-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-wcag-22-aa",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "wcag-22-aa: current evidence: one-small-studio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: studio-release-record-9310334 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    }
+  ],
   "blockersBySeverity": {
     "critical": 0,
     "high": 0,
     "medium": 0,
     "low": 0,
-    "unclassified": 0
+    "unclassified": 11
   },
   "mergeEligible": false,
-  "releaseEligible": true,
+  "releaseEligible": false,
   "lastVerification": null,
-  "lastCollection": "2026-10-28T21:06:55Z",
-  "nextAction": "None",
+  "lastCollection": "2026-12-21T00:46:32Z",
+  "nextAction": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
   "findings": [
     {
-      "id": "one-small-studio:accessibility:d6854de",
+      "id": "one-small-studio:accessibility:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "accessibility",
-      "evidenceId": "ev-one-small-studio-accessibility-d6854de-a3117ac6",
+      "evidenceId": "ev-one-small-studio-accessibility-b1b598c-a773f2af",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -411,12 +789,12 @@
       ]
     },
     {
-      "id": "one-small-studio:build-test:d6854de",
+      "id": "one-small-studio:build-test:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "build-test",
-      "evidenceId": "ev-one-small-studio-build-test-d6854de-f7c2444f",
+      "evidenceId": "ev-one-small-studio-build-test-b1b598c-a5f790a9",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -436,45 +814,22 @@
       ]
     },
     {
-      "id": "one-small-studio:ci-results:d6854de",
+      "id": "one-small-studio:deployment-health:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
-      "collector": "ci-results",
-      "evidenceId": "ev-one-small-studio-ci-results-d6854de-fa913bb0",
-      "kind": "access",
-      "severity": "unclassified",
-      "gates": [
-        "automated-checks"
-      ],
-      "releaseImpact": "blocks verification of automated-checks",
-      "title": "CI results: not readable",
-      "reproduction": "node scripts/verify/cli.mjs run --project one-small-studio --collector ci-results",
-      "rootCause": null,
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "proposedFix": null,
-      "acceptance": "The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.",
-      "verification": [
-        "automated-checks: re-executed by the verifier"
-      ]
-    },
-    {
-      "id": "one-small-studio:deployment-health:d6854de",
-      "project": "one-small-studio",
-      "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "deployment-health",
-      "evidenceId": "ev-one-small-studio-deployment-health-d6854de-970cfe92",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-studio-deployment-health-b1b598c-cedcb290",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "production-deployment"
       ],
       "releaseImpact": "blocks verification of production-deployment",
-      "title": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "title": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-studio --collector deployment-health",
       "rootCause": null,
-      "failureReason": "could not reach https://one-small-studio.vercel.app from this runner",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "proposedFix": null,
       "acceptance": "The deployment-health collector reports pass at the new commit, and the verifier records it for production-deployment.",
       "verification": [
@@ -482,12 +837,12 @@
       ]
     },
     {
-      "id": "one-small-studio:documentation:d6854de",
+      "id": "one-small-studio:documentation:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "documentation",
-      "evidenceId": "ev-one-small-studio-documentation-d6854de-f5f494e3",
+      "evidenceId": "ev-one-small-studio-documentation-b1b598c-41999e7a",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -505,12 +860,12 @@
       ]
     },
     {
-      "id": "one-small-studio:lint-format-types:d6854de",
+      "id": "one-small-studio:lint-format-types:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "lint-format-types",
-      "evidenceId": "ev-one-small-studio-lint-format-types-d6854de-e3c97668",
+      "evidenceId": "ev-one-small-studio-lint-format-types-b1b598c-1107fbca",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -528,12 +883,12 @@
       ]
     },
     {
-      "id": "one-small-studio:repo-structure:d6854de",
+      "id": "one-small-studio:repo-structure:b1b598c",
       "project": "one-small-studio",
       "repository": "https://github.com/WasteOfADrumBum/one-small-studio",
-      "commitSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+      "commitSha": "b1b598c028fcbc0adcc7301ccf2dc9beac1640a2",
       "collector": "repo-structure",
-      "evidenceId": "ev-one-small-studio-repo-structure-d6854de-4cd6c1c4",
+      "evidenceId": "ev-one-small-studio-repo-structure-b1b598c-640bb0f2",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [],
@@ -550,13 +905,13 @@
   "verifications": [],
   "relatedPullRequests": [
     {
-      "number": 27,
-      "url": "https://github.com/WasteOfADrumBum/one-small-studio/pull/27",
+      "number": 56,
+      "url": "https://github.com/WasteOfADrumBum/one-small-studio/pull/56",
       "draft": false
     },
     {
-      "number": 32,
-      "url": "https://github.com/WasteOfADrumBum/one-small-studio/pull/32",
+      "number": 57,
+      "url": "https://github.com/WasteOfADrumBum/one-small-studio/pull/57",
       "draft": false
     }
   ],
@@ -566,5 +921,166 @@
       "status": "draft PR: dependency advisories"
     }
   ],
-  "verificationRequests": []
+  "verificationRequests": [
+    {
+      "gate": "scope-complete",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "automated-checks",
+      "automation": "full",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-build-test-b1b598c-a5f790a9",
+          "digest": "edd0315b4972dd4b6ad908307d3cad741083be505d096df1fffec05d2d66d2e5",
+          "collector": "build-test",
+          "result": "inconclusive"
+        },
+        {
+          "id": "ev-one-small-studio-ci-results-b1b598c-521d8c83",
+          "digest": "cd540cc18a8e065e169062694348f1288ffa66047d45c3749bd7f8045917de87",
+          "collector": "ci-results",
+          "result": "pass"
+        },
+        {
+          "id": "ev-one-small-studio-lint-format-types-b1b598c-1107fbca",
+          "digest": "0258263afd4243e522af48ea995eb276852e638db1abed8c4dbada9fb66339d0",
+          "collector": "lint-format-types",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "re-executed",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "security-privacy-review",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-dependency-audit-b1b598c-cec1a1c5",
+          "digest": "795d0cfbfdc53dc19c7cd71241d1a1f7d651a40e8380fe5e7a75679d7b3df13d",
+          "collector": "dependency-audit",
+          "result": "pass"
+        },
+        {
+          "id": "ev-one-small-studio-secret-scan-b1b598c-dcfb64c5",
+          "digest": "7d2e610459873f1c0b205ea12ca6e070b3b8f4c00412b6263942b4668aeb00ff",
+          "collector": "secret-scan",
+          "result": "pass"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "wcag-22-aa",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-accessibility-b1b598c-a773f2af",
+          "digest": "9f21ed44e1cb1e7079f41081e1efd87607e8b11e4e0eae400ab7c7bbc13c7d0c",
+          "collector": "accessibility",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "keyboard-screen-reader",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "responsive-layouts",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "critical-workflows",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-build-test-b1b598c-a5f790a9",
+          "digest": "edd0315b4972dd4b6ad908307d3cad741083be505d096df1fffec05d2d66d2e5",
+          "collector": "build-test",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "production-deployment",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-deployment-health-b1b598c-cedcb290",
+          "digest": "e73e8d853e7185e52c3cfd97d9cfb80f89c8085eb400c6c0a2b52afd9314f313",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "documentation-accurate",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-studio-documentation-b1b598c-41999e7a",
+          "digest": "77d6d74b891e6e729ed0c061f985215147eba7ee1822212d2aa3ca168a45ebcf",
+          "collector": "documentation",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "no-release-blockers",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    }
+  ]
 }

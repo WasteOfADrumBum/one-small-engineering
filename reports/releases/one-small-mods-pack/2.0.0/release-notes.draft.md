@@ -1,6 +1,6 @@
 # One Small ModsPack 2.0.0 release notes (draft)
 
-> **Draft, not approved, not published.** Status: Released and approved. 17 of 17 applicable gates independently verified (100%); 0 open blocker(s). Generated 2026-11-25T17:42:13Z.
+> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 17 applicable gates independently verified (0%); 18 open blocker(s). Generated 2026-12-21T06:51:13Z.
 
 ## Highlights
 
@@ -36,7 +36,7 @@ _From CHANGELOG.md at b0ff54a (older than the release candidate: re-read it); bu
 
 ## Verification status
 
-- 17 of 17 applicable release gates independently verified.
+- 0 of 17 applicable release gates independently verified.
 
 ## Known limitations
 

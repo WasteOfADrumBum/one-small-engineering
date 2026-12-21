@@ -1,14 +1,14 @@
 {
   "kind": "one-small-engineering/verification-project",
-  "asOf": "2026-11-11T13:12:06Z",
+  "asOf": "2026-12-21T06:51:17Z",
   "id": "one-small-ai-workforce",
   "name": "One Small AI Workforce",
   "tier": "application",
   "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
   "target": {
-    "sha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-    "source": "registry snapshot (live head unavailable)",
-    "liveSha": null,
+    "sha": "cb25498631b87942871ffd77fee07339ead344c4",
+    "source": "live head of main",
+    "liveSha": "cb25498631b87942871ffd77fee07339ead344c4",
     "drift": null
   },
   "readiness": {
@@ -21,9 +21,9 @@
   },
   "gateStates": {
     "independently_verified": 0,
-    "passed_by_builder": 1,
-    "failed": 0,
-    "inconclusive": 8,
+    "passed_by_builder": 2,
+    "failed": 1,
+    "inconclusive": 6,
     "not_tested": 11,
     "not_applicable": 0
   },
@@ -55,28 +55,85 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
           "collector": "build-test",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "build and test: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:07Z",
+          "summary": "build and test: project code was not executed"
         },
         {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-1f512833",
+          "id": "ev-one-small-ai-workforce-ci-results-cb25498-209644dd",
           "collector": "ci-results",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "CI results: not readable"
+          "result": "pass",
+          "executedAt": "2026-12-20T00:39:07Z",
+          "summary": "CI check runs: 4 check(s) passed"
         },
         {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-0e87bc58",
+          "id": "ev-one-small-ai-workforce-lint-format-types-cb25498-ff5a8233",
           "collector": "lint-format-types",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "lint, format and types: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:07Z",
+          "summary": "lint, format and types: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-build-test-d5c0977-4f1b4333",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-ci-results-d5c0977-6661dfda",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-lint-format-types-d5c0977-a7674bbc",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-45cff5b-ed0cdd41",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-ci-results-45cff5b-dee630b5",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-lint-format-types-45cff5b-03276d62",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-36a5fc2-35eef298",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-ci-results-36a5fc2-2755d789",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-lint-format-types-36a5fc2-d7bcb21f",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-ci-results-f7610fd-20569253",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-f7610fd-76175843",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-lint-format-types-f7610fd-0f1978a6",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-172e2da-3c0df773",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-lint-format-types-172e2da-297db850",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -87,7 +144,7 @@
     },
     {
       "id": "security-privacy-review",
-      "state": "inconclusive",
+      "state": "failed",
       "engineState": "not_started",
       "applicable": true,
       "automation": "partial",
@@ -95,21 +152,58 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-ad200744",
+          "id": "ev-one-small-ai-workforce-dependency-audit-cb25498-a1b753e9",
           "collector": "dependency-audit",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "dependency audit: no checkout"
+          "result": "fail",
+          "executedAt": "2026-12-20T00:39:15Z",
+          "summary": "dependency audit: critical 3, high 4, moderate 7, low 0, info 0"
         },
         {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
+          "id": "ev-one-small-ai-workforce-secret-scan-cb25498-772a480f",
           "collector": "secret-scan",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "secret scan: no checkout"
+          "result": "pass",
+          "executedAt": "2026-12-20T00:39:15Z",
+          "summary": "secret scan: 3 check(s) passed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-dependency-audit-d5c0977-bba7c7eb",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-d5c0977-e2cc6902",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-dependency-audit-45cff5b-26e2665b",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-45cff5b-cbcd5c4c",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-dependency-audit-36a5fc2-beb62dc8",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-36a5fc2-b56fe7ad",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-dependency-audit-f7610fd-dcd3f33c",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-f7610fd-748d6dba",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-172e2da-f6214a02",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -127,14 +221,35 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-8770fa90",
+          "id": "ev-one-small-ai-workforce-accessibility-cb25498-bcd5b905",
           "collector": "accessibility",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "accessibility: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:15Z",
+          "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-accessibility-d5c0977-1c64f6eb",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-accessibility-45cff5b-97995ad8",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-accessibility-36a5fc2-f2e91781",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-accessibility-f7610fd-f86430b1",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-accessibility-172e2da-2860fd13",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -186,14 +301,35 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
           "collector": "build-test",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "build and test: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:07Z",
+          "summary": "build and test: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-build-test-d5c0977-4f1b4333",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-45cff5b-ed0cdd41",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-36a5fc2-35eef298",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-f7610fd-76175843",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-172e2da-3c0df773",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -209,19 +345,35 @@
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
-      "collectorEvidence": [],
+      "collectorEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-837e013d",
+          "collector": "deployment-health",
+          "result": "inconclusive",
+          "executedAt": "2026-12-21T00:46:35Z",
+          "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive"
+        }
+      ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-d972a810",
-          "reason": "expired 2026-10-29"
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-52327b1e",
+          "reason": "expired 2026-12-21"
         },
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-3207da65",
-          "reason": "expired 2026-10-28"
+          "id": "ev-one-small-ai-workforce-deployment-health-d5c0977-97e015c3",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
         },
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-115e0410",
-          "reason": "expired 2026-10-28"
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-06fea2a7",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-4ba89cb7",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-87707d14",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
         }
       ],
       "verifications": [],
@@ -241,14 +393,35 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-ffee6cea",
+          "id": "ev-one-small-ai-workforce-documentation-cb25498-21e52f6c",
           "collector": "documentation",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "documentation: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:15Z",
+          "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-documentation-d5c0977-df422369",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-documentation-45cff5b-c6f1f24f",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-documentation-36a5fc2-0f8f73ec",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-documentation-f7610fd-30e7d57a",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-documentation-172e2da-6817e4c4",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -309,7 +482,7 @@
     },
     {
       "id": "sensitive-data-handling",
-      "state": "inconclusive",
+      "state": "passed_by_builder",
       "engineState": "not_started",
       "applicable": true,
       "automation": "partial",
@@ -317,14 +490,35 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
+          "id": "ev-one-small-ai-workforce-secret-scan-cb25498-772a480f",
           "collector": "secret-scan",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "secret scan: no checkout"
+          "result": "pass",
+          "executedAt": "2026-12-20T00:39:15Z",
+          "summary": "secret scan: 3 check(s) passed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-d5c0977-e2cc6902",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-45cff5b-cbcd5c4c",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-36a5fc2-b56fe7ad",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-f7610fd-748d6dba",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-secret-scan-172e2da-f6214a02",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -408,19 +602,35 @@
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
-      "collectorEvidence": [],
+      "collectorEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-837e013d",
+          "collector": "deployment-health",
+          "result": "inconclusive",
+          "executedAt": "2026-12-21T00:46:35Z",
+          "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive"
+        }
+      ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-d972a810",
-          "reason": "expired 2026-10-29"
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-52327b1e",
+          "reason": "expired 2026-12-21"
         },
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-3207da65",
-          "reason": "expired 2026-10-28"
+          "id": "ev-one-small-ai-workforce-deployment-health-d5c0977-97e015c3",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
         },
         {
-          "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-115e0410",
-          "reason": "expired 2026-10-28"
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-06fea2a7",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-4ba89cb7",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-87707d14",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
         }
       ],
       "verifications": [],
@@ -440,14 +650,35 @@
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
           "collector": "build-test",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:08Z",
-          "summary": "build and test: no checkout"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T00:39:07Z",
+          "summary": "build and test: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-ai-workforce-build-test-d5c0977-4f1b4333",
+          "reason": "collected for d5c0977, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-45cff5b-ed0cdd41",
+          "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-36a5fc2-35eef298",
+          "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-f7610fd-76175843",
+          "reason": "collected for f7610fd, not the evaluated commit cb25498"
+        },
+        {
+          "id": "ev-one-small-ai-workforce-build-test-172e2da-3c0df773",
+          "reason": "collected for 172e2da, not the evaluated commit cb25498"
+        }
+      ],
       "verifications": [],
       "missingVerification": true,
       "missing": [
@@ -497,16 +728,156 @@
   ],
   "staleEvidence": [
     {
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-d972a810",
-      "reason": "expired 2026-10-29"
+      "id": "ev-one-small-ai-workforce-build-test-d5c0977-4f1b4333",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
     },
     {
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-3207da65",
-      "reason": "expired 2026-10-28"
+      "id": "ev-one-small-ai-workforce-ci-results-d5c0977-6661dfda",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
     },
     {
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-115e0410",
-      "reason": "expired 2026-10-28"
+      "id": "ev-one-small-ai-workforce-lint-format-types-d5c0977-a7674bbc",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-build-test-45cff5b-ed0cdd41",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-ci-results-45cff5b-dee630b5",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-lint-format-types-45cff5b-03276d62",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-build-test-36a5fc2-35eef298",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-ci-results-36a5fc2-2755d789",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-lint-format-types-36a5fc2-d7bcb21f",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-ci-results-f7610fd-20569253",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-build-test-f7610fd-76175843",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-lint-format-types-f7610fd-0f1978a6",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-build-test-172e2da-3c0df773",
+      "reason": "collected for 172e2da, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-lint-format-types-172e2da-297db850",
+      "reason": "collected for 172e2da, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-dependency-audit-d5c0977-bba7c7eb",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-secret-scan-d5c0977-e2cc6902",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-dependency-audit-45cff5b-26e2665b",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-secret-scan-45cff5b-cbcd5c4c",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-dependency-audit-36a5fc2-beb62dc8",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-secret-scan-36a5fc2-b56fe7ad",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-dependency-audit-f7610fd-dcd3f33c",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-secret-scan-f7610fd-748d6dba",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-secret-scan-172e2da-f6214a02",
+      "reason": "collected for 172e2da, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-accessibility-d5c0977-1c64f6eb",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-accessibility-45cff5b-97995ad8",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-accessibility-36a5fc2-f2e91781",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-accessibility-f7610fd-f86430b1",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-accessibility-172e2da-2860fd13",
+      "reason": "collected for 172e2da, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-deployment-health-cb25498-52327b1e",
+      "reason": "expired 2026-12-21"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-deployment-health-d5c0977-97e015c3",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-06fea2a7",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-4ba89cb7",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-deployment-health-45cff5b-87707d14",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-documentation-d5c0977-df422369",
+      "reason": "collected for d5c0977, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-documentation-45cff5b-c6f1f24f",
+      "reason": "collected for 45cff5b, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-documentation-36a5fc2-0f8f73ec",
+      "reason": "collected for 36a5fc2, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-documentation-f7610fd-30e7d57a",
+      "reason": "collected for f7610fd, not the evaluated commit cb25498"
+    },
+    {
+      "id": "ev-one-small-ai-workforce-documentation-172e2da-6817e4c4",
+      "reason": "collected for 172e2da, not the evaluated commit cb25498"
     }
   ],
   "blockers": [
@@ -545,7 +916,7 @@
   ],
   "blockersBySeverity": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "medium": 0,
     "low": 0,
     "unclassified": 4
@@ -553,26 +924,26 @@
   "mergeEligible": false,
   "releaseEligible": false,
   "lastVerification": null,
-  "lastCollection": "2026-10-28T21:07:08Z",
-  "nextAction": "Resolve blocker scope-document-missing.",
+  "lastCollection": "2026-12-21T00:46:35Z",
+  "nextAction": "Fix dependency-audit at cb25498: dependency audit: critical 3, high 4, moderate 7, low 0, info 0.",
   "findings": [
     {
-      "id": "one-small-ai-workforce:accessibility:c70d8b1",
+      "id": "one-small-ai-workforce:accessibility:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "accessibility",
-      "evidenceId": "ev-one-small-ai-workforce-accessibility-c70d8b1-8770fa90",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-accessibility-cb25498-bcd5b905",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "wcag-22-aa"
       ],
       "releaseImpact": "blocks verification of wcag-22-aa",
-      "title": "accessibility: no checkout",
+      "title": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector accessibility",
       "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "proposedFix": null,
       "acceptance": "The accessibility collector reports pass at the new commit, and the verifier records it for wcag-22-aa.",
       "verification": [
@@ -580,24 +951,24 @@
       ]
     },
     {
-      "id": "one-small-ai-workforce:build-test:c70d8b1",
+      "id": "one-small-ai-workforce:build-test:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "build-test",
-      "evidenceId": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "automated-checks",
         "critical-workflows",
         "e2e-critical-workflows"
       ],
       "releaseImpact": "blocks verification of automated-checks, critical-workflows, e2e-critical-workflows",
-      "title": "build and test: no checkout",
+      "title": "build and test: project code was not executed",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector build-test",
       "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "proposedFix": null,
       "acceptance": "The build-test collector reports pass at the new commit, and the verifier records it for automated-checks, critical-workflows, e2e-critical-workflows.",
       "verification": [
@@ -607,45 +978,22 @@
       ]
     },
     {
-      "id": "one-small-ai-workforce:ci-results:c70d8b1",
+      "id": "one-small-ai-workforce:dependency-audit:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "collector": "ci-results",
-      "evidenceId": "ev-one-small-ai-workforce-ci-results-c70d8b1-1f512833",
-      "kind": "access",
-      "severity": "unclassified",
-      "gates": [
-        "automated-checks"
-      ],
-      "releaseImpact": "blocks verification of automated-checks",
-      "title": "CI results: not readable",
-      "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector ci-results",
-      "rootCause": null,
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "proposedFix": null,
-      "acceptance": "The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.",
-      "verification": [
-        "automated-checks: re-executed by the verifier"
-      ]
-    },
-    {
-      "id": "one-small-ai-workforce:dependency-audit:c70d8b1",
-      "project": "one-small-ai-workforce",
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "dependency-audit",
-      "evidenceId": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-ad200744",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-dependency-audit-cb25498-a1b753e9",
+      "kind": "defect",
+      "severity": "high",
       "gates": [
         "security-privacy-review"
       ],
       "releaseImpact": "blocks verification of security-privacy-review",
-      "title": "dependency audit: no checkout",
-      "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector dependency-audit",
-      "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "title": "dependency audit: critical 3, high 4, moderate 7, low 0, info 0",
+      "reproduction": "npm audit --json --package-lock-only (at cb25498)",
+      "rootCause": "npm audit: critical 3, high 4, moderate 7, low 0, info 0 across 646 packages",
+      "failureReason": "critical or high advisories: @prisma/config, deepmerge-ts, effect, prisma, tinypool, vite, vitest",
       "proposedFix": null,
       "acceptance": "The dependency-audit collector reports pass at the new commit, and the verifier records it for security-privacy-review.",
       "verification": [
@@ -653,22 +1001,47 @@
       ]
     },
     {
-      "id": "one-small-ai-workforce:documentation:c70d8b1",
+      "id": "one-small-ai-workforce:deployment-health:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "collector": "deployment-health",
+      "evidenceId": "ev-one-small-ai-workforce-deployment-health-cb25498-837e013d",
+      "kind": "evidence-gap",
+      "severity": "low",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "releaseImpact": "blocks verification of deployment-rollback, production-deployment",
+      "title": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector deployment-health",
+      "rootCause": null,
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
+      "proposedFix": null,
+      "acceptance": "The deployment-health collector reports pass at the new commit, and the verifier records it for deployment-rollback, production-deployment.",
+      "verification": [
+        "deployment-rollback: manual review by the verifier",
+        "production-deployment: manual review by the verifier"
+      ]
+    },
+    {
+      "id": "one-small-ai-workforce:documentation:cb25498",
+      "project": "one-small-ai-workforce",
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "documentation",
-      "evidenceId": "ev-one-small-ai-workforce-documentation-c70d8b1-ffee6cea",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-documentation-cb25498-21e52f6c",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "documentation-accurate"
       ],
       "releaseImpact": "blocks verification of documentation-accurate",
-      "title": "documentation: no checkout",
+      "title": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector documentation",
       "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
       "proposedFix": null,
       "acceptance": "The documentation collector reports pass at the new commit, and the verifier records it for documentation-accurate.",
       "verification": [
@@ -676,22 +1049,22 @@
       ]
     },
     {
-      "id": "one-small-ai-workforce:lint-format-types:c70d8b1",
+      "id": "one-small-ai-workforce:lint-format-types:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "lint-format-types",
-      "evidenceId": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-0e87bc58",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-lint-format-types-cb25498-ff5a8233",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "automated-checks"
       ],
       "releaseImpact": "blocks verification of automated-checks",
-      "title": "lint, format and types: no checkout",
+      "title": "lint, format and types: project code was not executed",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector lint-format-types",
       "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "proposedFix": null,
       "acceptance": "The lint-format-types collector reports pass at the new commit, and the verifier records it for automated-checks.",
       "verification": [
@@ -699,52 +1072,43 @@
       ]
     },
     {
-      "id": "one-small-ai-workforce:repo-structure:c70d8b1",
+      "id": "one-small-ai-workforce:repo-structure:cb25498",
       "project": "one-small-ai-workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
       "collector": "repo-structure",
-      "evidenceId": "ev-one-small-ai-workforce-repo-structure-c70d8b1-956c945b",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-ai-workforce-repo-structure-cb25498-1bd7fc59",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [],
       "releaseImpact": "context only; no gate depends on it",
-      "title": "repository not readable",
+      "title": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector repo-structure",
       "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "failureReason": "not run or inconclusive: license (absent)",
       "proposedFix": null,
       "acceptance": "The repo-structure collector reports pass.",
       "verification": []
-    },
-    {
-      "id": "one-small-ai-workforce:secret-scan:c70d8b1",
-      "project": "one-small-ai-workforce",
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "collector": "secret-scan",
-      "evidenceId": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
-      "kind": "access",
-      "severity": "unclassified",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "releaseImpact": "blocks verification of security-privacy-review, sensitive-data-handling",
-      "title": "secret scan: no checkout",
-      "reproduction": "node scripts/verify/cli.mjs run --project one-small-ai-workforce --collector secret-scan",
-      "rootCause": null,
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "proposedFix": null,
-      "acceptance": "The secret-scan collector reports pass at the new commit, and the verifier records it for security-privacy-review, sensitive-data-handling.",
-      "verification": [
-        "security-privacy-review: manual review by the verifier",
-        "sensitive-data-handling: manual review by the verifier"
-      ]
     }
   ],
   "verifications": [],
-  "relatedPullRequests": [],
+  "relatedPullRequests": [
+    {
+      "number": 8,
+      "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/pull/8",
+      "draft": false
+    },
+    {
+      "number": 10,
+      "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/pull/10",
+      "draft": false
+    },
+    {
+      "number": 12,
+      "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/pull/12",
+      "draft": false
+    }
+  ],
   "remediation": [],
   "verificationRequests": [
     {
@@ -763,112 +1127,22 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-2f66b9c8",
-          "digest": "e6b601e2d8e5dd75c33d7faed769a934378371f163d2891f7af272a0ef72a6da",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
+          "digest": "99e8bad882b940e0e51d5d6bffade1bb049df6edc910139bb74149cc85678245",
           "collector": "build-test",
-          "result": "unavailable"
+          "result": "inconclusive"
         },
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-61ee42d8",
-          "digest": "637c0994687ed6f43cd55d387d667334cdaec0170f0da47f3123d9fa6c9b665f",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-          "digest": "a76c9eaffaa94bc3998c4b6855028388635a62c01dbffaa72598d96d7ad57d88",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-821d76cd",
-          "digest": "b39fd41dc939fa6789501a0029aa933ee297fb7be67193b762c15885aa3673e5",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-b96eb217",
-          "digest": "de3253e8b7f10661e7af535a1c162433b75ea2a081902831f9a7600263f8341d",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-dfd953a4",
-          "digest": "54a8c6296be8c93c2d04b42231f693539d9b40835cdfaee39d62dafb992f0962",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-14044d1b",
-          "digest": "1429eb9bdaaa03bb287a2a8c5d3701752fefb1677eeb998ca9b3098a3984476d",
+          "id": "ev-one-small-ai-workforce-ci-results-cb25498-209644dd",
+          "digest": "ee8be10ac2a4e9a0b037262aaed8a1008537ddd7f1398457b78cdf341ae773a7",
           "collector": "ci-results",
-          "result": "unavailable"
+          "result": "pass"
         },
         {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-1f512833",
-          "digest": "1a3052083e2441dc8637f47583aaed02860a81453cd0175da2a293d06fecd8ff",
-          "collector": "ci-results",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-7f896de6",
-          "digest": "a94e86a3c13bad2b68f1f172385e05fb6bd7cc3ef5910bddad303660778435e6",
-          "collector": "ci-results",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-b9aeba37",
-          "digest": "6377be07cc9bf3642a61a09f2f1f789d29036b16eec845e2af8d08dfe8c6358e",
-          "collector": "ci-results",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-d29eecc7",
-          "digest": "77385e00ac6b9bb3644a6ed8e2176b0cf0320b5813a27d4a604e206c2f6c085d",
-          "collector": "ci-results",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-e50e2e11",
-          "digest": "fe35a4204f71d3146d8d94cedb10310b96aeab62028c32098b76ebb17694bd8c",
-          "collector": "ci-results",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-0e87bc58",
-          "digest": "eb200651d6c975806cfd942a4e05157e9ef1965dd1bd3468e120528bd03fee81",
+          "id": "ev-one-small-ai-workforce-lint-format-types-cb25498-ff5a8233",
+          "digest": "1b0981070f49798bb578b5eb2c5311e573b064a643abd7f56d1735daccfee6e8",
           "collector": "lint-format-types",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-1e2a62c6",
-          "digest": "4cd821e33b9a5c1a5691bed9615b7df808780b207b15bb7dfc3d92ab48ea3d10",
-          "collector": "lint-format-types",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-332471aa",
-          "digest": "439aaa670188b4dc13c744ad5bba88db5aaa11311b0b74d46e0494e73ae23458",
-          "collector": "lint-format-types",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-3d760e4d",
-          "digest": "4ca217e06a6a3111664790223f4a8b3a51942963a9820ec6b55a1219677ce2ca",
-          "collector": "lint-format-types",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-547f714e",
-          "digest": "3ad21c9babe3e4a164b2b24940f9702e1a730d18dd9a1d0a9ca9a17dc3bd9005",
-          "collector": "lint-format-types",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-8ae528e8",
-          "digest": "c56ee93979f481b9d99d6a8e05b028741d05f294a878f23827f815f294fced22",
-          "collector": "lint-format-types",
-          "result": "unavailable"
+          "result": "inconclusive"
         }
       ],
       "missingCollectors": [],
@@ -882,76 +1156,16 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-00e29bfc",
-          "digest": "a768ddeb1220dba5a973deb9ecf2fe5920e5339b0618d5948490f4242b882859",
+          "id": "ev-one-small-ai-workforce-dependency-audit-cb25498-a1b753e9",
+          "digest": "3c9d8d5493bd750fae0c9520eb28882054662ac62d0bc9960a845fdd12ff375b",
           "collector": "dependency-audit",
-          "result": "unavailable"
+          "result": "fail"
         },
         {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-8417e8f4",
-          "digest": "af4de958bdf8422d00f5ad1af34f6b0c651e1092818b93b6132fa74779f97098",
-          "collector": "dependency-audit",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-9621791e",
-          "digest": "4a167304247ee85aee947606b5f1df958179bdac0a0c2d67d58b2f10e02bb995",
-          "collector": "dependency-audit",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-ad200744",
-          "digest": "4495245895da0bf15a6cef245b6563056a24fe470792b5b21f9cc83ff7b1a613",
-          "collector": "dependency-audit",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-aeeabd8a",
-          "digest": "eb41cc04999c7a6f3754e9cb44c820991ee9dac28853496aa1d35da965d32a02",
-          "collector": "dependency-audit",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-c759f6b9",
-          "digest": "c080d8161d14823293a1c1c303179de0f9285467c8366b028a9444f4589dbae7",
-          "collector": "dependency-audit",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-4ad7a258",
-          "digest": "ad732dcb55fa9f9c3d63f1be9a58ac5554d0c76e5ed2ff81aff59ff00cee52f2",
+          "id": "ev-one-small-ai-workforce-secret-scan-cb25498-772a480f",
+          "digest": "683004152830d04aac8938d36c45f1ec86987909d35be641f9b2c0eb4ff8fe21",
           "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-6b35d7b9",
-          "digest": "8a5b5bf3ee77cd52922db7cf9384ef9680641956ca81c4db8e1a7d9c545a68fa",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
-          "digest": "8731fed333a0af0a850fd4e9854d61a6fa29294c6e593118ebb38e9c66f53ab4",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-c894ee6e",
-          "digest": "95705fed32f2fffb754f82e79dc78a8518e8a292a89288968a1a52051339dd99",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e3f5f265",
-          "digest": "e88b65df38209da274945fd67a5f1626ddd28c39ff7635f21b0bc8ebcf4ad8e1",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e8bbb86c",
-          "digest": "2278ed73dac8a4f45773ac9f51350f0dd2c9f4c1a5adfc7326bed858b6d0c417",
-          "collector": "secret-scan",
-          "result": "unavailable"
+          "result": "pass"
         }
       ],
       "missingCollectors": [],
@@ -965,40 +1179,10 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-16e78852",
-          "digest": "d7e5bebdb9eaf4a45d1a5f3cea7caba6d4ac46e9ac42dfb1fae9b791256143f1",
+          "id": "ev-one-small-ai-workforce-accessibility-cb25498-bcd5b905",
+          "digest": "5f04d88e3074bc77708073684c0940abeefd2da6bb4923a98170f6d336fbbd67",
           "collector": "accessibility",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-23a85e5a",
-          "digest": "848a7e7e43cce09fc77cf1e8a008789f95215b85515df4940761b466dbca0b77",
-          "collector": "accessibility",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-51744bcd",
-          "digest": "0d73f426de5ad942211a473fe5100f6c2ab84c1fa11641e1f4812c8b3e976f8b",
-          "collector": "accessibility",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-8770fa90",
-          "digest": "a7ea97198e2f2e099db8db2f2e78281f649b7c84b1de67f9ff3564e8a01bb1be",
-          "collector": "accessibility",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-8b5cb63c",
-          "digest": "a10b2b3953bfa58f218999f19dbb792cd927518f01ffc76e5d0c30558042db52",
-          "collector": "accessibility",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-a1500480",
-          "digest": "b5bc25e2b060e03eb36ecd345484204fe8aa22f6b93a2db65e990ce7a0ba3a4e",
-          "collector": "accessibility",
-          "result": "unavailable"
+          "result": "inconclusive"
         }
       ],
       "missingCollectors": [],
@@ -1032,40 +1216,10 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-2f66b9c8",
-          "digest": "e6b601e2d8e5dd75c33d7faed769a934378371f163d2891f7af272a0ef72a6da",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
+          "digest": "99e8bad882b940e0e51d5d6bffade1bb049df6edc910139bb74149cc85678245",
           "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-61ee42d8",
-          "digest": "637c0994687ed6f43cd55d387d667334cdaec0170f0da47f3123d9fa6c9b665f",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-          "digest": "a76c9eaffaa94bc3998c4b6855028388635a62c01dbffaa72598d96d7ad57d88",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-821d76cd",
-          "digest": "b39fd41dc939fa6789501a0029aa933ee297fb7be67193b762c15885aa3673e5",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-b96eb217",
-          "digest": "de3253e8b7f10661e7af535a1c162433b75ea2a081902831f9a7600263f8341d",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-dfd953a4",
-          "digest": "54a8c6296be8c93c2d04b42231f693539d9b40835cdfaee39d62dafb992f0962",
-          "collector": "build-test",
-          "result": "unavailable"
+          "result": "inconclusive"
         }
       ],
       "missingCollectors": [],
@@ -1077,13 +1231,18 @@
       "gate": "production-deployment",
       "automation": "partial",
       "humanOnly": false,
-      "evidence": [],
-      "missingCollectors": [
-        "deployment-health"
+      "evidence": [
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-837e013d",
+          "digest": "243956de7f4a4c504325d31d5815d47f511a3f253bd9bf993bc135eb89f38eea",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
       ],
+      "missingCollectors": [],
       "method": "manual-test",
       "routedTo": "Joshua Small",
-      "status": "waiting for evidence"
+      "status": "ready for verifier"
     },
     {
       "gate": "documentation-accurate",
@@ -1091,40 +1250,10 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-06b855f1",
-          "digest": "f71116a47a1d2f889d901e86366f32ff3798a647f247163993016eef7e65ad37",
+          "id": "ev-one-small-ai-workforce-documentation-cb25498-21e52f6c",
+          "digest": "0bc2dad0b292a9482f072f08a1c36609114fb32e1baf317bc91070bd4fe029a5",
           "collector": "documentation",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-3bb81c01",
-          "digest": "a2b1a7ef44c3954b15e2952e9dd026de2af0ad0b3e01a3f69be06d843b75663d",
-          "collector": "documentation",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-44a8558d",
-          "digest": "09e3b5ecad7e432c96dc8139609656a215493a897332f7e4f4866fafa9f8f017",
-          "collector": "documentation",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-74211a64",
-          "digest": "d3bc3f45561f3a6bd03de43787ec6c1013334d1661d3b3246640b1088b64b971",
-          "collector": "documentation",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-9230e55c",
-          "digest": "b151d62147fe59b0c52f2fc9e82cfc573694b81ff3c5cc2f9f9b6b0970ef9b65",
-          "collector": "documentation",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-documentation-c70d8b1-ffee6cea",
-          "digest": "fb012d3e09674f78cc9423acd8cf339442cd6c2a6971ce787e58018288723f24",
-          "collector": "documentation",
-          "result": "unavailable"
+          "result": "inconclusive"
         }
       ],
       "missingCollectors": [],
@@ -1168,40 +1297,10 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-4ad7a258",
-          "digest": "ad732dcb55fa9f9c3d63f1be9a58ac5554d0c76e5ed2ff81aff59ff00cee52f2",
+          "id": "ev-one-small-ai-workforce-secret-scan-cb25498-772a480f",
+          "digest": "683004152830d04aac8938d36c45f1ec86987909d35be641f9b2c0eb4ff8fe21",
           "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-6b35d7b9",
-          "digest": "8a5b5bf3ee77cd52922db7cf9384ef9680641956ca81c4db8e1a7d9c545a68fa",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
-          "digest": "8731fed333a0af0a850fd4e9854d61a6fa29294c6e593118ebb38e9c66f53ab4",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-c894ee6e",
-          "digest": "95705fed32f2fffb754f82e79dc78a8518e8a292a89288968a1a52051339dd99",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e3f5f265",
-          "digest": "e88b65df38209da274945fd67a5f1626ddd28c39ff7635f21b0bc8ebcf4ad8e1",
-          "collector": "secret-scan",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e8bbb86c",
-          "digest": "2278ed73dac8a4f45773ac9f51350f0dd2c9f4c1a5adfc7326bed858b6d0c417",
-          "collector": "secret-scan",
-          "result": "unavailable"
+          "result": "pass"
         }
       ],
       "missingCollectors": [],
@@ -1253,13 +1352,18 @@
       "gate": "deployment-rollback",
       "automation": "partial",
       "humanOnly": false,
-      "evidence": [],
-      "missingCollectors": [
-        "deployment-health"
+      "evidence": [
+        {
+          "id": "ev-one-small-ai-workforce-deployment-health-cb25498-837e013d",
+          "digest": "243956de7f4a4c504325d31d5815d47f511a3f253bd9bf993bc135eb89f38eea",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
       ],
+      "missingCollectors": [],
       "method": "manual-test",
       "routedTo": "Joshua Small",
-      "status": "waiting for evidence"
+      "status": "ready for verifier"
     },
     {
       "gate": "e2e-critical-workflows",
@@ -1267,40 +1371,10 @@
       "humanOnly": false,
       "evidence": [
         {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-2f66b9c8",
-          "digest": "e6b601e2d8e5dd75c33d7faed769a934378371f163d2891f7af272a0ef72a6da",
+          "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
+          "digest": "99e8bad882b940e0e51d5d6bffade1bb049df6edc910139bb74149cc85678245",
           "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-61ee42d8",
-          "digest": "637c0994687ed6f43cd55d387d667334cdaec0170f0da47f3123d9fa6c9b665f",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-          "digest": "a76c9eaffaa94bc3998c4b6855028388635a62c01dbffaa72598d96d7ad57d88",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-821d76cd",
-          "digest": "b39fd41dc939fa6789501a0029aa933ee297fb7be67193b762c15885aa3673e5",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-b96eb217",
-          "digest": "de3253e8b7f10661e7af535a1c162433b75ea2a081902831f9a7600263f8341d",
-          "collector": "build-test",
-          "result": "unavailable"
-        },
-        {
-          "id": "ev-one-small-ai-workforce-build-test-c70d8b1-dfd953a4",
-          "digest": "54a8c6296be8c93c2d04b42231f693539d9b40835cdfaee39d62dafb992f0962",
-          "collector": "build-test",
-          "result": "unavailable"
+          "result": "inconclusive"
         }
       ],
       "missingCollectors": [],

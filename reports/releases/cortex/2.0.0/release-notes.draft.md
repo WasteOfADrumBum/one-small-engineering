@@ -1,6 +1,6 @@
 # Cortex 2.0.0 release notes (draft)
 
-> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 19 applicable gates independently verified (0%); 3 open blocker(s). Generated 2026-11-25T17:42:13Z.
+> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 19 applicable gates independently verified (0%); 17 open blocker(s). Generated 2026-12-21T06:51:13Z.
 
 ## Highlights
 

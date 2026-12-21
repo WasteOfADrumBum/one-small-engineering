@@ -1,37 +1,37 @@
 {
   "kind": "one-small-engineering/verification-project",
-  "asOf": "2026-11-11T13:12:06Z",
+  "asOf": "2026-12-21T06:51:17Z",
   "id": "cortex",
   "name": "Cortex",
   "tier": "application",
   "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
   "target": {
-    "sha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+    "sha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
     "source": "live head of main",
-    "liveSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+    "liveSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
     "drift": null
   },
   "readiness": {
-    "percentage": 100,
-    "previousPercentage": 100,
-    "applicableGates": 17,
-    "verifiedGates": 17,
-    "eligibility": "released",
+    "percentage": 0,
+    "previousPercentage": 0,
+    "applicableGates": 19,
+    "verifiedGates": 0,
+    "eligibility": "not-eligible",
     "ownershipValid": true
   },
   "gateStates": {
-    "independently_verified": 17,
-    "passed_by_builder": 0,
+    "independently_verified": 0,
+    "passed_by_builder": 2,
     "failed": 0,
-    "inconclusive": 0,
-    "not_tested": 0,
-    "not_applicable": 3
+    "inconclusive": 13,
+    "not_tested": 4,
+    "not_applicable": 1
   },
   "gates": [
     {
       "id": "scope-complete",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -39,106 +39,248 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ops-pr-39 is 38 days old (window 30 days)",
+        "current evidence: cortex-finances-pr-40 is 38 days old (window 30 days)",
+        "current evidence: cortex-news-pr-41 is 38 days old (window 30 days)",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "current evidence: cortex-release-prep-pr-44 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "automated-checks",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "full",
       "manualReviewRequired": false,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-build-test-ec49fd7-736062d9",
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
           "collector": "build-test",
-          "result": "pass",
-          "executedAt": "2026-10-27T01:54:43Z",
-          "summary": "build and test: 1 check(s) passed"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "build and test: project code was not executed"
         },
         {
-          "id": "ev-cortex-ci-results-ec49fd7-330a5ec7",
+          "id": "ev-cortex-ci-results-6a00b71-c4dd8030",
           "collector": "ci-results",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:00Z",
-          "summary": "CI results: not readable"
+          "result": "pass",
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "CI check runs: 8 check(s) passed"
         },
         {
-          "id": "ev-cortex-lint-format-types-ec49fd7-de308fcc",
+          "id": "ev-cortex-lint-format-types-6a00b71-26a1cb72",
           "collector": "lint-format-types",
           "result": "inconclusive",
-          "executedAt": "2026-10-27T01:54:43Z",
-          "summary": "lint, format and types: none configured"
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "lint, format and types: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-build-test-dde02a6-55b355ae",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-ci-results-dde02a6-bb592105",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-dde02a6-6338d959",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-8b58e2c-69895996",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-ci-results-8b58e2c-2b1930d7",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-8b58e2c-a1a4cdbf",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09fd343-0ab49233",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-ci-results-09fd343-e8306381",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-09fd343-7ac6de0d",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-ci-results-0999fb9-5dcdda67",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-0999fb9-11eb5be0",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-0999fb9-07fc3cd8",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09257f1-2c1abd2d",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-ci-results-09257f1-e3e81538",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-09257f1-819e6f37",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "security-privacy-review",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "passed_by_builder",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-secret-scan-ec49fd7-b392d9b7",
+          "id": "ev-cortex-dependency-audit-6a00b71-7f241280",
+          "collector": "dependency-audit",
+          "result": "pass",
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0"
+        },
+        {
+          "id": "ev-cortex-secret-scan-6a00b71-cdfad4e3",
           "collector": "secret-scan",
           "result": "pass",
-          "executedAt": "2026-10-27T01:54:43Z",
+          "executedAt": "2026-12-20T18:25:43Z",
           "summary": "secret scan: 3 check(s) passed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-cortex-dependency-audit-ec49fd7-7cd263c6",
-          "reason": "expired 2026-11-03"
+          "id": "ev-cortex-dependency-audit-dde02a6-6d8c051c",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
         },
         {
-          "id": "ev-cortex-dependency-audit-ec49fd7-7e30241d",
-          "reason": "expired 2026-11-03"
+          "id": "ev-cortex-secret-scan-dde02a6-591b788c",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-dependency-audit-8b58e2c-7fceba47",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-8b58e2c-1046b263",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-dependency-audit-09fd343-ef21bbab",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-09fd343-d3e700b2",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-dependency-audit-0999fb9-f88edb4a",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-0999fb9-2c3bf17a",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-dependency-audit-09257f1-72c5736a",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-09257f1-333f1fbe",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "current evidence: cortex-finances-pr-40 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "wcag-22-aa",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-accessibility-ec49fd7-81ba90a1",
+          "id": "ev-cortex-accessibility-6a00b71-e741c260",
           "collector": "accessibility",
           "result": "inconclusive",
-          "executedAt": "2026-10-27T01:54:43Z",
-          "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive"
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-accessibility-dde02a6-c421cef3",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-accessibility-8b58e2c-bca7d212",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-accessibility-09fd343-e2aec49e",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-accessibility-0999fb9-6cb66f52",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-accessibility-09257f1-c966eb8f",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "keyboard-screen-reader",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -146,14 +288,18 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "responsive-layouts",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -161,83 +307,163 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "critical-workflows",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "blocked",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-build-test-ec49fd7-736062d9",
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
           "collector": "build-test",
-          "result": "pass",
-          "executedAt": "2026-10-27T01:54:43Z",
-          "summary": "build and test: 1 check(s) passed"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "build and test: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-build-test-dde02a6-55b355ae",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-8b58e2c-69895996",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09fd343-0ab49233",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-0999fb9-11eb5be0",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09257f1-2c1abd2d",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "current evidence: cortex-finances-pr-40 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
+      ],
+      "nextAction": "Resolve auto-critical-workflows-unverified, then verify."
     },
     {
       "id": "production-deployment",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-deployment-health-ec49fd7-80f95d1a",
+          "id": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
           "collector": "deployment-health",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:06Z",
-          "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T18:25:44Z",
+          "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-deployment-health-dde02a6-d83cad4f",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-8b58e2c-a8cabb04",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-ed750c2a",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-d7e4160b",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-a89c2e98",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-vercel-prod-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "documentation-accurate",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-documentation-ec49fd7-f2ca9d57",
+          "id": "ev-cortex-documentation-6a00b71-4d52c39e",
           "collector": "documentation",
           "result": "inconclusive",
-          "executedAt": "2026-10-27T01:54:43Z",
+          "executedAt": "2026-12-20T18:25:44Z",
           "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-documentation-dde02a6-e9c709b6",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-documentation-8b58e2c-133f02c5",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-documentation-09fd343-e58eddb6",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-documentation-0999fb9-140b03df",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-documentation-09257f1-4965ed40",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-release-prep-pr-44 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "no-release-blockers",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "not_tested",
+      "engineState": "blocked",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -245,14 +471,18 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-release-prep-pr-44 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Record why the gate is blocked, resolve it, then verify."
     },
     {
       "id": "authentication",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "not_tested",
+      "engineState": "in_progress",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -260,14 +490,17 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "evidence for this gate",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. Evidence (cortex-brain-task #40 and #42: dashboard key on every new route, bearer token on ingest) is listed in the release package; refs are left off this gate because the generated report line trips the gitleaks generic-api-key rule"
+      ],
+      "nextAction": "Finish the work and record evidence, then have the verifier re-check."
     },
     {
       "id": "authorization-boundaries",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -275,37 +508,67 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "sensitive-data-handling",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "passed_by_builder",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-secret-scan-ec49fd7-b392d9b7",
+          "id": "ev-cortex-secret-scan-6a00b71-cdfad4e3",
           "collector": "secret-scan",
           "result": "pass",
-          "executedAt": "2026-10-27T01:54:43Z",
+          "executedAt": "2026-12-20T18:25:43Z",
           "summary": "secret scan: 3 check(s) passed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-secret-scan-dde02a6-591b788c",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-8b58e2c-1046b263",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-09fd343-d3e700b2",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-0999fb9-2c3bf17a",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-secret-scan-09257f1-333f1fbe",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-finances-pr-40 is 38 days old (window 30 days)",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "api-integration-security",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -313,14 +576,19 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "current evidence: cortex-ops-pr-39 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "integration-failure-handling",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -328,85 +596,149 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ops-pr-39 is 38 days old (window 30 days)",
+        "current evidence: cortex-news-pr-41 is 38 days old (window 30 days)",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "backup-recovery",
-      "state": "not_applicable",
-      "engineState": "not_applicable",
-      "applicable": false,
+      "state": "not_tested",
+      "engineState": "blocked",
+      "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-finances-pr-40 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
+      ],
+      "nextAction": "Record why the gate is blocked, resolve it, then verify."
     },
     {
       "id": "audit-logging",
-      "state": "not_applicable",
-      "engineState": "not_applicable",
-      "applicable": false,
+      "state": "not_tested",
+      "engineState": "blocked",
+      "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
+      ],
+      "nextAction": "Record why the gate is blocked, resolve it, then verify."
     },
     {
       "id": "deployment-rollback",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-deployment-health-ec49fd7-80f95d1a",
+          "id": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
           "collector": "deployment-health",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:07:06Z",
-          "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T18:25:44Z",
+          "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-deployment-health-dde02a6-d83cad4f",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-8b58e2c-a8cabb04",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-ed750c2a",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-d7e4160b",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-deployment-health-09fd343-a89c2e98",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-vercel-prod-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "e2e-critical-workflows",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-cortex-build-test-ec49fd7-736062d9",
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
           "collector": "build-test",
-          "result": "pass",
-          "executedAt": "2026-10-27T01:54:43Z",
-          "summary": "build and test: 1 check(s) passed"
+          "result": "inconclusive",
+          "executedAt": "2026-12-20T18:25:43Z",
+          "summary": "build and test: project code was not executed"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-cortex-build-test-dde02a6-55b355ae",
+          "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-8b58e2c-69895996",
+          "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09fd343-0ab49233",
+          "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-0999fb9-11eb5be0",
+          "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+        },
+        {
+          "id": "ev-cortex-build-test-09257f1-2c1abd2d",
+          "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days)",
+        "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "user-data-isolation",
@@ -424,48 +756,357 @@
       "nextAction": null
     }
   ],
-  "missingVerification": [],
+  "missingVerification": [
+    "scope-complete",
+    "automated-checks",
+    "security-privacy-review",
+    "wcag-22-aa",
+    "keyboard-screen-reader",
+    "responsive-layouts",
+    "critical-workflows",
+    "production-deployment",
+    "documentation-accurate",
+    "no-release-blockers",
+    "authentication",
+    "authorization-boundaries",
+    "sensitive-data-handling",
+    "api-integration-security",
+    "integration-failure-handling",
+    "backup-recovery",
+    "audit-logging",
+    "deployment-rollback",
+    "e2e-critical-workflows"
+  ],
   "staleEvidence": [
     {
-      "id": "ev-cortex-dependency-audit-ec49fd7-7cd263c6",
-      "reason": "expired 2026-11-03"
+      "id": "ev-cortex-build-test-dde02a6-55b355ae",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
     },
     {
-      "id": "ev-cortex-dependency-audit-ec49fd7-7e30241d",
-      "reason": "expired 2026-11-03"
+      "id": "ev-cortex-ci-results-dde02a6-bb592105",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-lint-format-types-dde02a6-6338d959",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-build-test-8b58e2c-69895996",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-ci-results-8b58e2c-2b1930d7",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-lint-format-types-8b58e2c-a1a4cdbf",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-build-test-09fd343-0ab49233",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-ci-results-09fd343-e8306381",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-lint-format-types-09fd343-7ac6de0d",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-ci-results-0999fb9-5dcdda67",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-build-test-0999fb9-11eb5be0",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-lint-format-types-0999fb9-07fc3cd8",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-build-test-09257f1-2c1abd2d",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-ci-results-09257f1-e3e81538",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-lint-format-types-09257f1-819e6f37",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-dependency-audit-dde02a6-6d8c051c",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-secret-scan-dde02a6-591b788c",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-dependency-audit-8b58e2c-7fceba47",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-secret-scan-8b58e2c-1046b263",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-dependency-audit-09fd343-ef21bbab",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-secret-scan-09fd343-d3e700b2",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-dependency-audit-0999fb9-f88edb4a",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-secret-scan-0999fb9-2c3bf17a",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-dependency-audit-09257f1-72c5736a",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-secret-scan-09257f1-333f1fbe",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-accessibility-dde02a6-c421cef3",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-accessibility-8b58e2c-bca7d212",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-accessibility-09fd343-e2aec49e",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-accessibility-0999fb9-6cb66f52",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-accessibility-09257f1-c966eb8f",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-deployment-health-dde02a6-d83cad4f",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-deployment-health-8b58e2c-a8cabb04",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-deployment-health-09fd343-ed750c2a",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-deployment-health-09fd343-d7e4160b",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-deployment-health-09fd343-a89c2e98",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-documentation-dde02a6-e9c709b6",
+      "reason": "collected for dde02a6, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-documentation-8b58e2c-133f02c5",
+      "reason": "collected for 8b58e2c, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-documentation-09fd343-e58eddb6",
+      "reason": "collected for 09fd343, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-documentation-0999fb9-140b03df",
+      "reason": "collected for 0999fb9, not the evaluated commit 6a00b71"
+    },
+    {
+      "id": "ev-cortex-documentation-09257f1-4965ed40",
+      "reason": "collected for 09257f1, not the evaluated commit 6a00b71"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "id": "auto-critical-workflows-unverified",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "workflow",
+      "description": "Critical workflows are not independently verified (critical-workflows, e2e-critical-workflows)."
+    },
+    {
+      "id": "auto-missing-verification",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "evidence",
+      "description": "4 applicable pre-publication gate(s) lack current independent verification."
+    },
+    {
+      "id": "auto-owner-approval",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "approval",
+      "description": "Joshua Small's approval is not recorded (approval is pending). Only the owner approves a release."
+    },
+    {
+      "id": "auto-stale-api-integration-security",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "api-integration-security: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); current evidence: cortex-ops-pr-39 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-authorization-boundaries",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "authorization-boundaries: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-automated-checks",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "automated-checks: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-deployment-rollback",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "deployment-rollback: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-vercel-prod-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-documentation-accurate",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "documentation-accurate: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-release-prep-pr-44 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-e2e-critical-workflows",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "e2e-critical-workflows: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-integration-failure-handling",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "integration-failure-handling: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ops-pr-39 is 38 days old (window 30 days); current evidence: cortex-news-pr-41 is 38 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-keyboard-screen-reader",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "keyboard-screen-reader: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-production-deployment",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "production-deployment: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-vercel-prod-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-responsive-layouts",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "responsive-layouts: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-scope-complete",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "scope-complete: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ops-pr-39 is 38 days old (window 30 days); current evidence: cortex-finances-pr-40 is 38 days old (window 30 days); current evidence: cortex-news-pr-41 is 38 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); current evidence: cortex-release-prep-pr-44 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-security-privacy-review",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "security-privacy-review: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); current evidence: cortex-finances-pr-40 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-sensitive-data-handling",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "sensitive-data-handling: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-finances-pr-40 is 38 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    },
+    {
+      "id": "auto-stale-wcag-22-aa",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "wcag-22-aa: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 38 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation."
+    }
+  ],
   "blockersBySeverity": {
     "critical": 0,
     "high": 0,
     "medium": 0,
     "low": 0,
-    "unclassified": 0
+    "unclassified": 17
   },
   "mergeEligible": false,
-  "releaseEligible": true,
+  "releaseEligible": false,
   "lastVerification": null,
-  "lastCollection": "2026-10-28T21:07:06Z",
-  "nextAction": "None",
+  "lastCollection": "2026-12-20T18:25:44Z",
+  "nextAction": "Test the critical workflows on the candidate commit (critical-workflows, e2e-critical-workflows) and have the verifier record the result.",
   "findings": [
     {
-      "id": "cortex:accessibility:ec49fd7",
+      "id": "cortex:accessibility:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "collector": "accessibility",
-      "evidenceId": "ev-cortex-accessibility-ec49fd7-81ba90a1",
+      "evidenceId": "ev-cortex-accessibility-6a00b71-e741c260",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
         "wcag-22-aa"
       ],
       "releaseImpact": "blocks verification of wcag-22-aa",
-      "title": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector accessibility --execute",
+      "title": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector accessibility",
       "rootCause": null,
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "proposedFix": null,
       "acceptance": "The accessibility collector reports pass at the new commit, and the verifier records it for wcag-22-aa.",
       "verification": [
@@ -473,46 +1114,50 @@
       ]
     },
     {
-      "id": "cortex:ci-results:ec49fd7",
+      "id": "cortex:build-test:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "collector": "ci-results",
-      "evidenceId": "ev-cortex-ci-results-ec49fd7-330a5ec7",
-      "kind": "access",
-      "severity": "unclassified",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
+      "collector": "build-test",
+      "evidenceId": "ev-cortex-build-test-6a00b71-8f665894",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
-        "automated-checks"
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
       ],
-      "releaseImpact": "blocks verification of automated-checks",
-      "title": "CI results: not readable",
-      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector ci-results",
+      "releaseImpact": "blocks verification of automated-checks, critical-workflows, e2e-critical-workflows",
+      "title": "build and test: project code was not executed",
+      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector build-test",
       "rootCause": null,
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "proposedFix": null,
-      "acceptance": "The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.",
+      "acceptance": "The build-test collector reports pass at the new commit, and the verifier records it for automated-checks, critical-workflows, e2e-critical-workflows.",
       "verification": [
-        "automated-checks: re-executed by the verifier"
+        "automated-checks: re-executed by the verifier",
+        "critical-workflows: manual review by the verifier",
+        "e2e-critical-workflows: manual review by the verifier"
       ]
     },
     {
-      "id": "cortex:deployment-health:ec49fd7",
+      "id": "cortex:deployment-health:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "collector": "deployment-health",
-      "evidenceId": "ev-cortex-deployment-health-ec49fd7-80f95d1a",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "releaseImpact": "blocks verification of deployment-rollback, production-deployment",
-      "title": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "title": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector deployment-health",
       "rootCause": null,
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "proposedFix": null,
       "acceptance": "The deployment-health collector reports pass at the new commit, and the verifier records it for deployment-rollback, production-deployment.",
       "verification": [
@@ -521,12 +1166,12 @@
       ]
     },
     {
-      "id": "cortex:documentation:ec49fd7",
+      "id": "cortex:documentation:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "collector": "documentation",
-      "evidenceId": "ev-cortex-documentation-ec49fd7-f2ca9d57",
+      "evidenceId": "ev-cortex-documentation-6a00b71-4d52c39e",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -534,7 +1179,7 @@
       ],
       "releaseImpact": "blocks verification of documentation-accurate",
       "title": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector documentation --execute",
+      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector documentation",
       "rootCause": null,
       "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
       "proposedFix": null,
@@ -544,22 +1189,22 @@
       ]
     },
     {
-      "id": "cortex:lint-format-types:ec49fd7",
+      "id": "cortex:lint-format-types:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "collector": "lint-format-types",
-      "evidenceId": "ev-cortex-lint-format-types-ec49fd7-de308fcc",
+      "evidenceId": "ev-cortex-lint-format-types-6a00b71-26a1cb72",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
         "automated-checks"
       ],
       "releaseImpact": "blocks verification of automated-checks",
-      "title": "lint, format and types: none configured",
-      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector lint-format-types --execute",
+      "title": "lint, format and types: project code was not executed",
+      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector lint-format-types",
       "rootCause": null,
-      "failureReason": "the project declares no lint, format check or type check script",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "proposedFix": null,
       "acceptance": "The lint-format-types collector reports pass at the new commit, and the verifier records it for automated-checks.",
       "verification": [
@@ -567,27 +1212,305 @@
       ]
     },
     {
-      "id": "cortex:repo-structure:ec49fd7",
+      "id": "cortex:repo-structure:6a00b71",
       "project": "cortex",
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "collector": "repo-structure",
-      "evidenceId": "ev-cortex-repo-structure-ec49fd7-cae23b60",
+      "evidenceId": "ev-cortex-repo-structure-6a00b71-21376904",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [],
       "releaseImpact": "context only; no gate depends on it",
-      "title": "repository structure: 3 of 5 check(s) passed; 2 not run or inconclusive",
-      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector repo-structure --execute",
+      "title": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "reproduction": "node scripts/verify/cli.mjs run --project cortex --collector repo-structure",
       "rootCause": null,
-      "failureReason": "not run or inconclusive: license (absent); workflows (no GitHub Actions workflows)",
+      "failureReason": "not run or inconclusive: license (absent)",
       "proposedFix": null,
       "acceptance": "The repo-structure collector reports pass.",
       "verification": []
     }
   ],
   "verifications": [],
-  "relatedPullRequests": [],
+  "relatedPullRequests": [
+    {
+      "number": 63,
+      "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/63",
+      "draft": false
+    }
+  ],
   "remediation": [],
-  "verificationRequests": []
+  "verificationRequests": [
+    {
+      "gate": "scope-complete",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "automated-checks",
+      "automation": "full",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
+          "digest": "f1cb5287ddb5ac8e40362bb821a18451925af977595c79c1f1cc110fb65be068",
+          "collector": "build-test",
+          "result": "inconclusive"
+        },
+        {
+          "id": "ev-cortex-ci-results-6a00b71-c4dd8030",
+          "digest": "897f386d4ca23fafb3357ff300c776d4d3aeb1f906b2c59b76edb45a7098af4c",
+          "collector": "ci-results",
+          "result": "pass"
+        },
+        {
+          "id": "ev-cortex-lint-format-types-6a00b71-26a1cb72",
+          "digest": "f79f4f6d4d05133305b01dfc8633dc81be64abeeef8ba93f63a101c130f903e4",
+          "collector": "lint-format-types",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "re-executed",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "security-privacy-review",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-dependency-audit-6a00b71-7f241280",
+          "digest": "e006f64a768aa2ed5597ebf25f3e1fb44b6edb34765a4261849011ac3420d8d8",
+          "collector": "dependency-audit",
+          "result": "pass"
+        },
+        {
+          "id": "ev-cortex-secret-scan-6a00b71-cdfad4e3",
+          "digest": "28c76cf55b077a4f083c93be22a441d6093d08c86680a77c8c6830bddeb83a4d",
+          "collector": "secret-scan",
+          "result": "pass"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "wcag-22-aa",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-accessibility-6a00b71-e741c260",
+          "digest": "2b07bcd3ac3b8fc14c3f4e6fd1d9467d9eefc04add56d068325831eefa0c34f9",
+          "collector": "accessibility",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "keyboard-screen-reader",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "responsive-layouts",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "critical-workflows",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
+          "digest": "f1cb5287ddb5ac8e40362bb821a18451925af977595c79c1f1cc110fb65be068",
+          "collector": "build-test",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "production-deployment",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
+          "digest": "0033dda4a2bd50aec46a216b2a6984d0c81959188a5eac093767df8c512a5d99",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "documentation-accurate",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-documentation-6a00b71-4d52c39e",
+          "digest": "a85fc395c910d024d39956a03ababbe44fee44447264247b48103a3c4ba54f5a",
+          "collector": "documentation",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "no-release-blockers",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "authentication",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "authorization-boundaries",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "sensitive-data-handling",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-secret-scan-6a00b71-cdfad4e3",
+          "digest": "28c76cf55b077a4f083c93be22a441d6093d08c86680a77c8c6830bddeb83a4d",
+          "collector": "secret-scan",
+          "result": "pass"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "api-integration-security",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "integration-failure-handling",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "backup-recovery",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "audit-logging",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "deployment-rollback",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
+          "digest": "0033dda4a2bd50aec46a216b2a6984d0c81959188a5eac093767df8c512a5d99",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "e2e-critical-workflows",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-cortex-build-test-6a00b71-8f665894",
+          "digest": "f1cb5287ddb5ac8e40362bb821a18451925af977595c79c1f1cc110fb65be068",
+          "collector": "build-test",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    }
+  ]
 }

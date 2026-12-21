@@ -1,19 +1,19 @@
 # One Small ModsPack: issue reports
 
-As of 2026-11-11T13:12:06Z, commit 80cc269ebb7c20aca5f6ca03214954726fb494f7. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
+As of 2026-12-21T06:51:17Z, commit 03ab44a4f4be78e8298371eaabdb4d35cf1874a0. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
 
-## accessibility: 1 of 4 check(s) passed; 3 not run or inconclusive
+## build and test: project code was not executed
 
 - Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
-- Commit: 80cc269ebb7c20aca5f6ca03214954726fb494f7
-- Gate(s): wcag-22-aa
-- Severity: low; kind: evidence-gap; release impact: blocks verification of wcag-22-aa
-- Evidence: ev-one-small-mods-pack-accessibility-80cc269-ca3183a8
+- Commit: 03ab44a4f4be78e8298371eaabdb4d35cf1874a0
+- Gate(s): automated-checks, critical-workflows
+- Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks, critical-workflows
+- Evidence: ev-one-small-mods-pack-build-test-03ab44a-833c01b9
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-mods-pack --collector accessibility --execute
+node scripts/verify/cli.mjs run --project one-small-mods-pack --collector build-test
 ```
 
 ### Root cause
@@ -22,7 +22,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); site:check (browser accessibility and layout checks) (needs a browser; not run by the collector); manual review (Screen reader (NVDA or similar), real 200%/400% zoom, text spacing and Windows forced-colors review of the generated documentation site.)
+execution is disabled for this run (pass --execute in an isolated job to run project commands)
 
 ### Proposed fix
 
@@ -30,20 +30,21 @@ No fix proposed by automation. A person decides the fix.
 
 ### Acceptance criteria
 
-The accessibility collector reports pass at the new commit, and the verifier records it for wcag-22-aa.
+The build-test collector reports pass at the new commit, and the verifier records it for automated-checks, critical-workflows.
 
 ### Verification required
 
-- wcag-22-aa: manual review by the verifier
+- automated-checks: re-executed by the verifier
+- critical-workflows: manual review by the verifier
 
 
-## CI results: not readable
+## CI check runs: 1 of 15 check(s) failed
 
 - Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
-- Commit: 80cc269ebb7c20aca5f6ca03214954726fb494f7
+- Commit: 03ab44a4f4be78e8298371eaabdb4d35cf1874a0
 - Gate(s): automated-checks
-- Severity: unclassified; kind: access; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-mods-pack-ci-results-80cc269-bd14b314
+- Severity: high; kind: defect; release impact: blocks verification of automated-checks
+- Evidence: ev-one-small-mods-pack-ci-results-03ab44a-bb204679
 
 ### Reproduction
 
@@ -53,11 +54,11 @@ node scripts/verify/cli.mjs run --project one-small-mods-pack --collector ci-res
 
 ### Root cause
 
-Not established. The collector could not decide; see the failure reason.
+publish: completed/failure
 
 ### Failure reason
 
-check runs: the token was rejected (HTTP 401); it is missing, expired or revoked
+failed: publish
 
 ### Proposed fix
 
@@ -72,53 +73,18 @@ The ci-results collector reports pass at the new commit, and the verifier record
 - automated-checks: re-executed by the verifier
 
 
-## compatibility: 1 of 3 check(s) failed
-
-- Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
-- Commit: 80cc269ebb7c20aca5f6ca03214954726fb494f7
-- Gate(s): runtime-compatibility
-- Severity: medium; kind: defect; release impact: blocks verification of runtime-compatibility
-- Evidence: ev-one-small-mods-pack-compatibility-80cc269-fff1571b
-
-### Reproduction
-
-```text
-node scripts/verify/cli.mjs run --project one-small-mods-pack --collector compatibility --execute
-```
-
-### Root cause
-
-CI tests the engines floor: floor 20, CI Node 22
-
-### Failure reason
-
-failed: CI tests the engines floor
-
-### Proposed fix
-
-No fix proposed by automation. A person decides the fix.
-
-### Acceptance criteria
-
-The compatibility collector reports pass at the new commit, and the verifier records it for runtime-compatibility.
-
-### Verification required
-
-- runtime-compatibility: manual review by the verifier
-
-
 ## documentation: 5 of 6 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
-- Commit: 80cc269ebb7c20aca5f6ca03214954726fb494f7
+- Commit: 03ab44a4f4be78e8298371eaabdb4d35cf1874a0
 - Gate(s): documentation-accurate, public-docs-accurate, upgrade-rollback-uninstall-docs
 - Severity: low; kind: evidence-gap; release impact: blocks verification of documentation-accurate, public-docs-accurate, upgrade-rollback-uninstall-docs
-- Evidence: ev-one-small-mods-pack-documentation-80cc269-c7ec0915
+- Evidence: ev-one-small-mods-pack-documentation-03ab44a-e8cfb5b7
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-mods-pack --collector documentation --execute
+node scripts/verify/cli.mjs run --project one-small-mods-pack --collector documentation
 ```
 
 ### Root cause
@@ -144,27 +110,62 @@ The documentation collector reports pass at the new commit, and the verifier rec
 - upgrade-rollback-uninstall-docs: manual review by the verifier
 
 
-## release packaging: 1 of 10 check(s) failed
+## lint, format and types: project code was not executed
 
 - Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
-- Commit: 80cc269ebb7c20aca5f6ca03214954726fb494f7
-- Gate(s): ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
-- Severity: medium; kind: defect; release impact: blocks verification of ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
-- Evidence: ev-one-small-mods-pack-release-packaging-80cc269-3663499d
+- Commit: 03ab44a4f4be78e8298371eaabdb4d35cf1874a0
+- Gate(s): automated-checks
+- Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks
+- Evidence: ev-one-small-mods-pack-lint-format-types-03ab44a-dfe00fbe
 
 ### Reproduction
 
 ```text
-npm run build && npm pack --dry-run --json --ignore-scripts
+node scripts/verify/cli.mjs run --project one-small-mods-pack --collector lint-format-types
 ```
 
 ### Root cause
 
-publish workflow: no workflow runs npm publish (1 workflow(s))
+Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-failed: publish workflow
+execution is disabled for this run (pass --execute in an isolated job to run project commands)
+
+### Proposed fix
+
+No fix proposed by automation. A person decides the fix.
+
+### Acceptance criteria
+
+The lint-format-types collector reports pass at the new commit, and the verifier records it for automated-checks.
+
+### Verification required
+
+- automated-checks: re-executed by the verifier
+
+
+## release packaging: 9 of 10 check(s) passed; 1 not run or inconclusive
+
+- Project: one-small-mods-pack (https://github.com/WasteOfADrumBum/one-small-mods-pack)
+- Commit: 03ab44a4f4be78e8298371eaabdb4d35cf1874a0
+- Gate(s): ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
+- Severity: low; kind: evidence-gap; release impact: blocks verification of ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
+- Evidence: ev-one-small-mods-pack-release-packaging-03ab44a-e89e644c
+
+### Reproduction
+
+```text
+node scripts/verify/cli.mjs run --project one-small-mods-pack --collector release-packaging
+```
+
+### Root cause
+
+Not established. The collector could not decide; see the failure reason.
+
+### Failure reason
+
+not run or inconclusive: npm pack contents (execution is disabled for this run (pack runs the build))
 
 ### Proposed fix
 

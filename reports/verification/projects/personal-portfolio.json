@@ -1,37 +1,37 @@
 {
   "kind": "one-small-engineering/verification-project",
-  "asOf": "2026-11-11T13:12:06Z",
+  "asOf": "2026-12-21T06:51:17Z",
   "id": "personal-portfolio",
   "name": "Personal Portfolio",
   "tier": "showcase",
   "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
   "target": {
-    "sha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+    "sha": "942af458b90edc4c45af4854e94599245f8c2c1e",
     "source": "live head of main",
-    "liveSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
-    "drift": "registry snapshot is 684ef3c; live head is 56ea76e (registry sync refreshes it)"
+    "liveSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
+    "drift": null
   },
   "readiness": {
-    "percentage": 100,
-    "previousPercentage": 100,
+    "percentage": 0,
+    "previousPercentage": 0,
     "applicableGates": 10,
-    "verifiedGates": 10,
-    "eligibility": "released",
+    "verifiedGates": 0,
+    "eligibility": "not-eligible",
     "ownershipValid": true
   },
   "gateStates": {
-    "independently_verified": 10,
-    "passed_by_builder": 0,
-    "failed": 0,
-    "inconclusive": 0,
+    "independently_verified": 0,
+    "passed_by_builder": 1,
+    "failed": 1,
+    "inconclusive": 8,
     "not_tested": 0,
     "not_applicable": 0
   },
   "gates": [
     {
       "id": "scope-complete",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -39,148 +39,250 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-approval-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "automated-checks",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "full",
       "manualReviewRequired": false,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-personal-portfolio-build-test-56ea76e-03122acd",
+          "id": "ev-personal-portfolio-build-test-942af45-eff7fa5c",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:16Z",
+          "executedAt": "2026-12-20T00:38:54Z",
           "summary": "build and test: project code was not executed"
         },
         {
-          "id": "ev-personal-portfolio-ci-results-56ea76e-ea76ee50",
+          "id": "ev-personal-portfolio-ci-results-942af45-8d552ac2",
           "collector": "ci-results",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:52Z",
-          "summary": "CI results: not readable"
+          "result": "pass",
+          "executedAt": "2026-12-20T00:38:54Z",
+          "summary": "CI check runs: 12 check(s) passed"
         },
         {
-          "id": "ev-personal-portfolio-lint-format-types-56ea76e-4b2bfc2f",
+          "id": "ev-personal-portfolio-lint-format-types-942af45-1696bc64",
           "collector": "lint-format-types",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:16Z",
+          "executedAt": "2026-12-20T00:38:54Z",
           "summary": "lint, format and types: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-personal-portfolio-lint-format-types-684ef3c-ff61bbd5",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-build-test-db63bfa-407a8650",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-9f9d4de2",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-ci-results-db63bfa-648afba2",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-0bc913a4",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-lint-format-types-db63bfa-c560a24d",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-lint-format-types-684ef3c-3a80bae8",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-build-test-d1cc1aa-6e9f9167",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-de39ee7e",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-ci-results-d1cc1aa-08c5ada1",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-lint-format-types-d1cc1aa-4c8effbf",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-ci-results-e12c9e2-2ff90630",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-build-test-e12c9e2-b5d6adb1",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-lint-format-types-e12c9e2-39beffd2",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-build-test-e2cafea-b8d804a0",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-ci-results-e2cafea-eb04b2eb",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-lint-format-types-e2cafea-ad4f2e70",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-ci-results-a1cd382-7021c213",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-build-test-a1cd382-197b0e66",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-lint-format-types-a1cd382-15145baa",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-ci-run-1435e75 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "security-privacy-review",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "passed_by_builder",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-personal-portfolio-secret-scan-56ea76e-556244d6",
+          "id": "ev-personal-portfolio-dependency-audit-942af45-e561d119",
+          "collector": "dependency-audit",
+          "result": "pass",
+          "executedAt": "2026-12-20T00:38:56Z",
+          "summary": "dependency audit: critical 0, high 0, moderate 1, low 0, info 0"
+        },
+        {
+          "id": "ev-personal-portfolio-secret-scan-942af45-6b566ea0",
           "collector": "secret-scan",
           "result": "pass",
-          "executedAt": "2026-10-28T21:04:17Z",
+          "executedAt": "2026-12-20T00:38:56Z",
           "summary": "secret scan: 3 check(s) passed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-personal-portfolio-dependency-audit-56ea76e-a7e719b8",
-          "reason": "expired 2026-11-04"
+          "id": "ev-personal-portfolio-dependency-audit-db63bfa-42a1d0cb",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-dependency-audit-684ef3c-448e5446",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-secret-scan-db63bfa-b750e35c",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-secret-scan-684ef3c-a6bbdbf4",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-dependency-audit-d1cc1aa-3e893b28",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-secret-scan-684ef3c-c8ba0893",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-secret-scan-d1cc1aa-6b2eb224",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-dependency-audit-684ef3c-6a355138",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-dependency-audit-e12c9e2-9a4f9d88",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-secret-scan-e12c9e2-f1ec2fa9",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-dependency-audit-e2cafea-d949a2d0",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-secret-scan-e2cafea-192c2559",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-dependency-audit-a1cd382-da567ea9",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-secret-scan-a1cd382-1e46ac29",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-approval-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "wcag-22-aa",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-personal-portfolio-accessibility-56ea76e-a1e62722",
+          "id": "ev-personal-portfolio-accessibility-942af45-46cb8f5b",
           "collector": "accessibility",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:17Z",
-          "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive"
+          "executedAt": "2026-12-20T00:38:56Z",
+          "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-personal-portfolio-accessibility-684ef3c-baee89e7",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-accessibility-db63bfa-c0fe0337",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-accessibility-684ef3c-7f948fd0",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-accessibility-d1cc1aa-57f5cf47",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-accessibility-e12c9e2-f70a2b96",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-accessibility-e2cafea-e6ba6560",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-accessibility-a1cd382-6c88e95b",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-postdeploy-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "keyboard-screen-reader",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -188,14 +290,20 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-a11y-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "responsive-layouts",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -203,105 +311,171 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-a11y-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "critical-workflows",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-personal-portfolio-build-test-56ea76e-03122acd",
+          "id": "ev-personal-portfolio-build-test-942af45-eff7fa5c",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:16Z",
+          "executedAt": "2026-12-20T00:38:54Z",
           "summary": "build and test: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-9f9d4de2",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-build-test-db63bfa-407a8650",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-0bc913a4",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-build-test-d1cc1aa-6e9f9167",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
         },
         {
-          "id": "ev-personal-portfolio-build-test-684ef3c-de39ee7e",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-build-test-e12c9e2-b5d6adb1",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-build-test-e2cafea-b8d804a0",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-build-test-a1cd382-197b0e66",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: personal-portfolio-owner-report-2026-11-02 is 48 days old (window 30 days)",
+        "current evidence: pf-smoke-run-1435e75 is 48 days old (window 30 days)",
+        "current evidence: pf-owner-postdeploy-2026-11-02 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "production-deployment",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-personal-portfolio-deployment-health-56ea76e-439cbcc3",
+          "id": "ev-personal-portfolio-deployment-health-942af45-1d3347c9",
           "collector": "deployment-health",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:53Z",
-          "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive"
-        }
-      ],
-      "staleEvidence": [],
-      "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
-    },
-    {
-      "id": "documentation-accurate",
-      "state": "independently_verified",
-      "engineState": "verified",
-      "applicable": true,
-      "automation": "partial",
-      "manualReviewRequired": true,
-      "humanOnly": false,
-      "collectorEvidence": [
-        {
-          "id": "ev-personal-portfolio-documentation-56ea76e-85fea46c",
-          "collector": "documentation",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:17Z",
-          "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive"
+          "executedAt": "2026-12-21T00:46:31Z",
+          "summary": "deployment health: 1 of 3 check(s) passed; 2 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-personal-portfolio-documentation-684ef3c-b200612c",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-deployment-health-942af45-bae0a645",
+          "reason": "expired 2026-12-21"
         },
         {
-          "id": "ev-personal-portfolio-documentation-684ef3c-207e2e00",
-          "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+          "id": "ev-personal-portfolio-deployment-health-db63bfa-a73fc8aa",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-deployment-health-d1cc1aa-965bd8bb",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-deployment-health-d1cc1aa-8c040244",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-deployment-health-d1cc1aa-98ea7395",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "current evidence: personal-portfolio-vercel-1435e75 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
+    },
+    {
+      "id": "documentation-accurate",
+      "state": "failed",
+      "engineState": "unknown_stale",
+      "applicable": true,
+      "automation": "partial",
+      "manualReviewRequired": true,
+      "humanOnly": false,
+      "collectorEvidence": [
+        {
+          "id": "ev-personal-portfolio-documentation-942af45-0b0cda4f",
+          "collector": "documentation",
+          "result": "fail",
+          "executedAt": "2026-12-20T00:38:56Z",
+          "summary": "documentation: 1 of 4 check(s) failed"
+        }
+      ],
+      "staleEvidence": [
+        {
+          "id": "ev-personal-portfolio-documentation-db63bfa-b503dccc",
+          "reason": "collected for db63bfa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-documentation-d1cc1aa-9454b98f",
+          "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-documentation-e12c9e2-58beb16d",
+          "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-documentation-e2cafea-d15bdb26",
+          "reason": "collected for e2cafea, not the evaluated commit 942af45"
+        },
+        {
+          "id": "ev-personal-portfolio-documentation-a1cd382-449837bf",
+          "reason": "collected for a1cd382, not the evaluated commit 942af45"
+        }
+      ],
+      "verifications": [],
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: pf-repo-metadata is 59 days old (window 30 days)",
+        "current evidence: pf-readme-5f0a849 is 48 days old (window 30 days)",
+        "current evidence: pf-release-record-1435e75 is 48 days old (window 30 days)",
+        "current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "no-release-blockers",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -309,101 +483,308 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     }
   ],
-  "missingVerification": [],
+  "missingVerification": [
+    "scope-complete",
+    "automated-checks",
+    "security-privacy-review",
+    "wcag-22-aa",
+    "keyboard-screen-reader",
+    "responsive-layouts",
+    "critical-workflows",
+    "production-deployment",
+    "documentation-accurate",
+    "no-release-blockers"
+  ],
   "staleEvidence": [
     {
-      "id": "ev-personal-portfolio-lint-format-types-684ef3c-ff61bbd5",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-build-test-db63bfa-407a8650",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-build-test-684ef3c-9f9d4de2",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-ci-results-db63bfa-648afba2",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-build-test-684ef3c-0bc913a4",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-lint-format-types-db63bfa-c560a24d",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-lint-format-types-684ef3c-3a80bae8",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-build-test-d1cc1aa-6e9f9167",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-build-test-684ef3c-de39ee7e",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-ci-results-d1cc1aa-08c5ada1",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-dependency-audit-56ea76e-a7e719b8",
-      "reason": "expired 2026-11-04"
+      "id": "ev-personal-portfolio-lint-format-types-d1cc1aa-4c8effbf",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-dependency-audit-684ef3c-448e5446",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-ci-results-e12c9e2-2ff90630",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-secret-scan-684ef3c-a6bbdbf4",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-build-test-e12c9e2-b5d6adb1",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-secret-scan-684ef3c-c8ba0893",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-lint-format-types-e12c9e2-39beffd2",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-dependency-audit-684ef3c-6a355138",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-build-test-e2cafea-b8d804a0",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-accessibility-684ef3c-baee89e7",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-ci-results-e2cafea-eb04b2eb",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-accessibility-684ef3c-7f948fd0",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-lint-format-types-e2cafea-ad4f2e70",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-documentation-684ef3c-b200612c",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-ci-results-a1cd382-7021c213",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
     },
     {
-      "id": "ev-personal-portfolio-documentation-684ef3c-207e2e00",
-      "reason": "collected for 684ef3c, not the evaluated commit 56ea76e"
+      "id": "ev-personal-portfolio-build-test-a1cd382-197b0e66",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-lint-format-types-a1cd382-15145baa",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-dependency-audit-db63bfa-42a1d0cb",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-secret-scan-db63bfa-b750e35c",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-dependency-audit-d1cc1aa-3e893b28",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-secret-scan-d1cc1aa-6b2eb224",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-dependency-audit-e12c9e2-9a4f9d88",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-secret-scan-e12c9e2-f1ec2fa9",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-dependency-audit-e2cafea-d949a2d0",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-secret-scan-e2cafea-192c2559",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-dependency-audit-a1cd382-da567ea9",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-secret-scan-a1cd382-1e46ac29",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-accessibility-db63bfa-c0fe0337",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-accessibility-d1cc1aa-57f5cf47",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-accessibility-e12c9e2-f70a2b96",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-accessibility-e2cafea-e6ba6560",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-accessibility-a1cd382-6c88e95b",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-deployment-health-942af45-bae0a645",
+      "reason": "expired 2026-12-21"
+    },
+    {
+      "id": "ev-personal-portfolio-deployment-health-db63bfa-a73fc8aa",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-deployment-health-d1cc1aa-965bd8bb",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-deployment-health-d1cc1aa-8c040244",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-deployment-health-d1cc1aa-98ea7395",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-documentation-db63bfa-b503dccc",
+      "reason": "collected for db63bfa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-documentation-d1cc1aa-9454b98f",
+      "reason": "collected for d1cc1aa, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-documentation-e12c9e2-58beb16d",
+      "reason": "collected for e12c9e2, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-documentation-e2cafea-d15bdb26",
+      "reason": "collected for e2cafea, not the evaluated commit 942af45"
+    },
+    {
+      "id": "ev-personal-portfolio-documentation-a1cd382-449837bf",
+      "reason": "collected for a1cd382, not the evaluated commit 942af45"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "id": "auto-critical-workflows-unverified",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "workflow",
+      "description": "Critical workflows are not independently verified (critical-workflows)."
+    },
+    {
+      "id": "auto-stale-automated-checks",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "automated-checks: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-ci-run-1435e75 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-critical-workflows",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "critical-workflows: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: personal-portfolio-owner-report-2026-11-02 is 48 days old (window 30 days); current evidence: pf-smoke-run-1435e75 is 48 days old (window 30 days); current evidence: pf-owner-postdeploy-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-documentation-accurate",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "documentation-accurate: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-repo-metadata is 59 days old (window 30 days); current evidence: pf-readme-5f0a849 is 48 days old (window 30 days); current evidence: pf-release-record-1435e75 is 48 days old (window 30 days); current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-keyboard-screen-reader",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "keyboard-screen-reader: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); current evidence: pf-owner-a11y-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-no-release-blockers",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "no-release-blockers: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-production-deployment",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "production-deployment: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); current evidence: personal-portfolio-vercel-1435e75 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-responsive-layouts",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "responsive-layouts: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); current evidence: pf-owner-a11y-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-scope-complete",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "scope-complete: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); current evidence: pf-owner-approval-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-security-privacy-review",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "security-privacy-review: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); current evidence: pf-owner-approval-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-wcag-22-aa",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "wcag-22-aa: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 48 days old (window 30 days); current evidence: pf-owner-postdeploy-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    }
+  ],
   "blockersBySeverity": {
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 0,
-    "unclassified": 0
+    "low": 1,
+    "unclassified": 11
   },
   "mergeEligible": false,
-  "releaseEligible": true,
+  "releaseEligible": false,
   "lastVerification": null,
-  "lastCollection": "2026-10-28T21:06:53Z",
-  "nextAction": "None",
+  "lastCollection": "2026-12-21T00:46:31Z",
+  "nextAction": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
   "findings": [
     {
-      "id": "personal-portfolio:accessibility:56ea76e",
+      "id": "personal-portfolio:accessibility:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "accessibility",
-      "evidenceId": "ev-personal-portfolio-accessibility-56ea76e-a1e62722",
+      "evidenceId": "ev-personal-portfolio-accessibility-942af45-46cb8f5b",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
         "wcag-22-aa"
       ],
       "releaseImpact": "blocks verification of wcag-22-aa",
-      "title": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "title": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project personal-portfolio --collector accessibility",
       "rootCause": null,
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "proposedFix": null,
       "acceptance": "The accessibility collector reports pass at the new commit, and the verifier records it for wcag-22-aa.",
       "verification": [
@@ -411,12 +792,12 @@
       ]
     },
     {
-      "id": "personal-portfolio:build-test:56ea76e",
+      "id": "personal-portfolio:build-test:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "build-test",
-      "evidenceId": "ev-personal-portfolio-build-test-56ea76e-03122acd",
+      "evidenceId": "ev-personal-portfolio-build-test-942af45-eff7fa5c",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -436,45 +817,22 @@
       ]
     },
     {
-      "id": "personal-portfolio:ci-results:56ea76e",
+      "id": "personal-portfolio:deployment-health:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
-      "collector": "ci-results",
-      "evidenceId": "ev-personal-portfolio-ci-results-56ea76e-ea76ee50",
-      "kind": "access",
-      "severity": "unclassified",
-      "gates": [
-        "automated-checks"
-      ],
-      "releaseImpact": "blocks verification of automated-checks",
-      "title": "CI results: not readable",
-      "reproduction": "node scripts/verify/cli.mjs run --project personal-portfolio --collector ci-results",
-      "rootCause": null,
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "proposedFix": null,
-      "acceptance": "The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.",
-      "verification": [
-        "automated-checks: re-executed by the verifier"
-      ]
-    },
-    {
-      "id": "personal-portfolio:deployment-health:56ea76e",
-      "project": "personal-portfolio",
-      "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "deployment-health",
-      "evidenceId": "ev-personal-portfolio-deployment-health-56ea76e-439cbcc3",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-personal-portfolio-deployment-health-942af45-1d3347c9",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "production-deployment"
       ],
       "releaseImpact": "blocks verification of production-deployment",
-      "title": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
+      "title": "deployment health: 1 of 3 check(s) passed; 2 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project personal-portfolio --collector deployment-health",
       "rootCause": null,
-      "failureReason": "could not reach https://joshsmall-portfolio.vercel.app from this runner",
+      "failureReason": "not run or inconclusive: deployment configuration (no deployment configuration file found); deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "proposedFix": null,
       "acceptance": "The deployment-health collector reports pass at the new commit, and the verifier records it for production-deployment.",
       "verification": [
@@ -482,22 +840,22 @@
       ]
     },
     {
-      "id": "personal-portfolio:documentation:56ea76e",
+      "id": "personal-portfolio:documentation:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "documentation",
-      "evidenceId": "ev-personal-portfolio-documentation-56ea76e-85fea46c",
-      "kind": "evidence-gap",
+      "evidenceId": "ev-personal-portfolio-documentation-942af45-0b0cda4f",
+      "kind": "defect",
       "severity": "low",
       "gates": [
         "documentation-accurate"
       ],
       "releaseImpact": "blocks verification of documentation-accurate",
-      "title": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "title": "documentation: 1 of 4 check(s) failed",
       "reproduction": "node scripts/verify/cli.mjs run --project personal-portfolio --collector documentation",
-      "rootCause": null,
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "rootCause": "README install or usage section: heading naming install, usage, setup or getting started",
+      "failureReason": "failed: README install or usage section",
       "proposedFix": null,
       "acceptance": "The documentation collector reports pass at the new commit, and the verifier records it for documentation-accurate.",
       "verification": [
@@ -505,12 +863,12 @@
       ]
     },
     {
-      "id": "personal-portfolio:lint-format-types:56ea76e",
+      "id": "personal-portfolio:lint-format-types:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "lint-format-types",
-      "evidenceId": "ev-personal-portfolio-lint-format-types-56ea76e-4b2bfc2f",
+      "evidenceId": "ev-personal-portfolio-lint-format-types-942af45-1696bc64",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -528,53 +886,193 @@
       ]
     },
     {
-      "id": "personal-portfolio:repo-structure:56ea76e",
+      "id": "personal-portfolio:repo-structure:942af45",
       "project": "personal-portfolio",
       "repository": "https://github.com/WasteOfADrumBum/joshsmall-site",
-      "commitSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+      "commitSha": "942af458b90edc4c45af4854e94599245f8c2c1e",
       "collector": "repo-structure",
-      "evidenceId": "ev-personal-portfolio-repo-structure-56ea76e-fb62f904",
+      "evidenceId": "ev-personal-portfolio-repo-structure-942af45-005cf84c",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [],
       "releaseImpact": "context only; no gate depends on it",
-      "title": "repository structure: 3 of 5 check(s) passed; 2 not run or inconclusive",
+      "title": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project personal-portfolio --collector repo-structure",
       "rootCause": null,
-      "failureReason": "not run or inconclusive: license (absent); workflows (no GitHub Actions workflows)",
+      "failureReason": "not run or inconclusive: license (absent)",
       "proposedFix": null,
       "acceptance": "The repo-structure collector reports pass.",
       "verification": []
     }
   ],
   "verifications": [],
-  "relatedPullRequests": [
-    {
-      "number": 35,
-      "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/35",
-      "draft": false
-    },
-    {
-      "number": 38,
-      "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/38",
-      "draft": false
-    },
-    {
-      "number": 39,
-      "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/39",
-      "draft": false
-    },
-    {
-      "number": 42,
-      "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/42",
-      "draft": false
-    }
-  ],
+  "relatedPullRequests": [],
   "remediation": [
     {
       "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/17",
       "status": "draft PR: dependency advisories (next)"
     }
   ],
-  "verificationRequests": []
+  "verificationRequests": [
+    {
+      "gate": "scope-complete",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "automated-checks",
+      "automation": "full",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-build-test-942af45-eff7fa5c",
+          "digest": "08820f2444d301d3aed01aa01b12bef1c2e3d054d540bda759d14d82d93bebaa",
+          "collector": "build-test",
+          "result": "inconclusive"
+        },
+        {
+          "id": "ev-personal-portfolio-ci-results-942af45-8d552ac2",
+          "digest": "2319f3e3918b7c13f7e933aeb013438cf2e495451e6b8daab253e7486c8cf31d",
+          "collector": "ci-results",
+          "result": "pass"
+        },
+        {
+          "id": "ev-personal-portfolio-lint-format-types-942af45-1696bc64",
+          "digest": "85322925bdd9e42412621f6967ea96fcb84c9b0d3a3c1354bb07fe9b65be8bae",
+          "collector": "lint-format-types",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "re-executed",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "security-privacy-review",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-dependency-audit-942af45-e561d119",
+          "digest": "5baad49703bbe2e0227dd6aad1686505d68214e46d80ba7ed71f944a623c3b90",
+          "collector": "dependency-audit",
+          "result": "pass"
+        },
+        {
+          "id": "ev-personal-portfolio-secret-scan-942af45-6b566ea0",
+          "digest": "6e8267128f9e79eb5404d86dd58eafe2ac0cc425f1e3090f130599bf579c16b3",
+          "collector": "secret-scan",
+          "result": "pass"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "wcag-22-aa",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-accessibility-942af45-46cb8f5b",
+          "digest": "6dd1d7088fa08d94f2abb3eb9042daba513be581d8ee2c6377ea3c4475d24d24",
+          "collector": "accessibility",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "keyboard-screen-reader",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "responsive-layouts",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "critical-workflows",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-build-test-942af45-eff7fa5c",
+          "digest": "08820f2444d301d3aed01aa01b12bef1c2e3d054d540bda759d14d82d93bebaa",
+          "collector": "build-test",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "production-deployment",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-deployment-health-942af45-1d3347c9",
+          "digest": "bbb2cfd2df47e01103f67d484abfb661d93ca2c27a90770ddc582a6e720c4ad1",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "documentation-accurate",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-personal-portfolio-documentation-942af45-0b0cda4f",
+          "digest": "86fc5b7cb78dbe80669230028910687b45daa9e17969f54db77e48f333875c0f",
+          "collector": "documentation",
+          "result": "fail"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "no-release-blockers",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    }
+  ]
 }

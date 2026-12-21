@@ -1,14 +1,14 @@
 # One Small Photography: issue reports
 
-As of 2026-11-11T13:12:06Z, commit fa2d17fd66ee9bb3d92473dc68a6818ea284711b. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
+As of 2026-12-21T06:51:17Z, commit c1b9f3f6a801810924b59de3788dced657892d58. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
 
-## accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive
+## accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): wcag-22-aa
 - Severity: low; kind: evidence-gap; release impact: blocks verification of wcag-22-aa
-- Evidence: ev-one-small-photography-accessibility-fa2d17f-1abce92c
+- Evidence: ev-one-small-photography-accessibility-c1b9f3f-eae2a1b7
 
 ### Reproduction
 
@@ -22,7 +22,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)
+not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)
 
 ### Proposed fix
 
@@ -40,10 +40,10 @@ The accessibility collector reports pass at the new commit, and the verifier rec
 ## build and test: project code was not executed
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): automated-checks, critical-workflows
 - Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks, critical-workflows
-- Evidence: ev-one-small-photography-build-test-fa2d17f-6207ff46
+- Evidence: ev-one-small-photography-build-test-c1b9f3f-bac30c70
 
 ### Reproduction
 
@@ -73,48 +73,13 @@ The build-test collector reports pass at the new commit, and the verifier record
 - critical-workflows: manual review by the verifier
 
 
-## CI results: not readable
+## deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
-- Gate(s): automated-checks
-- Severity: unclassified; kind: access; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-photography-ci-results-fa2d17f-05128f81
-
-### Reproduction
-
-```text
-node scripts/verify/cli.mjs run --project one-small-photography --collector ci-results
-```
-
-### Root cause
-
-Not established. The collector could not decide; see the failure reason.
-
-### Failure reason
-
-check runs: the token was rejected (HTTP 401); it is missing, expired or revoked
-
-### Proposed fix
-
-No fix proposed by automation. A person decides the fix.
-
-### Acceptance criteria
-
-The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.
-
-### Verification required
-
-- automated-checks: re-executed by the verifier
-
-
-## deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive
-
-- Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): production-deployment
-- Severity: unclassified; kind: access; release impact: blocks verification of production-deployment
-- Evidence: ev-one-small-photography-deployment-health-fa2d17f-f67b9da9
+- Severity: low; kind: evidence-gap; release impact: blocks verification of production-deployment
+- Evidence: ev-one-small-photography-deployment-health-c1b9f3f-b6c9c436
 
 ### Reproduction
 
@@ -128,7 +93,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-could not reach https://one-small-photography.vercel.app from this runner
+not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)
 
 ### Proposed fix
 
@@ -146,10 +111,10 @@ The deployment-health collector reports pass at the new commit, and the verifier
 ## documentation: 3 of 4 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): documentation-accurate
 - Severity: low; kind: evidence-gap; release impact: blocks verification of documentation-accurate
-- Evidence: ev-one-small-photography-documentation-fa2d17f-25b82d41
+- Evidence: ev-one-small-photography-documentation-c1b9f3f-686f8702
 
 ### Reproduction
 
@@ -181,10 +146,10 @@ The documentation collector reports pass at the new commit, and the verifier rec
 ## lint, format and types: project code was not executed
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): automated-checks
 - Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-photography-lint-format-types-fa2d17f-5a25ef9a
+- Evidence: ev-one-small-photography-lint-format-types-c1b9f3f-6705588c
 
 ### Reproduction
 
@@ -216,10 +181,10 @@ The lint-format-types collector reports pass at the new commit, and the verifier
 ## repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): none (context)
 - Severity: low; kind: evidence-gap; release impact: context only; no gate depends on it
-- Evidence: ev-one-small-photography-repo-structure-fa2d17f-12f4047a
+- Evidence: ev-one-small-photography-repo-structure-c1b9f3f-1a899be5
 
 ### Reproduction
 
@@ -248,13 +213,13 @@ The repo-structure collector reports pass.
 - None beyond re-collection.
 
 
-## secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive
+## secret scan: 1 of 3 check(s) failed
 
 - Project: one-small-photography (https://github.com/WasteOfADrumBum/one-small-photography)
-- Commit: fa2d17fd66ee9bb3d92473dc68a6818ea284711b
+- Commit: c1b9f3f6a801810924b59de3788dced657892d58
 - Gate(s): security-privacy-review
-- Severity: low; kind: evidence-gap; release impact: blocks verification of security-privacy-review
-- Evidence: ev-one-small-photography-secret-scan-fa2d17f-ea7ed43e
+- Severity: critical; kind: defect; release impact: blocks verification of security-privacy-review
+- Evidence: ev-one-small-photography-secret-scan-c1b9f3f-5d88d5c5
 
 ### Reproduction
 
@@ -264,11 +229,11 @@ node scripts/verify/cli.mjs collect --project <id> --collector secret-scan
 
 ### Root cause
 
-Not established. The collector could not decide; see the failure reason.
+credential patterns outside tests and docs: .gitleaks.toml:10 (credentials in URL)
 
 ### Failure reason
 
-not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL))
+failed: credential patterns outside tests and docs
 
 ### Proposed fix
 

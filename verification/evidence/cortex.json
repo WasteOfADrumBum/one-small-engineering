@@ -3,26 +3,26 @@
   "evidence": [
     {
       "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-80f95d1a",
+      "id": "ev-cortex-deployment-health-6a00b71-f1ae33f3",
       "project": "cortex",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1a62e8621155f004",
+      "cacheKey": "abf37c61c6743977",
       "execute": false,
-      "executedAt": "2026-10-28T21:07:06Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
+      "executedAt": "2026-12-20T18:25:44Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "checks": [
         {
           "name": "deployment configuration",
@@ -31,378 +31,124 @@
         },
         {
           "name": "health check",
-          "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:07:06Z"
-      },
-      "digest": "30b3b0877eaa3f334de7bc6e567348eaa8fa81701daf5a1a3cd657c058b54b2e"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-330a5ec7",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "40c9cca4027fa0e8",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:00Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:07:00Z"
-      },
-      "digest": "42d8708316e475425ce1860a075bc08ed13ad9fe10469129af8cf3eed9b37006"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-d9026ec3",
-      "project": "cortex",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1a62e8621155f004",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:33Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
           "result": "pass",
-          "detail": "vercel.json"
+          "detail": "https://cortex.onesmall.company answered HTTP 200"
         },
         {
-          "name": "health check",
+          "name": "deployed revision matches the commit",
           "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:04:33Z"
+        "expiresAt": "2026-12-21T18:25:44Z"
       },
-      "digest": "4ae838646936caaeea3099a10f7823ebef08e655545b126a2d44a6d2a64fc7f5"
+      "digest": "0033dda4a2bd50aec46a216b2a6984d0c81959188a5eac093767df8c512a5d99"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-86e96770",
+      "id": "ev-cortex-documentation-6a00b71-4d52c39e",
       "project": "cortex",
       "gates": [
-        "automated-checks"
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "40c9cca4027fa0e8",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:27Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:27Z"
-      },
-      "digest": "8440071cf46191ce6b6a5d5240223e3047305684326c93d0f7605b3e99f504d3"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-bf09a281",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
+        "name": "documentation",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "31a98124f1a6fa0c",
+      "cacheKey": "f66518e453fe0558",
       "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:26Z"
-      },
-      "digest": "d6cf78d3d5a26c3c8c0372643376d721bef969b33c1c93fe7cd612e0ef6c596e"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-a18cb9e8",
-      "project": "cortex",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1a62e8621155f004",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
+      "executedAt": "2026-12-20T18:25:44Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
       "checks": [
         {
-          "name": "deployment configuration",
+          "name": "README",
           "result": "pass",
-          "detail": "vercel.json"
+          "detail": "114 lines"
         },
         {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:56:26Z"
-      },
-      "digest": "34c21a661061dc3fd3eb4067b239de349a3449c94c9f4592542dfba6bf7c50bc"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-2872fbb1",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "31a98124f1a6fa0c",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:46Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:46Z"
-      },
-      "digest": "1f9b42cff5464299fbbe07e50780049cab8ce447a55a84981f1609ce5d3bfdbf"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-46dff49b",
-      "project": "cortex",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1a62e8621155f004",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:46Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
+          "name": "README install or usage section",
           "result": "pass",
-          "detail": "vercel.json"
+          "detail": "heading naming install, usage, setup or getting started"
         },
         {
-          "name": "health check",
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "25 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
           "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
+          "detail": "whether the documentation matches the product is a manual review"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:55:46Z"
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T18:25:44Z"
       },
-      "digest": "1f6ca75001683e2f2887e07311d6de28e9da2cdbc1837682f74ffb5bae07c87a"
+      "digest": "a85fc395c910d024d39956a03ababbe44fee44447264247b48103a3c4ba54f5a"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-accessibility-ec49fd7-81ba90a1",
+      "id": "ev-cortex-accessibility-6a00b71-e741c260",
       "project": "cortex",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "7c90d5fd5716c20f",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
+      "cacheKey": "339f6d7f7c961ff8",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "axe-core"
         },
         {
           "name": "automated accessibility run",
@@ -419,24 +165,24 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:43Z"
+        "expiresAt": "2027-01-19T18:25:43Z"
       },
-      "digest": "2af18586db3562bad68ef8d1ab924a6309424ad8b310ee4ca34d07e0c260140b"
+      "digest": "2b07bcd3ac3b8fc14c3f4e6fd1d9467d9eefc04add56d068325831eefa0c34f9"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-build-test-ec49fd7-736062d9",
+      "id": "ev-cortex-build-test-6a00b71-8f665894",
       "project": "cortex",
       "gates": [
         "automated-checks",
@@ -444,105 +190,181 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "fe1a43d87b2083ff",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
-      "result": "pass",
-      "summary": "build and test: 1 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "ℹ skipped 0\nℹ todo 0\nℹ duration_ms 132.930012"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/cortex-brain-task && git -C <dir> checkout ec49fd7907e9c901e6e4871732c7fe51881e5d3d && npm ci --ignore-scripts && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:43Z"
-      },
-      "digest": "17e8d27da4aa4a392f8bf73cf76e6b4945aa1d5509d322a64b5bf1673f08e0d8"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-692a94aa",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "9f5ec8fee80a6476",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
+      "cacheKey": "7e606f616bf737ca",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T18:25:43Z"
+      },
+      "digest": "f1cb5287ddb5ac8e40362bb821a18451925af977595c79c1f1cc110fb65be068"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-ci-results-6a00b71-c4dd8030",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d5943ad7be2e24ed",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
+      "result": "pass",
+      "summary": "CI check runs: 8 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Live settings",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Secret scan (gitleaks)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230049/job/156305555862"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230116/job/156305555652"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230049/job/156305831115"
+        },
+        {
+          "name": "Live settings",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655246734/job/156305614057"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230054/job/156305555489"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230049/job/156305555858"
+        },
+        {
+          "name": "Secret scan (gitleaks)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230049/job/156305555563"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50655230049/job/156305555924"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:43Z"
+        "expiresAt": "2026-12-27T18:25:43Z"
       },
-      "digest": "d107a86b75196c84af6c039c2ef7b60de52b8ac0397b80d9b75c9a2872f4129a"
+      "digest": "897f386d4ca23fafb3357ff300c776d4d3aeb1f906b2c59b76edb45a7098af4c"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-dependency-audit-ec49fd7-7cd263c6",
+      "id": "ev-cortex-dependency-audit-6a00b71-7f241280",
       "project": "cortex",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "773a9488312f60a1",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
+      "cacheKey": "5e701d1e4e6a6c9e",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
       "result": "pass",
       "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
       "failureReason": null,
@@ -550,215 +372,169 @@
         {
           "name": "npm audit",
           "result": "pass",
-          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 5 packages"
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 29 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "1ddda7b3774b5f927ff3f628248964a7dbbb2c1a1547208913fb161524cc94ad",
+          "sha256": "4d178a9df10cdcec1a64c35a5387d60102025e9dbc80123dcb07ad014e7279c9",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at ec49fd7)",
+      "reproduce": "npm audit --json --package-lock-only (at 6a00b71)",
       "details": {
         "advisories": [],
         "productionAudit": "not run"
       },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:43Z"
+        "expiresAt": "2026-12-27T18:25:43Z"
       },
-      "digest": "fbe999ef2cda2aab6478bd33a5fab1e1a7977a26a9613fe7420c87b08fbd5d6a"
+      "digest": "e006f64a768aa2ed5597ebf25f3e1fb44b6edb34765a4261849011ac3420d8d8"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-68a838a7",
-      "project": "cortex",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "789ca2e6dd8bf3f4",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "pass",
-          "detail": "vercel.json"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:54:43Z"
-      },
-      "digest": "bb69fdfac1749eb55d82d0faf78db91221e6a72152270fb4d34c064f64dbb5fe"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-documentation-ec49fd7-f2ca9d57",
-      "project": "cortex",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1fd9c37e6df6f6c1",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
-      "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "90 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "2 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:43Z"
-      },
-      "digest": "4dbe7229540172cbe61bab1b14f3963e05c9de6975abbbc74511d0295f286660"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-lint-format-types-ec49fd7-de308fcc",
+      "id": "ev-cortex-lint-format-types-6a00b71-26a1cb72",
       "project": "cortex",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "lint-format-types",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "cc47073f8c030d22",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
+      "cacheKey": "b5958ecf20300901",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
       "result": "inconclusive",
-      "summary": "lint, format and types: none configured",
-      "failureReason": "the project declares no lint, format check or type check script",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:43Z"
+        "expiresAt": "2027-01-19T18:25:43Z"
       },
-      "digest": "d83426c73e66ddcabf5e68d3aa9d449ac6c4f343544b035fd0476233c3befdf1"
+      "digest": "f79f4f6d4d05133305b01dfc8633dc81be64abeeef8ba93f63a101c130f903e4"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-secret-scan-ec49fd7-b392d9b7",
+      "id": "ev-cortex-repo-structure-6a00b71-21376904",
+      "project": "cortex",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "48edb88807a248fa",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "cortex-brain-task@2.0.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml, modspack.yml, settings-live.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "7ab97892be9902c8c17388975a16c1f2ceefacf3ebdaabbc183f738fc9327c5f",
+          "ref": "220 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T18:25:43Z"
+      },
+      "digest": "174522d895b316bed2263a40451e330c72318a79b9b98d16381099c94c65253b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-6a00b71-cdfad4e3",
       "project": "cortex",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "6a00b71260ccf3b7d1324efd3b37ecaf2ea657ec",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "08b02aebdd2dff40",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:43Z",
+      "cacheKey": "fc94bd4011b1cc79",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:43Z",
       "result": "pass",
       "summary": "secret scan: 3 check(s) passed",
       "failureReason": null,
@@ -766,7 +542,7 @@
         {
           "name": "credential patterns outside tests and docs",
           "result": "pass",
-          "detail": "51 files scanned"
+          "detail": "145 files scanned"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -789,155 +565,43 @@
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:43Z"
+        "expiresAt": "2027-01-19T18:25:43Z"
       },
-      "digest": "628c0acbcebbe7b042d144a17fdd4a20c9d9cc51870e2c4cd23dbe79564a98e5"
+      "digest": "28c76cf55b077a4f083c93be22a441d6093d08c86680a77c8c6830bddeb83a4d"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-repo-structure-ec49fd7-cae23b60",
-      "project": "cortex",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "66768892de6ceeae",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:41Z",
-      "result": "inconclusive",
-      "summary": "repository structure: 3 of 5 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "not run or inconclusive: license (absent); workflows (no GitHub Actions workflows)",
-      "checks": [
-        {
-          "name": "package.json",
-          "result": "pass",
-          "detail": "cortex-brain-task@(no version) (private)"
-        },
-        {
-          "name": "lockfile",
-          "result": "pass",
-          "detail": "package-lock.json"
-        },
-        {
-          "name": "readme",
-          "result": "pass",
-          "detail": "README.md"
-        },
-        {
-          "name": "license",
-          "result": "inconclusive",
-          "detail": "absent"
-        },
-        {
-          "name": "workflows",
-          "result": "inconclusive",
-          "detail": "no GitHub Actions workflows"
-        }
-      ],
-      "artifacts": [
-        {
-          "name": "file-list",
-          "sha256": "a12e08173017512fab8fc77fa45d76290a9742c73fd7fdf927f987bb3726391d",
-          "ref": "119 files"
-        }
-      ],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:41Z"
-      },
-      "digest": "21e3ac6d92fb1b3076e5861fb27e86a1e2a53d2b48527015897547d8400c41ad"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-ci-results-ec49fd7-cdd510f0",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "6d563f0372436736",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:03:52Z"
-      },
-      "digest": "bc9d6e4bd8d870fb7c76849c8accde41e6333c36d4a9bc81c80e2a3c504b39f6"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-deployment-health-ec49fd7-805608a7",
+      "id": "ev-cortex-deployment-health-dde02a6-d83cad4f",
       "project": "cortex",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "ec74229cd0941988",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://cortex-brain-nu.vercel.app from this runner",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8a52644e6640ef7e",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "checks": [
         {
           "name": "deployment configuration",
@@ -946,55 +610,124 @@
         },
         {
           "name": "health check",
+          "result": "pass",
+          "detail": "https://cortex.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
           "result": "not_run",
-          "detail": "https://cortex-brain-nu.vercel.app: network error"
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:03:52Z"
+        "expiresAt": "2026-12-21T00:39:07Z"
       },
-      "digest": "7d3f1d44e877772c50d8bc6aa2b07b35afb35176628987488e8dbdad8420a44f"
+      "digest": "85b8f041100e2c22c197e052f50b64ec92335b77615d83b6dfbba661a8b5ddce"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-accessibility-ec49fd7-27cfef71",
+      "id": "ev-cortex-documentation-dde02a6-e9c709b6",
+      "project": "cortex",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c1ec710865817c59",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "111 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "25 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:07Z"
+      },
+      "digest": "cfcc5cae7f42aaab488976ba0816517fa4439242d1bacb4976ea40dd7a5b6de9"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-accessibility-dde02a6-c421cef3",
       "project": "cortex",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "d62211cb8fb4c453",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:06Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "509257af2cf7ab02",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "axe-core"
         },
         {
           "name": "automated accessibility run",
@@ -1011,40 +744,196 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:06Z"
+        "expiresAt": "2027-01-19T00:39:06Z"
       },
-      "digest": "7a092441118a8a008ee4d8f41a1631a9380defa45e171bcc333d4e4711b33eba"
+      "digest": "bb7329a42ce4506556039e3f4f0835cf5a00b1e13f8b9197a54112c0edf6230e"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-dependency-audit-ec49fd7-7e30241d",
+      "id": "ev-cortex-build-test-dde02a6-55b355ae",
+      "project": "cortex",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7bd7978db06aaa0e",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:06Z"
+      },
+      "digest": "f0c83731f0cd6b00107c6bb787ef3192d8c16f22e7f7c640ed8a70b8eed87764"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-ci-results-dde02a6-bb592105",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6a3b1887fbf73bcb",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
+      "result": "pass",
+      "summary": "CI check runs: 7 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Secret scan (gitleaks)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538659/job/155931493424"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538599/job/155931492356"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538659/job/155931809617"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538636/job/155931492583"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538659/job/155931493559"
+        },
+        {
+          "name": "Secret scan (gitleaks)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538659/job/155931493498"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50535538659/job/155931493162"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T00:39:06Z"
+      },
+      "digest": "7ad4216e48b16be7981e8566d1ef8014ca59273b155ce9636a0ef79aa2948979"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-dependency-audit-dde02a6-6d8c051c",
       "project": "cortex",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "a8f878bf8e1fcad7",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:06Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4462dfc750c8197e",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
       "result": "pass",
       "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
       "failureReason": null,
@@ -1052,117 +941,169 @@
         {
           "name": "npm audit",
           "result": "pass",
-          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 5 packages"
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 29 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "1ddda7b3774b5f927ff3f628248964a7dbbb2c1a1547208913fb161524cc94ad",
+          "sha256": "4d178a9df10cdcec1a64c35a5387d60102025e9dbc80123dcb07ad014e7279c9",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at ec49fd7)",
+      "reproduce": "npm audit --json --package-lock-only (at dde02a6)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T00:56:06Z"
+        "expiresAt": "2026-12-27T00:39:06Z"
       },
-      "digest": "e987ca34b5f984d1c4696513a01c809408d2f5419c877058635dfb73da8a9cf6"
+      "digest": "0ba1cfdf372b3ac6843bc8f90f50ce44fd257e6c3b33c57856fabaefd09086d3"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-documentation-ec49fd7-e08f6339",
+      "id": "ev-cortex-lint-format-types-dde02a6-6338d959",
       "project": "cortex",
       "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
+        "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
       "ref": null,
       "collector": {
-        "name": "documentation",
+        "name": "lint-format-types",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "c32d4dbe04d71867",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:06Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4eab17288b03f0e7",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
       "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "90 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "2 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:06Z"
+        "expiresAt": "2027-01-19T00:39:06Z"
       },
-      "digest": "2ad1676b3977f9917415bbbfdfa40e3393dfc1bce457ae7eac0fd31576cb9240"
+      "digest": "d7cb3e483b90073b5eb045e8dbc3240ea3a5b7a449b9af90bf9b8af6759104e1"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-secret-scan-ec49fd7-59e05abc",
+      "id": "ev-cortex-repo-structure-dde02a6-d6875583",
+      "project": "cortex",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c37292635bd42825",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "cortex-brain-task@2.0.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "4e32da5da03dad71145818888ce58a835385e2f001ca3b099c9aa1792ca6ab15",
+          "ref": "212 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:06Z"
+      },
+      "digest": "2d6a04913ac0c296c3413cca5b273e956a765e483f05639c98ffbf76d8baeabb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-dde02a6-591b788c",
       "project": "cortex",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "dde02a695831b956b1fa4188928d925b75481897",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "21ad2d5d7bc96ce0",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:06Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a029edc1616c856f",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:06Z",
       "result": "pass",
       "summary": "secret scan: 3 check(s) passed",
       "failureReason": null,
@@ -1170,7 +1111,7 @@
         {
           "name": "credential patterns outside tests and docs",
           "result": "pass",
-          "detail": "51 files scanned"
+          "detail": "137 files scanned"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -1193,24 +1134,203 @@
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:06Z"
+        "expiresAt": "2027-01-19T00:39:06Z"
       },
-      "digest": "f9c68fc0188d682d5ba5e637ac199bce55d51be3f3580d9d8062ea0fdcc80732"
+      "digest": "26fe5103098c3d51bda0900c23638f9813d8abaf10fb06c979ac8d860d6ffb15"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-build-test-ec49fd7-7edbf4a5",
+      "id": "ev-cortex-deployment-health-8b58e2c-a8cabb04",
+      "project": "cortex",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b17fbc18ff87f25a",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:47Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://cortex-brain-nu.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-20T00:37:47Z"
+      },
+      "digest": "91f05440c5e30533002c0d00b5c1b884e0fa0752acce76b5823b4020b6a9399a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-documentation-8b58e2c-133f02c5",
+      "project": "cortex",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "30a6a0cae4e3372e",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:47Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "112 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "24 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:47Z"
+      },
+      "digest": "09ab4f935759601c389e3788f74c174b566c21384143bbe203429cd1196bbe89"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-accessibility-8b58e2c-bca7d212",
+      "project": "cortex",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "e1b90d9945965b69",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:46Z"
+      },
+      "digest": "c53eee7d277277d6734c92670dc06266a57b4dcbdff74aaab51994f79bb5677c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-build-test-8b58e2c-69895996",
       "project": "cortex",
       "gates": [
         "automated-checks",
@@ -1218,110 +1338,255 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "a3fd53a0e9cc65c6",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:05Z",
-      "result": "pass",
-      "summary": "build and test: 1 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "# skipped 0\n# todo 0\n# duration_ms 214.257146"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/cortex-brain-task && git -C <dir> checkout ec49fd7907e9c901e6e4871732c7fe51881e5d3d && npm ci --ignore-scripts && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:05Z"
-      },
-      "digest": "0f5e33663973ef9eb8655d52ea3daa966703e8ab953f0b5cd0cff182a00646ee"
-    },
-    {
-      "schema": 1,
-      "id": "ev-cortex-lint-format-types-ec49fd7-4b9bec16",
-      "project": "cortex",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "92349a69454d4ef9",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:05Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8455e21c573e6a9f",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
       "result": "inconclusive",
-      "summary": "lint, format and types: none configured",
-      "failureReason": "the project declares no lint, format check or type check script",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:05Z"
+        "expiresAt": "2027-01-18T00:37:46Z"
       },
-      "digest": "83740a385e330aa871486c48685b48a0169d9b344447d2d435e33f02c2f419a6"
+      "digest": "657e0af8654475e1918a48fc19a17bd46d5270658d0f6e0ec21a2488580f85c9"
     },
     {
       "schema": 1,
-      "id": "ev-cortex-repo-structure-ec49fd7-0105455c",
+      "id": "ev-cortex-ci-results-8b58e2c-2b1930d7",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a9aa40b04c9025b9",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
+      "result": "pass",
+      "summary": "CI check runs: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50396804790/job/155488787498"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50396804935/job/155488787773"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50396804790/job/155489252849"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50396804790/job/155488788026"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/50396804790/job/155488787923"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:46Z"
+      },
+      "digest": "7da73c07c4c11948d7b8d8e8b218ecd1e2b154a83b0773077607498fdda98045"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-dependency-audit-8b58e2c-7fceba47",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b64b8e350fb58f99",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 28 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "7c4b9058aea9fda01d03aec92a1ad4a7e07d75788c136eb32dbdc9166f065b6a",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 8b58e2c)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:46Z"
+      },
+      "digest": "7a6981c3f6a66193e09c8a4a8a68697126f48aa8aeca8a3b4c3241724bfc7eeb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-lint-format-types-8b58e2c-a1a4cdbf",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "e919bb30c55eaf83",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:46Z"
+      },
+      "digest": "74486eed85d21f3e9f1402c7819c0906c7aab1e7f08dedee063790c82763c09c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-repo-structure-8b58e2c-3fe09c7e",
       "project": "cortex",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
-      "commitSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "5f177a9447eb38b2",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:03Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "79a7e0c00e9649aa",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
       "result": "inconclusive",
-      "summary": "repository structure: 3 of 5 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "not run or inconclusive: license (absent); workflows (no GitHub Actions workflows)",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
       "checks": [
         {
           "name": "package.json",
           "result": "pass",
-          "detail": "cortex-brain-task@(no version) (private)"
+          "detail": "cortex-brain-task@2.0.0 (private)"
         },
         {
           "name": "lockfile",
@@ -1340,34 +1605,1815 @@
         },
         {
           "name": "workflows",
-          "result": "inconclusive",
-          "detail": "no GitHub Actions workflows"
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml"
         }
       ],
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "a12e08173017512fab8fc77fa45d76290a9742c73fd7fdf927f987bb3726391d",
-          "ref": "119 files"
+          "sha256": "be5591f3db1a8a7ad48c82ac87bd89acaa63a1c142653979507a0e01caf4908a",
+          "ref": "210 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:03Z"
+        "expiresAt": "2027-01-18T00:37:46Z"
       },
-      "digest": "c68b0f0ce5ade5a7f3b512c4db83d565106fd69379861c1c2384cc83a3f43494"
+      "digest": "0512528d12ea01f2a0fe78431698592a22ddad7fb73291c0a53eb8c870647df9"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-8b58e2c-1046b263",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "085334c2e1fd9698",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:46Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "135 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:46Z"
+      },
+      "digest": "d9c66a4ce7a18ff6d46f64535620c29f685a63589db13a6b6bd57c97e84004f2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-deployment-health-09fd343-ed750c2a",
+      "project": "cortex",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a57fc221b3f5c06f",
+      "execute": false,
+      "executedAt": "2026-12-18T06:30:53Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://cortex-brain-nu.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50240491272/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-19T06:30:53Z"
+      },
+      "digest": "ddce06e65edcea6880ba5759350c95a0a3e93d562432562de915c7a968e5a19b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-deployment-health-09fd343-d7e4160b",
+      "project": "cortex",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a57fc221b3f5c06f",
+      "execute": false,
+      "executedAt": "2026-12-17T00:38:39Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://cortex-brain-nu.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49943112947/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-18T00:38:39Z"
+      },
+      "digest": "992721894357751d4093fa0c8a3ed8b521ca2b892fc8b55f84a3432a485dcbb1"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-deployment-health-09fd343-a89c2e98",
+      "project": "cortex",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a57fc221b3f5c06f",
+      "execute": false,
+      "executedAt": "2026-12-15T18:32:15Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://cortex-brain-nu.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49615936644/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-16T18:32:15Z"
+      },
+      "digest": "27f52c8ba9d12a4b0202fd1599f488766b0d9d7d95f066d0b12ae0b7eee24e6d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-accessibility-09fd343-e2aec49e",
+      "project": "cortex",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d79e085fedecce2f",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "cbd979874be50ac7345155391124c6f40caf0ca3e83f8da0b57bfdd2c7be1c7d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-build-test-09fd343-0ab49233",
+      "project": "cortex",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4487435f363bb48e",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "6b2be50ac8c1778a8b613ee8fabaedde9d6f3704b4bb57a1a92d42dcc41b648b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-ci-results-09fd343-e8306381",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8574cbcb1a650ca8",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "pass",
+      "summary": "CI check runs: 7 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49298988601/job/151685910512"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49298988502/job/151685908473"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49298988601/job/151686633467"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49299239676/job/151686808181"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49299236971/job/151686800180"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49298988601/job/151685910334"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49298988601/job/151685909661"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-21T18:29:47Z"
+      },
+      "digest": "4f834d10710f14d4fe26b1f14bc5e3bb21113660d86749d61a55ffa79637b502"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-dependency-audit-09fd343-ef21bbab",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a0c20c255fd3bf1d",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 8 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "051ce98c7df0ba60f86403c2d726afa406dfbd8e05ef896e2f39a638c6c181d9",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 09fd343)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-21T18:29:47Z"
+      },
+      "digest": "bf98bbcacd969e79352e3dc52e9385407955d14cbfce5f7cbc5f7fa0d53ba3d7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-documentation-09fd343-e58eddb6",
+      "project": "cortex",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8b3971f522275516",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "112 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "24 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "31113b65f3c3788d358970617416ef8e8db564c73e931b8228d8a1362dddceb7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-lint-format-types-09fd343-7ac6de0d",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "efb34f49cec3b7aa",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "6329aa7b872e6a5774707121ba5deb8c074dda4747f1ad6e61f5f68a5533a46c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-repo-structure-09fd343-2d3d6ff5",
+      "project": "cortex",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "15ab8001947c50f1",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "cortex-brain-task@2.0.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "4f3a77bd09d76467d268b240a6bb20de54f3c5d39ea3740e794f80ad93701bad",
+          "ref": "210 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "4e0ee0873554d947af142bdb4f0522e1b599e5f90de1403ec46b6b3e6a3e8da9"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-09fd343-d3e700b2",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09fd343e825e182439b0aa35de80955902f68ebb",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "bde7647cf640cb1b",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:47Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "135 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:47Z"
+      },
+      "digest": "97630e726466cf1b714123d354b67d8a2cb548476b68a302d8d56f4fa25b40cd"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-accessibility-0999fb9-6cb66f52",
+      "project": "cortex",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "0d3551ca19e8da2c",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:09Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:09Z"
+      },
+      "digest": "609f648bc57afddaa4f5b48815e3f91e67ae9ad1ba493c3246584f5544859928"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-ci-results-0999fb9-5dcdda67",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d24d5b190005be3c",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:09Z",
+      "result": "pass",
+      "summary": "CI check runs: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49130080983/job/151130884072"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49130080976/job/151130884049"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49130080983/job/151131278072"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49130080983/job/151130884386"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/49130080983/job/151130884365"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:09Z"
+      },
+      "digest": "49172fb8c1d39c2d87bedeb14d348ee3b74993192a4ce4f2ccfbab5abd6dca4d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-dependency-audit-0999fb9-f88edb4a",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "2a7de6ea47af12a9",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:09Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 8 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "051ce98c7df0ba60f86403c2d726afa406dfbd8e05ef896e2f39a638c6c181d9",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 0999fb9)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:09Z"
+      },
+      "digest": "184beaf3c4c178f683ce786431013a439787e2cd7523bb0c0958ffe73637ca15"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-documentation-0999fb9-140b03df",
+      "project": "cortex",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b878de6902836e4e",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:09Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "112 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "24 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:09Z"
+      },
+      "digest": "76018d21c6e41fc49d380ea0dfaa5fa666aed1bb1d96566fac782604a8f0f5ea"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-0999fb9-2c3bf17a",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "34fdd810ff6bb4ee",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:09Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "135 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:09Z"
+      },
+      "digest": "66ef591ce2e8eca718579229301b516ca9d5e1cb8d546430ad75af936eb6c406"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-build-test-0999fb9-11eb5be0",
+      "project": "cortex",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "92374adada4b5559",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:08Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:08Z"
+      },
+      "digest": "c3d4802889b718ad7dec5707186963b616ba5fe2ef8dee8a1d77decbd1972d0a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-lint-format-types-0999fb9-07fc3cd8",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "05e93e90810e57fc",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:08Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:08Z"
+      },
+      "digest": "eff642b7be7c5acd55cd601a45f60cddc73e2dd057e5d9435bfe060b49d3541f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-repo-structure-0999fb9-88a81b54",
+      "project": "cortex",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "0999fb9b61ad9b2aab2d43444d80c7a754cb9cae",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "18f92b4f4c5b9447",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:08Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "cortex-brain-task@2.0.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "4f3a77bd09d76467d268b240a6bb20de54f3c5d39ea3740e794f80ad93701bad",
+          "ref": "210 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:08Z"
+      },
+      "digest": "ba3d3c1aa9e2388257e108f3e6f12b8f0814c55fcb2bd22442abb26132a38333"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-accessibility-09257f1-c966eb8f",
+      "project": "cortex",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "69893067bc91a2ec",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:12Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:12Z"
+      },
+      "digest": "7f2277e0c07087d0352a4d0c3c7db4c08ac62464946b7cc8eb9542033ad3ae8a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-dependency-audit-09257f1-72c5736a",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "91e4efe377b5d2cc",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:12Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 8 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "051ce98c7df0ba60f86403c2d726afa406dfbd8e05ef896e2f39a638c6c181d9",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 09257f1)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-18T00:49:12Z"
+      },
+      "digest": "a3812af923a0fae1edbad677c6ca4812b4f35d2334005b33e1906353da26ffdc"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-documentation-09257f1-4965ed40",
+      "project": "cortex",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4e83bc7701810149",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:12Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "112 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "24 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:12Z"
+      },
+      "digest": "f62c4488e47c1959df642a646015d2da54ee95cd661dc53bb9f9956af7245280"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-secret-scan-09257f1-333f1fbe",
+      "project": "cortex",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ad360d2e5ae31633",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:12Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "135 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:12Z"
+      },
+      "digest": "0275dc13de3d35ea62792dcecda5d63aeadcbb2a20c9a18aeff04e0d8367a58a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-build-test-09257f1-2c1abd2d",
+      "project": "cortex",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "2ff710e008723ea4",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:11Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:11Z"
+      },
+      "digest": "a69ed663be3dbf00b3cb4f9488f062165665fb30e7472bd77165026c92ef746f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-ci-results-09257f1-e3e81538",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "23f07feacd3a6aa3",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:11Z",
+      "result": "pass",
+      "summary": "CI check runs: 10 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": ".github/dependabot.yml",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Accessibility (axe)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "News feeds (informational)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Type check and tests",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": ".github/dependabot.yml",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/runs/149421117478"
+        },
+        {
+          "name": "Accessibility (axe)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621613364/job/149421125730"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621613391/job/149421122615"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621613364/job/149422351780"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621631204/job/149421192485"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621629841/job/149421188976"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621624230/job/149421168086"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621624323/job/149421167719"
+        },
+        {
+          "name": "News feeds (informational)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621613364/job/149421125405"
+        },
+        {
+          "name": "Type check and tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/48621613364/job/149421125780"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-18T00:49:11Z"
+      },
+      "digest": "36a4aa16e26d40df3808706727ffeeeea4ded9cbf97c2748be24855909a64ef3"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-lint-format-types-09257f1-819e6f37",
+      "project": "cortex",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "39e8d8f064eb4a29",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:11Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:11Z"
+      },
+      "digest": "464330b3b76d988d4cce4a24c8f3e8f9ebafea726763ed0d83330481dc932da3"
+    },
+    {
+      "schema": 1,
+      "id": "ev-cortex-repo-structure-09257f1-76d93c20",
+      "project": "cortex",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/cortex-brain-task",
+      "commitSha": "09257f139a462b6fb1c20052fe77346173dabf94",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "3388cf47b41955e2",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:11Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "cortex-brain-task@2.0.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "checkpoint.yml, ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "020d595c8fe42da2feedb8306b79f9be613cd5675f2f47f8dde03bc6cc6a7cd5",
+          "ref": "210 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:11Z"
+      },
+      "digest": "8a55808c441f721373349a8c70ae28f186e614eb065b0bbcedfd266b5eaeeaf7"
     }
   ]
 }
