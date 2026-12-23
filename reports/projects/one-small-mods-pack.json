@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/project-readiness",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-11-25T17:42:13Z",
+  "asOf": "2026-12-21T06:51:13Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "b275d1d55255c448f8c38425a60cf87b7ff44610f7f0874140c06fa14a253f3a",
+  "registrySha256": "a1f0e74866ed999459c44ce02492eec90929328b6bbc31a3a3421a9cc715308e",
   "notice": "Readiness percentages are progress indicators, not release authorization. Only Joshua Small approves a release.",
   "project": {
     "id": "one-small-mods-pack",
@@ -23,10 +23,10 @@
         "observedAt": "2026-11-11T06:10:00Z"
       },
       "openPullRequests": [],
-      "head": "734188e8eec3ab268c6b600c7aad663d36569de2",
-      "snapshotObservedAt": "2026-11-20T04:18:43Z",
-      "lastSyncedAt": "2026-11-20T04:18:43Z",
-      "lastEvidenceAt": "2026-11-20T04:07:03Z",
+      "head": "e8f13c49fee39ebac6ed76195d5f9d8a6d019335",
+      "snapshotObservedAt": "2026-12-19T21:13:08Z",
+      "lastSyncedAt": "2026-12-19T21:13:08Z",
+      "lastEvidenceAt": "2026-12-19T20:43:55Z",
       "ownership": {
         "builder": "ChatGPT",
         "verifier": "Joshua Small",
@@ -40,7 +40,7 @@
           "msp-owner-final-verification-2026-11-11"
         ]
       },
-      "registryNextAction": "Owner, optional: GitHub release v2.0.0 and the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
+      "registryNextAction": "Owner, optional: the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
       "missingEvidence": [
         "Manual screen reader, browser zoom, text spacing, Windows contrast theme and keyboard results (release/2.0.0/manual-acceptance.md rows deferred by owner on 2026-11-11).",
         "Codex interactive trust and Copilot and Gemini CLI runtime evidence (rows P1-P3, deferred by owner on 2026-11-11)."
@@ -50,29 +50,29 @@
       "readiness": {
         "totalGates": 22,
         "applicableGates": 17,
-        "verifiedGates": 17,
-        "remainingGates": 0,
+        "verifiedGates": 0,
+        "remainingGates": 17,
         "byState": {
-          "verified": 17,
+          "verified": 0,
           "in_progress": 0,
           "not_started": 0,
           "blocked": 0,
           "not_applicable": 5,
-          "unknown_stale": 0
+          "unknown_stale": 17
         },
-        "percentage": 100,
+        "percentage": 0,
         "prePublication": {
           "applicable": 14,
-          "verified": 14
+          "verified": 0
         },
-        "blockingFindings": 0,
+        "blockingFindings": 18,
         "registryBlockers": 0,
         "missingIndependentVerification": [],
         "candidateMoved": false,
         "ownershipValid": true,
         "approvalRecorded": true,
-        "eligibility": "released",
-        "releaseReady": true
+        "eligibility": "not-eligible",
+        "releaseReady": false
       },
       "gates": [
         {
@@ -80,7 +80,7 @@
           "requirement": "The approved release scope document is complete; every in-scope item is done.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -94,7 +94,7 @@
               "recordedBy": "Claude Code (2.0.0 release closure 2026-11-04, read-only GitHub inspection and local reruns)",
               "origin": "manual",
               "provenance": "observation",
-              "stale": "msp-pr-5-merged is for b0ff54a, not the release candidate 03ab44a"
+              "stale": "msp-pr-5-merged is 50 days old (window 30 days)"
             },
             {
               "id": "msp-pr-8",
@@ -106,7 +106,7 @@
               "recordedBy": "Claude Code (2.0.0 release closure 2026-11-04, read-only GitHub inspection and local reruns)",
               "origin": "manual",
               "provenance": "observation",
-              "stale": "msp-pr-8 is for ed15709, not the release candidate 03ab44a"
+              "stale": "msp-pr-8 is 46 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -118,22 +118,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "current evidence: msp-pr-5-merged is 50 days old (window 30 days)",
+            "current evidence: msp-pr-8 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-scope-complete"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "automated-checks",
           "requirement": "Applicable build, lint, type check and automated tests pass in CI on the release commit.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -147,7 +154,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-ci-03ab44a is 40 days old (window 30 days)"
             },
             {
               "id": "msp-release-dry-run-03ab44a",
@@ -159,7 +166,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-release-dry-run-03ab44a is 40 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -171,22 +178,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-ci-03ab44a is 40 days old (window 30 days)",
+            "current evidence: msp-release-dry-run-03ab44a is 40 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-automated-checks"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "security-privacy-review",
           "requirement": "Security and privacy review completed against [security.md](security.md).",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -200,7 +215,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -212,15 +227,22 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-release-verification is 59 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-security-privacy-review"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "wcag-22-aa",
@@ -241,7 +263,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -253,7 +275,7 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
@@ -282,7 +304,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -294,7 +316,7 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
@@ -323,7 +345,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -335,7 +357,7 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
@@ -350,7 +372,7 @@
           "requirement": "Critical user workflows (navigation, contact form, media playback, galleries) tested.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -364,7 +386,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-ci-03ab44a is 40 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -376,15 +398,23 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-ci-03ab44a is 40 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-critical-workflows-unverified",
+            "auto-stale-critical-workflows"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "production-deployment",
@@ -407,7 +437,7 @@
           "requirement": "README and essential docs describe the actual project, setup and deployment.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -421,7 +451,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-compatibility-catalog is 34 days old (window 30 days)"
+              "stale": "msp-compatibility-catalog is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -433,22 +463,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-compatibility-catalog is 59 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-documentation-accurate"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "no-release-blockers",
           "requirement": "No unresolved release-blocking findings.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -462,22 +499,25 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
           "blockers": [],
-          "nextAction": null
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "package-metadata-exports",
           "requirement": "Package name, version, `exports`/`bin`, `files`, `engines`, license and repository metadata verified.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -491,7 +531,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -503,22 +543,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-package-metadata-exports"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "clean-consumer-install",
           "requirement": "The packed artifact installs and works in a clean consumer project.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -532,7 +579,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-ci-03ab44a is 40 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -544,15 +591,22 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-ci-03ab44a is 40 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-clean-consumer-install"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "runtime-compatibility",
@@ -573,7 +627,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -585,7 +639,7 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
@@ -600,7 +654,7 @@
           "requirement": "`npm pack` (or equivalent) contents inspected: required files present, no tests, secrets, `.env`, or build junk.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -614,7 +668,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -626,22 +680,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-package-archive-inspection"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "supply-chain-review",
           "requirement": "Dependency audit and supply-chain review completed (see [security.md](security.md#package-supply-chain)).",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -655,7 +716,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-npm-2-0-0",
@@ -667,7 +728,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -679,22 +740,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-release-verification is 59 days old (window 30 days)",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-supply-chain-review"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "ci-release-pipeline",
           "requirement": "CI and the release/publish pipeline verified, with least-privilege permissions.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -708,7 +777,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-release-dry-run-03ab44a is 40 days old (window 30 days)"
             },
             {
               "id": "msp-npm-2-0-0",
@@ -720,7 +789,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -732,22 +801,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-release-dry-run-03ab44a is 40 days old (window 30 days)",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-ci-release-pipeline"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "versioning-changelog",
           "requirement": "Semantic version chosen and CHANGELOG updated for this release.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -761,7 +838,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -773,22 +850,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-versioning-changelog"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "distribution-verified",
           "requirement": "The package is available from npm (or the stated channel) under the expected name and version.",
           "phase": "post-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -802,7 +886,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -814,22 +898,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-distribution-verified"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "release-provenance",
           "requirement": "Release provenance (npm `--provenance` or signed tags) where the channel supports it.",
           "phase": "post-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -843,7 +934,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -855,22 +946,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-release-provenance"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "upgrade-rollback-uninstall-docs",
           "requirement": "Upgrade, rollback and uninstall behavior documented.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -884,7 +982,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-release-verification is 34 days old (window 30 days)"
+              "stale": "msp-release-verification is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -896,22 +994,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-release-verification is 59 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-upgrade-rollback-uninstall-docs"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "public-docs-accurate",
           "requirement": "Public documentation reflects actual, verified capabilities and states limits plainly.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -925,7 +1030,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": "msp-compatibility-catalog is 34 days old (window 30 days)"
+              "stale": "msp-compatibility-catalog is 59 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -937,22 +1042,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-compatibility-catalog is 59 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-public-docs-accurate"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "published-artifact-matches",
           "requirement": "The published artifact matches the verified release commit and inspected archive.",
           "phase": "post-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -966,7 +1078,7 @@
               "recordedBy": "Claude Code (ModsPack 2.0.0 closeout 2026-11-11, read-only GitHub and npm inspection)",
               "origin": "manual",
               "provenance": "pass-without-independent-verifier",
-              "stale": null
+              "stale": "msp-npm-2-0-0 is 39 days old (window 30 days)"
             },
             {
               "id": "msp-owner-final-verification-2026-11-11",
@@ -978,20 +1090,352 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T12:50:43Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: msp-npm-2-0-0 is 39 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-published-artifact-matches"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         }
       ],
       "blockers": {
         "merge": [],
-        "release": [],
+        "release": [
+          {
+            "id": "auto-critical-workflows-unverified",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "workflow",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "critical-workflows"
+            ],
+            "description": "Critical workflows are not independently verified (critical-workflows).",
+            "evidenceRefs": [],
+            "rule": "critical workflow gates must be verified before release",
+            "action": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+          },
+          {
+            "id": "auto-stale-automated-checks",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "automated-checks"
+            ],
+            "description": "automated-checks: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-ci-03ab44a is 40 days old (window 30 days); current evidence: msp-release-dry-run-03ab44a is 40 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-ci-03ab44a",
+              "msp-release-dry-run-03ab44a",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-ci-release-pipeline",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "ci-release-pipeline"
+            ],
+            "description": "ci-release-pipeline: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-release-dry-run-03ab44a is 40 days old (window 30 days); current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-release-dry-run-03ab44a",
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-clean-consumer-install",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "clean-consumer-install"
+            ],
+            "description": "clean-consumer-install: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-ci-03ab44a is 40 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-ci-03ab44a",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-critical-workflows",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "critical-workflows"
+            ],
+            "description": "critical-workflows: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-ci-03ab44a is 40 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-ci-03ab44a",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-distribution-verified",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "distribution-verified"
+            ],
+            "description": "distribution-verified: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-documentation-accurate",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "documentation-accurate"
+            ],
+            "description": "documentation-accurate: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-compatibility-catalog is 59 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-compatibility-catalog",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-no-release-blockers",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "no-release-blockers"
+            ],
+            "description": "no-release-blockers: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-package-archive-inspection",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "package-archive-inspection"
+            ],
+            "description": "package-archive-inspection: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-package-metadata-exports",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "package-metadata-exports"
+            ],
+            "description": "package-metadata-exports: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-public-docs-accurate",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "public-docs-accurate"
+            ],
+            "description": "public-docs-accurate: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-compatibility-catalog is 59 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-compatibility-catalog",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-published-artifact-matches",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "published-artifact-matches"
+            ],
+            "description": "published-artifact-matches: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-release-provenance",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "release-provenance"
+            ],
+            "description": "release-provenance: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for release-provenance on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-scope-complete",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "scope-complete"
+            ],
+            "description": "scope-complete: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); current evidence: msp-pr-5-merged is 50 days old (window 30 days); current evidence: msp-pr-8 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-pr-5-merged",
+              "msp-pr-8",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-security-privacy-review",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "security-privacy-review"
+            ],
+            "description": "security-privacy-review: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-release-verification is 59 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-release-verification",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-supply-chain-review",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "supply-chain-review"
+            ],
+            "description": "supply-chain-review: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-release-verification is 59 days old (window 30 days); current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-release-verification",
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-upgrade-rollback-uninstall-docs",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "upgrade-rollback-uninstall-docs"
+            ],
+            "description": "upgrade-rollback-uninstall-docs: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-release-verification is 59 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-release-verification",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-versioning-changelog",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "versioning-changelog"
+            ],
+            "description": "versioning-changelog: current evidence: msp-owner-final-verification-2026-11-11 is 39 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: msp-npm-2-0-0 is 39 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, accepted the linked evidence for this gate in the ModsPack 2.0.0 closeout attestation (hub PR #196). Builder evidence keeps its builder-reported provenance; no tests are represented as newly run by Claude Code.",
+            "evidenceRefs": [
+              "msp-npm-2-0-0",
+              "msp-owner-final-verification-2026-11-11"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it."
+          }
+        ],
         "postRelease": [
           {
             "id": "enhancement-1",
@@ -1010,7 +1454,242 @@
           }
         ]
       },
-      "nextActions": [],
+      "nextActions": [
+        {
+          "rank": 1,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-critical-workflows-unverified",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "text": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
+          "summary": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+        },
+        {
+          "rank": 2,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-automated-checks",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 3,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-ci-release-pipeline",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "ci-release-pipeline"
+          ],
+          "text": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 4,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-clean-consumer-install",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "clean-consumer-install"
+          ],
+          "text": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 5,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-critical-workflows",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "text": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 6,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-distribution-verified",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "distribution-verified"
+          ],
+          "text": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 7,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-documentation-accurate",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "documentation-accurate"
+          ],
+          "text": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 8,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-no-release-blockers",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "no-release-blockers"
+          ],
+          "text": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 9,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-package-archive-inspection",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "package-archive-inspection"
+          ],
+          "text": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 10,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-package-metadata-exports",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "package-metadata-exports"
+          ],
+          "text": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 11,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-public-docs-accurate",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "public-docs-accurate"
+          ],
+          "text": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 12,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-published-artifact-matches",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "published-artifact-matches"
+          ],
+          "text": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 13,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-release-provenance",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "release-provenance"
+          ],
+          "text": "Re-collect current evidence for release-provenance on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for release-provenance on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 14,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-scope-complete",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 15,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-security-privacy-review",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "security-privacy-review"
+          ],
+          "text": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 16,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-supply-chain-review",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "supply-chain-review"
+          ],
+          "text": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 17,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-upgrade-rollback-uninstall-docs",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "upgrade-rollback-uninstall-docs"
+          ],
+          "text": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 18,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-versioning-changelog",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "versioning-changelog"
+          ],
+          "text": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it."
+        }
+      ],
       "dependencies": [],
       "findings": [],
       "approval": {

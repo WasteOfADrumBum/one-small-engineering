@@ -1,19 +1,19 @@
 # OneSmallUI: issue reports
 
-As of 2026-11-11T13:12:06Z, commit 94438ee63ed8c72c027be4d58fc0b168236d213d. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
+As of 2026-12-21T06:51:17Z, commit 9a13c9e22d094a95364262a1ae89f666febac892. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
 
-## accessibility: 2 of 3 check(s) passed; 1 not run or inconclusive
+## accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
 - Gate(s): wcag-22-aa
 - Severity: low; kind: evidence-gap; release impact: blocks verification of wcag-22-aa
-- Evidence: ev-one-small-ui-accessibility-94438ee-c38c97f7
+- Evidence: ev-one-small-ui-accessibility-9a13c9e-d0e1f169
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-ui --collector accessibility --execute
+node scripts/verify/cli.mjs run --project one-small-ui --collector accessibility
 ```
 
 ### Root cause
@@ -22,7 +22,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-not run or inconclusive: manual review (Keyboard and screen reader review of the docs app and components.)
+not run or inconclusive: automated accessibility run (execution is disabled for this run); manual review (Keyboard and screen reader review of the docs app and components.)
 
 ### Proposed fix
 
@@ -37,18 +37,18 @@ The accessibility collector reports pass at the new commit, and the verifier rec
 - wcag-22-aa: manual review by the verifier
 
 
-## CI results: not readable
+## build and test: project code was not executed
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
-- Gate(s): automated-checks
-- Severity: unclassified; kind: access; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-ui-ci-results-94438ee-0475c8d2
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
+- Gate(s): automated-checks, critical-workflows
+- Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks, critical-workflows
+- Evidence: ev-one-small-ui-build-test-9a13c9e-e64ef3e3
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-ui --collector ci-results
+node scripts/verify/cli.mjs run --project one-small-ui --collector build-test
 ```
 
 ### Root cause
@@ -57,7 +57,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-check runs: the token was rejected (HTTP 401); it is missing, expired or revoked
+execution is disabled for this run (pass --execute in an isolated job to run project commands)
 
 ### Proposed fix
 
@@ -65,34 +65,35 @@ No fix proposed by automation. A person decides the fix.
 
 ### Acceptance criteria
 
-The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.
+The build-test collector reports pass at the new commit, and the verifier records it for automated-checks, critical-workflows.
 
 ### Verification required
 
 - automated-checks: re-executed by the verifier
+- critical-workflows: manual review by the verifier
 
 
-## compatibility: 1 of 3 check(s) failed
+## dependency audit: critical 1, high 2, moderate 1, low 0, info 0
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
-- Gate(s): runtime-compatibility
-- Severity: medium; kind: defect; release impact: blocks verification of runtime-compatibility
-- Evidence: ev-one-small-ui-compatibility-94438ee-1fbb33cf
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
+- Gate(s): security-privacy-review, supply-chain-review
+- Severity: high; kind: defect; release impact: blocks verification of security-privacy-review, supply-chain-review
+- Evidence: ev-one-small-ui-dependency-audit-9a13c9e-7d9626f5
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-ui --collector compatibility --execute
+npm audit --json --package-lock-only (at 9a13c9e)
 ```
 
 ### Root cause
 
-CI tests the engines floor: floor 18, CI Node 22
+npm audit: critical 1, high 2, moderate 1, low 0, info 0 across 453 packages
 
 ### Failure reason
 
-failed: CI tests the engines floor
+critical or high advisories: cross-spawn, minimatch, ws
 
 ### Proposed fix
 
@@ -100,20 +101,21 @@ No fix proposed by automation. A person decides the fix.
 
 ### Acceptance criteria
 
-The compatibility collector reports pass at the new commit, and the verifier records it for runtime-compatibility.
+The dependency-audit collector reports pass at the new commit, and the verifier records it for security-privacy-review, supply-chain-review.
 
 ### Verification required
 
-- runtime-compatibility: manual review by the verifier
+- security-privacy-review: manual review by the verifier
+- supply-chain-review: manual review by the verifier
 
 
-## deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive
+## deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
 - Gate(s): production-deployment
-- Severity: unclassified; kind: access; release impact: blocks verification of production-deployment
-- Evidence: ev-one-small-ui-deployment-health-94438ee-ae0893ff
+- Severity: low; kind: evidence-gap; release impact: blocks verification of production-deployment
+- Evidence: ev-one-small-ui-deployment-health-9a13c9e-956061a0
 
 ### Reproduction
 
@@ -127,7 +129,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-could not reach https://one-small-ui.vercel.app from this runner
+not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)
 
 ### Proposed fix
 
@@ -142,27 +144,27 @@ The deployment-health collector reports pass at the new commit, and the verifier
 - production-deployment: manual review by the verifier
 
 
-## documentation: 1 of 6 check(s) failed
+## documentation: 5 of 6 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
 - Gate(s): documentation-accurate, public-docs-accurate, upgrade-rollback-uninstall-docs
-- Severity: low; kind: defect; release impact: blocks verification of documentation-accurate, public-docs-accurate, upgrade-rollback-uninstall-docs
-- Evidence: ev-one-small-ui-documentation-94438ee-009b26ac
+- Severity: low; kind: evidence-gap; release impact: blocks verification of documentation-accurate, public-docs-accurate, upgrade-rollback-uninstall-docs
+- Evidence: ev-one-small-ui-documentation-9a13c9e-01905eb8
 
 ### Reproduction
 
 ```text
-node scripts/verify/cli.mjs run --project one-small-ui --collector documentation --execute
+node scripts/verify/cli.mjs run --project one-small-ui --collector documentation
 ```
 
 ### Root cause
 
-upgrade, rollback and uninstall documented: no mention of upgrade, no mention of rollback, no mention of uninstall
+Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-failed: upgrade, rollback and uninstall documented
+not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)
 
 ### Proposed fix
 
@@ -179,27 +181,62 @@ The documentation collector reports pass at the new commit, and the verifier rec
 - upgrade-rollback-uninstall-docs: manual review by the verifier
 
 
-## release packaging: 2 of 10 check(s) failed
+## lint, format and types: project code was not executed
 
 - Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
-- Commit: 94438ee63ed8c72c027be4d58fc0b168236d213d
-- Gate(s): ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
-- Severity: medium; kind: defect; release impact: blocks verification of ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
-- Evidence: ev-one-small-ui-release-packaging-94438ee-26f4e088
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
+- Gate(s): automated-checks
+- Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks
+- Evidence: ev-one-small-ui-lint-format-types-9a13c9e-97d94267
 
 ### Reproduction
 
 ```text
-npm run build && npm pack --dry-run --json --ignore-scripts
+node scripts/verify/cli.mjs run --project one-small-ui --collector lint-format-types
 ```
 
 ### Root cause
 
-version matches the registry target: package 0.5.0, target 0.6.0 | publish workflow: no workflow runs npm publish (1 workflow(s))
+Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-failed: version matches the registry target, publish workflow
+execution is disabled for this run (pass --execute in an isolated job to run project commands)
+
+### Proposed fix
+
+No fix proposed by automation. A person decides the fix.
+
+### Acceptance criteria
+
+The lint-format-types collector reports pass at the new commit, and the verifier records it for automated-checks.
+
+### Verification required
+
+- automated-checks: re-executed by the verifier
+
+
+## release packaging: 1 of 10 check(s) failed
+
+- Project: one-small-ui (https://github.com/WasteOfADrumBum/one-small-ui)
+- Commit: 9a13c9e22d094a95364262a1ae89f666febac892
+- Gate(s): ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
+- Severity: medium; kind: defect; release impact: blocks verification of ci-release-pipeline, clean-consumer-install, package-archive-inspection, package-metadata-exports, versioning-changelog
+- Evidence: ev-one-small-ui-release-packaging-9a13c9e-03de7b03
+
+### Reproduction
+
+```text
+node scripts/verify/cli.mjs run --project one-small-ui --collector release-packaging
+```
+
+### Root cause
+
+publish workflow: no workflow runs npm publish (1 workflow(s))
+
+### Failure reason
+
+failed: publish workflow
 
 ### Proposed fix
 

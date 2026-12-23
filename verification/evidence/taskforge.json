@@ -3,124 +3,30 @@
   "evidence": [
     {
       "schema": 1,
-      "id": "ev-taskforge-deployment-health-f9f14be-69d2920c",
-      "project": "taskforge",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "d901d1b6577d5e53",
-      "execute": false,
-      "executedAt": "2026-10-28T21:06:59Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "pass",
-          "detail": "render.yaml"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:06:59Z"
-      },
-      "digest": "3f2db64fce10f164414471d1c710a21122e8b43adaba0e364496e4d3c8654e95"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-ci-results-f9f14be-ef462fd9",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "f11232fbcfa125af",
-      "execute": false,
-      "executedAt": "2026-10-28T21:06:58Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:06:58Z"
-      },
-      "digest": "44e63d8701be18cb65bd40d8f612cf573b2213052af69af4f29e5c76c72768fc"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-accessibility-f9f14be-9670cd35",
+      "id": "ev-taskforge-accessibility-fbe1b1e-4d19d62c",
       "project": "taskforge",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "b37613a4e30a7a50",
+      "cacheKey": "7e47aff19fc942d4",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:26Z",
+      "executedAt": "2026-12-20T18:25:41Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -137,101 +43,101 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:26Z"
+        "expiresAt": "2027-01-19T18:25:41Z"
       },
-      "digest": "1e828cf5e1f46d1a1b05c109340937ba8c37086c58a7e57613dafc19a83448ce"
+      "digest": "01efb99123a5899ca4f2dcc1098d010aebb2249acc49dce84085b585d0318444"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-dependency-audit-f9f14be-a2610ff3",
+      "id": "ev-taskforge-dependency-audit-fbe1b1e-45cd2320",
       "project": "taskforge",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "80c4bc4c78fd6f51",
+      "cacheKey": "e43de48f48f37f77",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:26Z",
+      "executedAt": "2026-12-20T18:25:41Z",
       "result": "pass",
-      "summary": "dependency audit: critical 0, high 0, moderate 0, low 6, info 0",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
       "failureReason": null,
       "checks": [
         {
           "name": "npm audit",
           "result": "pass",
-          "detail": "critical 0, high 0, moderate 0, low 6, info 0 across 1101 packages"
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 952 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "b30ece57d24741ecffe7a1cd8620b5c5725a08abdc26ce4aba4de3c4f1a87b85",
+          "sha256": "99c0d819905bf2a84a479b497460a786c0538dcdc92987d147f7b80f3f5e6971",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at f9f14be)",
+      "reproduce": "npm audit --json --package-lock-only (at fbe1b1e)",
       "details": {
         "advisories": [],
         "productionAudit": "not run"
       },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:26Z"
+        "expiresAt": "2026-12-27T18:25:41Z"
       },
-      "digest": "39494e11800109dd47c207dd1805420d279dbb6fb79ca7f238612656aee62649"
+      "digest": "ab73866049c8cd1132232864552f0c50c88875b269c275c5d1deee3629eda4d6"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-deployment-health-f9f14be-571df69b",
+      "id": "ev-taskforge-deployment-health-fbe1b1e-b6bd2cab",
       "project": "taskforge",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "d901d1b6577d5e53",
+      "cacheKey": "fcf8583e93454506",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:26Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
+      "executedAt": "2026-12-20T18:25:41Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "checks": [
         {
           "name": "deployment configuration",
@@ -240,32 +146,37 @@
         },
         {
           "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
           "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:04:26Z"
+        "expiresAt": "2026-12-21T18:25:41Z"
       },
-      "digest": "c16243102c7779b7edab7a21428387412d642ba7e31d47bc2c65f243489423df"
+      "digest": "b5e00815c3524e4c74abc4b05fbc68a76dcd935916987a5f39dc3f0de0d7e3bd"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-documentation-f9f14be-b74ed9aa",
+      "id": "ev-taskforge-documentation-fbe1b1e-2fe40fd0",
       "project": "taskforge",
       "gates": [
         "documentation-accurate",
@@ -273,16 +184,16 @@
         "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "documentation",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "33e2fd20adff3015",
+      "cacheKey": "26bf37745886a018",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:26Z",
+      "executedAt": "2026-12-20T18:25:41Z",
       "result": "inconclusive",
       "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
@@ -290,7 +201,7 @@
         {
           "name": "README",
           "result": "pass",
-          "detail": "220 lines"
+          "detail": "246 lines"
         },
         {
           "name": "README install or usage section",
@@ -300,7 +211,7 @@
         {
           "name": "relative links resolve",
           "result": "pass",
-          "detail": "49 Markdown file(s)"
+          "detail": "93 Markdown file(s)"
         },
         {
           "name": "accuracy against behaviour",
@@ -312,40 +223,40 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:26Z"
+        "expiresAt": "2027-01-19T18:25:41Z"
       },
-      "digest": "0310adb4bb12339f4c18f44440d6b9f15bff0f4bfc7302279e31eafcf9715fd5"
+      "digest": "82fd49f1f65f60d4a927343d803218f7c450dc88286873807b4bb2595549c6a3"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-secret-scan-f9f14be-22746d50",
+      "id": "ev-taskforge-secret-scan-fbe1b1e-ca10c434",
       "project": "taskforge",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "dfe66d2c23b5e783",
+      "cacheKey": "cc1a0e88376f3fb6",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:26Z",
+      "executedAt": "2026-12-20T18:25:41Z",
       "result": "inconclusive",
       "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
@@ -353,7 +264,7 @@
         {
           "name": "credential patterns outside tests and docs",
           "result": "pass",
-          "detail": "374 files scanned"
+          "detail": "656 files scanned"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -376,24 +287,87 @@
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:26Z"
+        "expiresAt": "2027-01-19T18:25:41Z"
       },
-      "digest": "b094cac87aee7a7fa0f72ad764d99829e444d70a25b367ea9b4f4f23a5f787af"
+      "digest": "b38d90738f46018d82696df30efb59f09904294b60220159cf5be71be02205b5"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-build-test-f9f14be-3185b8aa",
+      "id": "ev-taskforge-ci-results-fbe1b1e-e3ac31e5",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "06acc859ce83beb4",
+      "execute": false,
+      "executedAt": "2026-12-20T18:25:40Z",
+      "result": "pass",
+      "summary": "CI check runs: 2 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "quality",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50644578775/job/156272155327"
+        },
+        {
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50644578783/job/156272154869"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T18:25:40Z"
+      },
+      "digest": "ac7e4fb0310d6229c098f7340efa89c5fe109335d1f8e70982103fb0de957685"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-build-test-fbe1b1e-b38514a1",
       "project": "taskforge",
       "gates": [
         "automated-checks",
@@ -401,16 +375,16 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "485c2046bd7135b6",
+      "cacheKey": "5452727df8534892",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:24Z",
+      "executedAt": "2026-12-20T18:25:39Z",
       "result": "inconclusive",
       "summary": "build and test: project code was not executed",
       "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
@@ -419,80 +393,39 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:24Z"
+        "expiresAt": "2027-01-19T18:25:39Z"
       },
-      "digest": "02f2616e5500898f956c3c94dbce007a7b2ea9595ceb1c16216b7a0a921c11a1"
+      "digest": "3bd982b3f00045405203ecac1374827112f5142e4e982564c2e39cea9adaf8f9"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-ci-results-f9f14be-731842ea",
+      "id": "ev-taskforge-lint-format-types-fbe1b1e-ef07a14c",
       "project": "taskforge",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "f11232fbcfa125af",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:24Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:24Z"
-      },
-      "digest": "91f53eea12fe610b940a640ab600cabd07b1fcb5bc9cd50afa570722871b6598"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-lint-format-types-f9f14be-f82161a2",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "lint-format-types",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "c4839eeddfa1f0ed",
+      "cacheKey": "e620dcd736dacd0f",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:24Z",
+      "executedAt": "2026-12-20T18:25:39Z",
       "result": "inconclusive",
       "summary": "lint, format and types: project code was not executed",
       "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
@@ -501,37 +434,1289 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:24Z"
+        "expiresAt": "2027-01-19T18:25:39Z"
       },
-      "digest": "6baf8ed765a706f7d307a4355541bfbe129bba0568dd7e1b08807511458b5581"
+      "digest": "302ef87d36f950f4718b9a2de2ec99021e31d6ff73c616d54ab5d21855d56fc8"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-repo-structure-f9f14be-78d0a410",
+      "id": "ev-taskforge-repo-structure-fbe1b1e-34a1f615",
       "project": "taskforge",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+      "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "9a1b0e1a6bfecd07",
+      "cacheKey": "d75c76b2e69fc19d",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:24Z",
+      "executedAt": "2026-12-20T18:25:39Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "taskforge@(no version) (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "9d70535167c673f6b5afc7ff561a5a7c31001d897b4151c7eb60aa3e346ad27c",
+          "ref": "672 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50662873396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T18:25:39Z"
+      },
+      "digest": "7f8e557dbcd423a9cd9ff57dc2cc21a9a80b271c228b882642a0c28086e2ff8a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-accessibility-11c7437-dcc7bd63",
+      "project": "taskforge",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "67647130fe2271d3",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:05Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:05Z"
+      },
+      "digest": "73e1c8bf0400f88c3615f07317df58c162fc82115c78a3d67f9d826b07c4dab4"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-deployment-health-11c7437-d134664d",
+      "project": "taskforge",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "09af4948ae366362",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:05Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "render.yaml"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-21T00:39:05Z"
+      },
+      "digest": "ec1f9ce6eb38b006670952331d8ba0aca04aa531281d05d0ee01b89c95117e07"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-documentation-11c7437-70d1047f",
+      "project": "taskforge",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "db89e882e84ec2a5",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:05Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "246 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "69 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:05Z"
+      },
+      "digest": "b82ad1f694787c222b585459ef836dc63c42d47b17b308ba8b62ec4d7843d9ea"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-secret-scan-11c7437-2c69bf15",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d61e4b8c379203fb",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:05Z",
+      "result": "inconclusive",
+      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "623 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none; committed without sensitive keys (names only checked): client/.env.test"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "d9412630a1661bcfc9242c00dbca430c37a6b4e74460a1266a112e790c8cc13e",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:05Z"
+      },
+      "digest": "318dadca9fa726e5947cfa7dca5ff0fc4a1ff7b63c8e509f6462ccf017624af9"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-build-test-11c7437-e8b3871c",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5acd54b80a522459",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:04Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:04Z"
+      },
+      "digest": "c7866f78b0127987634675127908da9cf019f5501f28dd67fdecd64706de757f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-ci-results-11c7437-9ca9ed4d",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "bceb335e3a31cbd9",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:04Z",
+      "result": "pass",
+      "summary": "CI check runs: 7 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "quality",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536308436/job/155933902876"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536305442/job/155933893705"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536304560/job/155933891755"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536302033/job/155933883750"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536302093/job/155933883646"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536160219/job/155933458023"
+        },
+        {
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50536160119/job/155933457527"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T00:39:04Z"
+      },
+      "digest": "548fd5c096c2b86539086787d7e3b1036d51b9a0f61ca94312a35f87571dae08"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-dependency-audit-11c7437-37381a7c",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cc547ab330f6002a",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:04Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 952 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "99c0d819905bf2a84a479b497460a786c0538dcdc92987d147f7b80f3f5e6971",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 11c7437)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T00:39:04Z"
+      },
+      "digest": "75d5f7e3941d9c33d2eed289f32ab2c16feadcbdfbe2eb513b45d7607e13b03a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-lint-format-types-11c7437-2a709c25",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "f629d375c8b00148",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:04Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:04Z"
+      },
+      "digest": "f085bdf5654334f0785bbcb4ea0e4197d0f0aa7013f4e30790e90b792f0edc59"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-repo-structure-11c7437-76fd91f3",
+      "project": "taskforge",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "11c743780e9d0bfea46420a519d76154c20f7279",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a004ed3012d35274",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:04Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "taskforge@(no version) (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "573e75bb4a27f279abd6007c1c37ea4919227014521744b6b882789a245b2214",
+          "ref": "639 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:04Z"
+      },
+      "digest": "7a332eb4229d9eeaf20f6b784b20512f3ab21ea8839273aff63d3b25567ff48f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-deployment-health-842c759-2738c1d6",
+      "project": "taskforge",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "26bdd124c8ec298a",
+      "execute": false,
+      "executedAt": "2026-12-19T12:24:51Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "render.yaml"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50486992587/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-20T12:24:51Z"
+      },
+      "digest": "8dfbd7c9a3dd5f3261eabdab514bb4f5cb2417b3a46d5b59b75cbba791becbd8"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-deployment-health-842c759-07457f21",
+      "project": "taskforge",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "26bdd124c8ec298a",
+      "execute": false,
+      "executedAt": "2026-12-18T06:30:51Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "render.yaml"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50240491272/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-19T06:30:51Z"
+      },
+      "digest": "de81d78c23e09a8679cb4cbb9da3e9004f6478051a6e2bc4aca1a68dcff0f031"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-deployment-health-842c759-1204c283",
+      "project": "taskforge",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "26bdd124c8ec298a",
+      "execute": false,
+      "executedAt": "2026-12-17T00:38:37Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "render.yaml"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49943112947/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-18T00:38:37Z"
+      },
+      "digest": "d168cdabf13de0b89b34601e7b657a544ddb97421d617e695a9f56b76a7c61c0"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-deployment-health-842c759-da8a64e1",
+      "project": "taskforge",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "26bdd124c8ec298a",
+      "execute": false,
+      "executedAt": "2026-12-15T18:32:13Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "render.yaml"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://taskforge-alpha-six.vercel.app answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49615936644/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-16T18:32:13Z"
+      },
+      "digest": "b2475556c9b352aae50f72e5226b5ddad29c7a7de0f863e6d43df90c60044f6c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-accessibility-842c759-a9986601",
+      "project": "taskforge",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d8977bd1dd736648",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:07Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:07Z"
+      },
+      "digest": "ced654bb59639201b3af550668b761969315e8697e8e7623d08379bbeb18463f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-ci-results-842c759-13662fa8",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d978b5bb9443fd27",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:07Z",
+      "result": "pass",
+      "summary": "CI check runs: 1 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "quality",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/49130091466/job/151130918023"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:07Z"
+      },
+      "digest": "32969d22c7704edef52effc8367ba5d24674204661c64fc2075dcc510e7f7ea7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-dependency-audit-842c759-7241326c",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9965479d25baa7a4",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:07Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 949 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "65639596eee593b194d00ee68ffdc2660c2d38c51d5fc6a551ca19d870127794",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 842c759)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:07Z"
+      },
+      "digest": "a82afdc0e09a0144bfeda77fe62a183dda4d2bb36702dfa11b061c84add3583d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-documentation-842c759-1516e273",
+      "project": "taskforge",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7b6c90de8c6da292",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:07Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "246 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "69 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:07Z"
+      },
+      "digest": "bdf526923b6a5ced4e8ed1548e75527f114fc7829c0afebc3185d7d64a60fd83"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-secret-scan-842c759-c03d6fca",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "53c2690ad2f6522e",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:07Z",
+      "result": "inconclusive",
+      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "621 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none; committed without sensitive keys (names only checked): client/.env.test"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "d9412630a1661bcfc9242c00dbca430c37a6b4e74460a1266a112e790c8cc13e",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:07Z"
+      },
+      "digest": "7240305547891cfe800d705e119b6793ed7947cd4529bb241b55ede0e40a5657"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-build-test-842c759-c0c84851",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "edb09cfd71ef5f20",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:06Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:06Z"
+      },
+      "digest": "20059d96f44f78b43c45f09df05edd84bc24e184cd8cf76e86751c652a935c73"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-lint-format-types-842c759-fced5a47",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "bdb6d91f45b66370",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:06Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:06Z"
+      },
+      "digest": "7e26223c42ea3900cc6a8e1e426276520682f74e69465aa7bf130f06f82b2918"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-repo-structure-842c759-dc999e27",
+      "project": "taskforge",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "842c7590d7526bba4db64a1a383936e8d0a553ba",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7d1d86385f13d8f4",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:06Z",
       "result": "pass",
       "summary": "repository structure: 5 check(s) passed",
       "failureReason": null,
@@ -565,242 +1750,54 @@
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "e8fe5993c51cbd48a9a8b553cc53ade4a1b60343f5e5296a98c8c383c15199f7",
-          "ref": "390 files"
+          "sha256": "aa832ac9edc69b7e5201a75e5b93c618c2de14825f609c5296571586969ab270",
+          "ref": "637 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:24Z"
+        "expiresAt": "2027-01-12T18:29:06Z"
       },
-      "digest": "321eadcac0d9be7be022a11ead955fba5b7629442159f9ebb6b7eba81990001b"
+      "digest": "9057a48fe2a916cea3075babaeddadfa739e9585e15126f7d380ec811a63b6d6"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-ci-results-11975d0-e6837581",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "b4664f1f50e93841",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:25Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:25Z"
-      },
-      "digest": "e0f3f6cd3d81c4cea740f8dba15d98ceab2590c2bbb8a347f3caef5dba858d9d"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-deployment-health-11975d0-6ad29e0a",
-      "project": "taskforge",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e6802761ab5941b4",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:25Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "pass",
-          "detail": "render.yaml"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:56:25Z"
-      },
-      "digest": "524ee2baf07a31bcac93dd69e79304f49a0a11735c064d1278c77f88540302d1"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-ci-results-11975d0-4b02f52c",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "b4664f1f50e93841",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:46Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:46Z"
-      },
-      "digest": "73c1a2c65e39b1878c9fe9adf8929be8cab7c3ff8d127633dbcdf4df18460b22"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-deployment-health-11975d0-e9164135",
-      "project": "taskforge",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e6802761ab5941b4",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:46Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "pass",
-          "detail": "render.yaml"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:55:46Z"
-      },
-      "digest": "3a30cf14ca85f5408d4eaa5a20c7e128e4dce94538715625c7bdb1e0e1920f51"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-accessibility-11975d0-fe387eac",
+      "id": "ev-taskforge-accessibility-facb41a-6bc5234e",
       "project": "taskforge",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "806ca332a949bfca",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:36Z",
+      "cacheKey": "c8411d8761afab6c",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:09Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -817,107 +1814,525 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:36Z"
+        "expiresAt": "2027-01-10T00:49:09Z"
       },
-      "digest": "226284e7c6310c5ae5d25182aec97b051a990190e411c7ebfceef34f6720ba43"
+      "digest": "7b53cccd3743474bce1ab0a1a0198831d1eb83852871b3a7098a00c172044cae"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-dependency-audit-11975d0-b1e62bb2",
+      "id": "ev-taskforge-dependency-audit-facb41a-6b576230",
       "project": "taskforge",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "164892a24f4128ab",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:36Z",
-      "result": "fail",
-      "summary": "dependency audit: critical 0, high 4, moderate 3, low 0, info 0",
-      "failureReason": "critical or high advisories: body-parser, undici, vite, zod",
+      "cacheKey": "8799fa87f7e45213",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:09Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
       "checks": [
         {
           "name": "npm audit",
-          "result": "fail",
-          "detail": "critical 0, high 4, moderate 3, low 0, info 0 across 1101 packages"
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 949 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "450cebed17d284008ef3c3320b9331d76addd3f7e47a024284e85d27cc771f6d",
+          "sha256": "65639596eee593b194d00ee68ffdc2660c2d38c51d5fc6a551ca19d870127794",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at 11975d0)",
+      "reproduce": "npm audit --json --package-lock-only (at facb41a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-18T00:49:09Z"
+      },
+      "digest": "8d61303bff60ed40c8386a7742c0a1560487da02518cec376908affad8e5f9ee"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-documentation-facb41a-a52fdd4f",
+      "project": "taskforge",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9220650f8e1bebbf",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:09Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "246 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "69 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:09Z"
+      },
+      "digest": "5236c2eca42a6f43f3fcb37a0bc01b7eadca66773ebd626544e8e347653af7fd"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-secret-scan-facb41a-b1dc6367",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "448fb713b22bbea1",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:09Z",
+      "result": "inconclusive",
+      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "621 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none; committed without sensitive keys (names only checked): client/.env.test"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "d9412630a1661bcfc9242c00dbca430c37a6b4e74460a1266a112e790c8cc13e",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:09Z"
+      },
+      "digest": "fa011632b44707119e8b777a7d6b2c9c92547afcb703d59c3254c55a7fc918a1"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-ci-results-facb41a-d7d14bdd",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "62f34c0a9e81c882",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:08Z",
+      "result": "pass",
+      "summary": "CI check runs: 6 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": ".github/dependabot.yml",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "quality",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": ".github/dependabot.yml",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/runs/149443995038"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/48628043513/job/149444053086"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/48628042540/job/149444052354"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/48628042612/job/149444050915"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/48628042480/job/149444050809"
+        },
+        {
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/48628028568/job/149443992611"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-18T00:49:08Z"
+      },
+      "digest": "866c33b2a5eb61356611e03cb564c9c3d1261def0047bc0cf93ff8352beff796"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-build-test-facb41a-1675d6ba",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "3636f66aee2f122f",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:07Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:07Z"
+      },
+      "digest": "21c6d2283a20f422239ba62f8e7bf118ea700740551764b38b75e00f5f45acbf"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-lint-format-types-facb41a-dcf5c046",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "87bcd9261d4e8856",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:07Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:07Z"
+      },
+      "digest": "b64f541e9dc32ab6e12967855166db54c0a42a131e6dca4c0a08bfcda445b54d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-repo-structure-facb41a-3ff56c6a",
+      "project": "taskforge",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "facb41a80607c7562df2a658c64d838440975861",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a7c5da345f5c60dd",
+      "execute": false,
+      "executedAt": "2026-12-11T00:49:07Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "taskforge@(no version) (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "9d3552cd0b965aaaefef0d42efcbe1903c29b47e097f762b62b95c8036de7e53",
+          "ref": "637 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48684810460/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T00:49:07Z"
+      },
+      "digest": "04f3f1f9a1dd361ecbb1b9eef406bb4c410b2e74a179092a91f3c38766c8f58b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-dependency-audit-a1f20a6-48251a39",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ca9706f7231a192a",
+      "execute": false,
+      "executedAt": "2026-12-10T00:50:08Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 3, high 0, moderate 0, low 0, info 0",
+      "failureReason": "critical or high advisories: mongodb, mongodb-memory-server-core, mongoose",
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "fail",
+          "detail": "critical 3, high 0, moderate 0, low 0, info 0 across 957 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "6410c640f7c7ef0cf1f6eb14fb905eb42fb9b95ec9637335a0eb960952d9331d",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at a1f20a6)",
       "details": {
         "advisories": [
           {
-            "name": "@vitest/mocker",
-            "severity": "moderate",
-            "direct": false,
-            "production": false,
-            "fix": "available"
-          },
-          {
-            "name": "body-parser",
-            "severity": "high",
-            "direct": false,
+            "name": "mongodb",
+            "severity": "critical",
+            "direct": true,
             "production": true,
-            "fix": "available"
+            "fix": "major",
+            "fixVia": "mongodb@7.10.0"
           },
           {
-            "name": "ip-address",
-            "severity": "moderate",
-            "direct": false,
-            "production": true,
-            "fix": "available"
-          },
-          {
-            "name": "undici",
-            "severity": "high",
-            "direct": false,
-            "production": false,
-            "fix": "available"
-          },
-          {
-            "name": "vite",
-            "severity": "high",
+            "name": "mongodb-memory-server-core",
+            "severity": "critical",
             "direct": true,
             "production": false,
-            "fix": "available"
+            "fix": "major",
+            "fixVia": "mongodb-memory-server-core@12.0.0"
           },
           {
-            "name": "vitest",
-            "severity": "moderate",
+            "name": "mongoose",
+            "severity": "critical",
             "direct": true,
-            "production": false,
-            "fix": "available"
-          },
-          {
-            "name": "zod",
-            "severity": "high",
-            "direct": false,
-            "production": false,
+            "production": true,
             "fix": "available"
           }
         ],
@@ -925,599 +2340,100 @@
       },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48443146375/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:36Z"
+        "expiresAt": "2026-12-17T00:50:08Z"
       },
-      "digest": "54f56475adcb1a7e5562ad20423343d37374b116127813d4f6895a424aed19ba"
+      "digest": "3522f5e42e76abbb22c7cf37ebaf46bc5138a90807348e172b24fccf7abeed6d"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-deployment-health-11975d0-f2d7254c",
+      "id": "ev-taskforge-ci-results-a1f20a6-7d0be82a",
       "project": "taskforge",
       "gates": [
-        "deployment-rollback",
-        "production-deployment"
+        "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
+        "name": "ci-results",
+        "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e62f56d28b1171d4",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:36Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
+      "cacheKey": "dd81f3278ffe1c5c",
+      "execute": false,
+      "executedAt": "2026-12-10T00:50:05Z",
+      "result": "pass",
+      "summary": "CI check runs: 1 check(s) passed",
+      "failureReason": null,
       "checks": [
         {
-          "name": "deployment configuration",
+          "name": "quality",
           "result": "pass",
-          "detail": "render.yaml"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:54:36Z"
-      },
-      "digest": "816873a751d556e5c8ae0f7b1ec7ef194d0656c06b4117d1f9f67acc88dc08ab"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-documentation-11975d0-61e05b6b",
-      "project": "taskforge",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "956e72481038fd0e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:36Z",
-      "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "220 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "49 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:36Z"
-      },
-      "digest": "8155c17c4afa31b757ef36f41ca84e9cacddfb141a4ca999ceef27faeac38589"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-secret-scan-11975d0-8237b1bd",
-      "project": "taskforge",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "3d26e3dd5b04ab8d",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:36Z",
-      "result": "inconclusive",
-      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
-      "checks": [
-        {
-          "name": "credential patterns outside tests and docs",
-          "result": "pass",
-          "detail": "439 files scanned"
-        },
-        {
-          "name": "committed .env files with sensitive keys",
-          "result": "pass",
-          "detail": "none; committed without sensitive keys (names only checked): client/.env.test"
-        },
-        {
-          "name": "credential-shaped values in tests and docs",
-          "result": "inconclusive",
-          "detail": "needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL)"
+          "detail": "completed/success"
         }
       ],
       "artifacts": [
         {
-          "name": "secret-scan-locations",
-          "sha256": "d9412630a1661bcfc9242c00dbca430c37a6b4e74460a1266a112e790c8cc13e",
-          "ref": "3 location(s), values withheld"
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/46917206049/job/143588402573"
         }
       ],
-      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:36Z"
-      },
-      "digest": "5adf39324b1c679d62d9c00d8a4241430cdbd76676b3d96163f3d0530aed731d"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-ci-results-11975d0-68561bad",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "596a69097e7f527e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:34Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48443146375/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:34Z"
+        "expiresAt": "2026-12-17T00:50:05Z"
       },
-      "digest": "fa962a9864cd20195a23cb874709c7cfdf334d92dd447520d7208343ef57fd77"
+      "digest": "a0586ddb43fec88da4395c8fe35f403f31e15bc8a93b4db29da44bf9e20a5d26"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-lint-format-types-11975d0-7b0942a4",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "01fba135a96db13e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:34Z",
-      "result": "pass",
-      "summary": "lint, format and types: 3 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "lint",
-          "result": "pass",
-          "detail": "> eslint src\n> server@1.0.0 lint\n> eslint src integration jest.integration.config.ts"
-        },
-        {
-          "name": "typecheck",
-          "result": "pass",
-          "detail": "> npm run typecheck --workspace client && tsc --noEmit -p tsconfig.qa.json\n> client@0.1.0 typecheck\n> tsc --noEmit"
-        },
-        {
-          "name": "format:check",
-          "result": "pass",
-          "detail": "> prettier --check .\nChecking formatting...\nAll matched files use Prettier code style!"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/TaskForge && git -C <dir> checkout 11975d0278c7f04db5033c0461295c734e3b4134 && npm ci --ignore-scripts && npm run lint && npm run typecheck && npm run format:check",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:34Z"
-      },
-      "digest": "4194f921e21d4e3ada5c0f6cd88c9383e536ef9966446950c2a329fe523aacc8"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-build-test-11975d0-dc105b8c",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "302e9f3e84174038",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:09Z",
-      "result": "pass",
-      "summary": "build and test: 2 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "[1] \u001b[32mESM\u001b[39m \u001b[1mdist/server/server.js \u001b[22m\u001b[32m166.98 KB\u001b[39m\n[1] \u001b[32mESM\u001b[39m ⚡️ Build success in 60ms\n[1] npm --workspace server run build exited with code 0"
-        },
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "> npm --workspace server run test\n> server@1.0.0 test\n> jest"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/TaskForge && git -C <dir> checkout 11975d0278c7f04db5033c0461295c734e3b4134 && npm ci --ignore-scripts && npm run build && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:09Z"
-      },
-      "digest": "9f260089a2a9b09329e9e213d2bf2db4f93109ac74b2e99dc8ab8fa6572454ee"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-repo-structure-11975d0-2627e145",
-      "project": "taskforge",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "3c2c3bedbc544990",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:18Z",
-      "result": "pass",
-      "summary": "repository structure: 5 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "package.json",
-          "result": "pass",
-          "detail": "taskforge@(no version) (private)"
-        },
-        {
-          "name": "lockfile",
-          "result": "pass",
-          "detail": "package-lock.json"
-        },
-        {
-          "name": "readme",
-          "result": "pass",
-          "detail": "README.md"
-        },
-        {
-          "name": "license",
-          "result": "pass",
-          "detail": "present"
-        },
-        {
-          "name": "workflows",
-          "result": "pass",
-          "detail": "ci.yml"
-        }
-      ],
-      "artifacts": [
-        {
-          "name": "file-list",
-          "sha256": "0bb526785c766e73b77f1a865ed27be4e7b203273002c7ffc45b6671271d0a81",
-          "ref": "390 files"
-        }
-      ],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:18Z"
-      },
-      "digest": "2200d54b8d9d495f0d9448a2662216474ffe509f6ab37c880627ea6bc613a6b1"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-build-test-11975d0-d17e1159",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "4574600667e01152",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:51Z",
-      "result": "pass",
-      "summary": "build and test: 2 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "[1] \u001b[32mESM\u001b[39m \u001b[1mdist/server/server.js \u001b[22m\u001b[32m166.98 KB\u001b[39m\n[1] \u001b[32mESM\u001b[39m ⚡️ Build success in 72ms\n[1] npm --workspace server run build exited with code 0"
-        },
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "> npm --workspace server run test\n> server@1.0.0 test\n> jest"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/TaskForge && git -C <dir> checkout 11975d0278c7f04db5033c0461295c734e3b4134 && npm ci --ignore-scripts && npm run build && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:51Z"
-      },
-      "digest": "29327708b9dcadebe90ec5123be359eb28ce9735081a45de06464b919fbf7b87"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-ci-results-11975d0-6ee2dff9",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "26a2443a0af09a55",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:51Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:03:51Z"
-      },
-      "digest": "3d7dbc29cf8d6d51ee38a7e291f3e2f3bbaf033993aa167b9695a8beba35a211"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-deployment-health-11975d0-6024ae7e",
-      "project": "taskforge",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "41dc671ad98c0109",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:51Z",
-      "result": "unavailable",
-      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "could not reach https://taskforge-alpha-six.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "pass",
-          "detail": "render.yaml"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://taskforge-alpha-six.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:03:51Z"
-      },
-      "digest": "f7487541fda0bfab6030af1d3cc5fd68b930b1c621fc4336e3b9db0587da5cf4"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-accessibility-11975d0-5d28a392",
+      "id": "ev-taskforge-accessibility-a1f20a6-0169a33a",
       "project": "taskforge",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "d1cc8e08bb4c2b9d",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:02Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4b8518cd249e41b9",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:36Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -1534,24 +2450,135 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:02Z"
+        "expiresAt": "2027-01-01T18:36:36Z"
       },
-      "digest": "42ccb097e51ecae3fd774c59ad7b259b5be07728190c08f4034e7062a75501e1"
+      "digest": "101eb41a784fe96bb38d6dddfdedf08c94030a709e90f1984a9c68d78fd4207c"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-documentation-11975d0-132d686c",
+      "id": "ev-taskforge-ci-results-a1f20a6-ca418b1f",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dd81f3278ffe1c5c",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:36Z",
+      "result": "pass",
+      "summary": "CI check runs: 1 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "quality",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "quality",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/46917206049/job/143588402573"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-09T18:36:36Z"
+      },
+      "digest": "089fc36b7596dfc6be971ec56ae4cfe1e6d2d8eeaa35944e8e587616711e872e"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-dependency-audit-a1f20a6-8cf836d8",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ca9706f7231a192a",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:36Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 957 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "96460834a662d1fd754b1f12ff324a06759bdd960e3dd3cc888101d57b123612",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at a1f20a6)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-09T18:36:36Z"
+      },
+      "digest": "dd22290780f86aa55645aebac196847b5f01e7382bdd5d7dee10598e11f406fb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-documentation-a1f20a6-5145ed37",
       "project": "taskforge",
       "gates": [
         "documentation-accurate",
@@ -1559,16 +2586,16 @@
         "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
         "name": "documentation",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "44808e15649eae5c",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:02Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d77200a9e0889c1e",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:36Z",
       "result": "inconclusive",
       "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
@@ -1576,7 +2603,7 @@
         {
           "name": "README",
           "result": "pass",
-          "detail": "220 lines"
+          "detail": "246 lines"
         },
         {
           "name": "README install or usage section",
@@ -1586,7 +2613,7 @@
         {
           "name": "relative links resolve",
           "result": "pass",
-          "detail": "49 Markdown file(s)"
+          "detail": "69 Markdown file(s)"
         },
         {
           "name": "accuracy against behaviour",
@@ -1598,40 +2625,40 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:02Z"
+        "expiresAt": "2027-01-01T18:36:36Z"
       },
-      "digest": "a3af3ce638114e300408148c1fd0926f76e656da6eaaf4d21991bf353dfacd4e"
+      "digest": "93ff8bbc914e46c357118855b2733c7b58a98fe5b3f26b78ba5552719f17263d"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-secret-scan-11975d0-8442003a",
+      "id": "ev-taskforge-secret-scan-a1f20a6-e05a46bc",
       "project": "taskforge",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "43e9b902da89d5d1",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:02Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "0eca695781789ea0",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:36Z",
       "result": "inconclusive",
       "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
@@ -1639,7 +2666,7 @@
         {
           "name": "credential patterns outside tests and docs",
           "result": "pass",
-          "detail": "439 files scanned"
+          "detail": "620 files scanned"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -1662,135 +2689,24 @@
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:56:02Z"
+        "expiresAt": "2027-01-01T18:36:36Z"
       },
-      "digest": "b4edc975b11c7d8e235cd658d34f3627c2f067892ac93c081154bdd5270001cc"
+      "digest": "74b100a2aa6c3a7941131211043fbf55af2d0ed701d646587dfc44aaaf912ce5"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-dependency-audit-11975d0-930082be",
-      "project": "taskforge",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "16496e818eafe1c3",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:01Z",
-      "result": "fail",
-      "summary": "dependency audit: critical 0, high 4, moderate 3, low 0, info 0",
-      "failureReason": "critical or high advisories: body-parser, undici, vite, zod",
-      "checks": [
-        {
-          "name": "npm audit",
-          "result": "fail",
-          "detail": "critical 0, high 4, moderate 3, low 0, info 0 across 1101 packages"
-        }
-      ],
-      "artifacts": [
-        {
-          "name": "npm-audit.json",
-          "sha256": "450cebed17d284008ef3c3320b9331d76addd3f7e47a024284e85d27cc771f6d",
-          "ref": null
-        }
-      ],
-      "reproduce": "npm audit --json --package-lock-only (at 11975d0)",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T00:56:01Z"
-      },
-      "digest": "a9a9b3bc1831cf135a1825c0eb5b6b6d7f1f0fcbab90fa921ef532ff9befa916"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-lint-format-types-11975d0-bd0a2724",
-      "project": "taskforge",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "b370d9e4f67ded25",
-      "execute": true,
-      "executedAt": "2026-10-27T00:55:59Z",
-      "result": "pass",
-      "summary": "lint, format and types: 3 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "lint",
-          "result": "pass",
-          "detail": "> eslint src\n> server@1.0.0 lint\n> eslint src integration jest.integration.config.ts"
-        },
-        {
-          "name": "typecheck",
-          "result": "pass",
-          "detail": "> npm run typecheck --workspace client && tsc --noEmit -p tsconfig.qa.json\n> client@0.1.0 typecheck\n> tsc --noEmit"
-        },
-        {
-          "name": "format:check",
-          "result": "pass",
-          "detail": "> prettier --check .\nChecking formatting...\nAll matched files use Prettier code style!"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/TaskForge && git -C <dir> checkout 11975d0278c7f04db5033c0461295c734e3b4134 && npm ci --ignore-scripts && npm run lint && npm run typecheck && npm run format:check",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:55:59Z"
-      },
-      "digest": "a19b8ad8ebc7e6c7075dd27c959e355fa5c9eafe9afd4a84b26f759d387ac087"
-    },
-    {
-      "schema": 1,
-      "id": "ev-taskforge-build-test-11975d0-e8803dfb",
+      "id": "ev-taskforge-build-test-a1f20a6-3702d8e9",
       "project": "taskforge",
       "gates": [
         "automated-checks",
@@ -1798,66 +2714,96 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
         "name": "build-test",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "bd108e99a99cfee2",
-      "execute": true,
-      "executedAt": "2026-10-27T00:55:14Z",
-      "result": "fail",
-      "summary": "build and test: 1 of 2 check(s) failed",
-      "failureReason": "failed: test",
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "[1] \u001b[32mESM\u001b[39m \u001b[1mdist/server/server.js \u001b[22m\u001b[32m166.98 KB\u001b[39m\n[1] \u001b[32mESM\u001b[39m ⚡️ Build success in 138ms\n[1] npm --workspace server run build exited with code 0"
-        },
-        {
-          "name": "test",
-          "result": "fail",
-          "detail": "exit 1: npm error workspace client@0.1.0\nnpm error location /tmp/claude-0/-home-user-one-small-engineering/bd426181-39a5-53fd-a3f1-fd2567601714/scratchpad/work/taskforge/client\nnpm error command failed\nnpm error command sh -c vitest run"
-        }
-      ],
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dea8315c74946111",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:35Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
       "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/TaskForge && git -C <dir> checkout 11975d0278c7f04db5033c0461295c734e3b4134 && npm ci --ignore-scripts && npm run build && npm test",
+      "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:55:14Z"
+        "expiresAt": "2027-01-01T18:36:35Z"
       },
-      "digest": "dd105da118a815152d36cbad738cd521b1aad705de6184ae15b9dec5f8864018"
+      "digest": "ba2d3c46fea6d079852044ff67936c63c8a23a6c16a906e8522ae64e4bd7ee4a"
     },
     {
       "schema": 1,
-      "id": "ev-taskforge-repo-structure-11975d0-bc93d2c0",
+      "id": "ev-taskforge-lint-format-types-a1f20a6-a765feed",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "e17d9545d6874c9f",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:35Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T18:36:35Z"
+      },
+      "digest": "ed502a64acbbc0c41abaf56e2ca15c48c3d2850b75f5ed66a7c2935ff19ed2e9"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-repo-structure-a1f20a6-a4a091d4",
       "project": "taskforge",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/TaskForge",
-      "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
+      "commitSha": "a1f20a6b767ffcc23351c21b990449bfa6ee31a4",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "7c267a3122155ef1",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:45Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "44b873401df234f6",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:35Z",
       "result": "pass",
       "summary": "repository structure: 5 check(s) passed",
       "failureReason": null,
@@ -1891,27 +2837,367 @@
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "460ac003ceb9822fc488b190ad7a35ca0048754e31cbce12611513556dc04116",
-          "ref": "462 files"
+          "sha256": "5f4ab3055eb55dcbebb39e311d7aaf8813aecd5f5cdf53f7fbf2315b8c5589e2",
+          "ref": "636 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:45Z"
+        "expiresAt": "2027-01-01T18:36:35Z"
       },
-      "digest": "89a065a143ed15bc7860150408fd49468ee6c881f14f1e321196afcf2b50fb86"
+      "digest": "7fa79a9515156e464bb1bacae106a175251c360a673ce649ddee7e33bdb34f95"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-documentation-620e4e0-c1ea77b8",
+      "project": "taskforge",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7d2f25fb0815d939",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:41Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "235 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "69 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:41Z"
+      },
+      "digest": "ff6f83efcba11b469e7e2971de8a459cdc214e91759b53b0e92c2c2c6e0db56a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-accessibility-620e4e0-9361d8df",
+      "project": "taskforge",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "0bb0555116e088f4",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:40Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:40Z"
+      },
+      "digest": "3e5fd8b75e212a54a99d6eb93d9db92db2ed3341872078764efe2997df2a3ae0"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-secret-scan-620e4e0-a6e4af71",
+      "project": "taskforge",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "946ce479cadecd67",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:40Z",
+      "result": "inconclusive",
+      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL))",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "578 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none; committed without sensitive keys (names only checked): client/.env.test"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): server/src/ai/ollama.test.ts:111 (credentials in URL); server/src/app.test.ts:62 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "d9412630a1661bcfc9242c00dbca430c37a6b4e74460a1266a112e790c8cc13e",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:40Z"
+      },
+      "digest": "fc3af892e0603c6bd9c1eb691e43471c642f495adb2f2f8e67910cc8aa80ad46"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-build-test-620e4e0-1ed01b22",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "91875a3d595dd2df",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:39Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:39Z"
+      },
+      "digest": "e15cc54f1350ab3169274fadc9120e265d213284041b036ce6bebf006de54dda"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-lint-format-types-620e4e0-d6fab044",
+      "project": "taskforge",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "78d6039c8d780fd0",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:39Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:39Z"
+      },
+      "digest": "8a3366b8c3f4ad4e81dbf5a20713ef173950841be0f6c2d826f924b7e2aec8f7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-taskforge-repo-structure-620e4e0-55c7b7c7",
+      "project": "taskforge",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/TaskForge",
+      "commitSha": "620e4e09b52af6a221bc1c815e1d5f4d9f6df7da",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "700e6b671a649303",
+      "execute": false,
+      "executedAt": "2026-12-02T06:45:39Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "taskforge@(no version) (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "032d6a1b6bd4b5be83cc7fca0f4f3ad5fc56539619286be2e52579fa908971e1",
+          "ref": "594 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46827080930/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-01T06:45:39Z"
+      },
+      "digest": "ceb3d0479619f83fe051d4cc1dbfb9df5fafa4e20bad0f68fee4b80ddc0df074"
     }
   ]
 }

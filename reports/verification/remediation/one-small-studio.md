@@ -1,14 +1,14 @@
 # One Small Studio: issue reports
 
-As of 2026-11-11T13:12:06Z, commit d6854deb5cb40e248a7b464f7995b08ce93aaf5e. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
+As of 2026-12-21T06:51:17Z, commit b1b598c028fcbc0adcc7301ccf2dc9beac1640a2. One section per collector result that is not a pass. Automation proposes no code fix unless a defect's fix is unambiguous; a person decides.
 
 ## accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): wcag-22-aa
 - Severity: low; kind: evidence-gap; release impact: blocks verification of wcag-22-aa
-- Evidence: ev-one-small-studio-accessibility-d6854de-a3117ac6
+- Evidence: ev-one-small-studio-accessibility-b1b598c-a773f2af
 
 ### Reproduction
 
@@ -40,10 +40,10 @@ The accessibility collector reports pass at the new commit, and the verifier rec
 ## build and test: project code was not executed
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): automated-checks, critical-workflows
 - Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks, critical-workflows
-- Evidence: ev-one-small-studio-build-test-d6854de-f7c2444f
+- Evidence: ev-one-small-studio-build-test-b1b598c-a5f790a9
 
 ### Reproduction
 
@@ -73,48 +73,13 @@ The build-test collector reports pass at the new commit, and the verifier record
 - critical-workflows: manual review by the verifier
 
 
-## CI results: not readable
+## deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
-- Gate(s): automated-checks
-- Severity: unclassified; kind: access; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-studio-ci-results-d6854de-fa913bb0
-
-### Reproduction
-
-```text
-node scripts/verify/cli.mjs run --project one-small-studio --collector ci-results
-```
-
-### Root cause
-
-Not established. The collector could not decide; see the failure reason.
-
-### Failure reason
-
-check runs: the token was rejected (HTTP 401); it is missing, expired or revoked
-
-### Proposed fix
-
-No fix proposed by automation. A person decides the fix.
-
-### Acceptance criteria
-
-The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.
-
-### Verification required
-
-- automated-checks: re-executed by the verifier
-
-
-## deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive
-
-- Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): production-deployment
-- Severity: unclassified; kind: access; release impact: blocks verification of production-deployment
-- Evidence: ev-one-small-studio-deployment-health-d6854de-970cfe92
+- Severity: low; kind: evidence-gap; release impact: blocks verification of production-deployment
+- Evidence: ev-one-small-studio-deployment-health-b1b598c-cedcb290
 
 ### Reproduction
 
@@ -128,7 +93,7 @@ Not established. The collector could not decide; see the failure reason.
 
 ### Failure reason
 
-could not reach https://one-small-studio.vercel.app from this runner
+not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)
 
 ### Proposed fix
 
@@ -146,10 +111,10 @@ The deployment-health collector reports pass at the new commit, and the verifier
 ## documentation: 3 of 4 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): documentation-accurate
 - Severity: low; kind: evidence-gap; release impact: blocks verification of documentation-accurate
-- Evidence: ev-one-small-studio-documentation-d6854de-f5f494e3
+- Evidence: ev-one-small-studio-documentation-b1b598c-41999e7a
 
 ### Reproduction
 
@@ -181,10 +146,10 @@ The documentation collector reports pass at the new commit, and the verifier rec
 ## lint, format and types: project code was not executed
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): automated-checks
 - Severity: low; kind: evidence-gap; release impact: blocks verification of automated-checks
-- Evidence: ev-one-small-studio-lint-format-types-d6854de-e3c97668
+- Evidence: ev-one-small-studio-lint-format-types-b1b598c-1107fbca
 
 ### Reproduction
 
@@ -216,10 +181,10 @@ The lint-format-types collector reports pass at the new commit, and the verifier
 ## repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive
 
 - Project: one-small-studio (https://github.com/WasteOfADrumBum/one-small-studio)
-- Commit: d6854deb5cb40e248a7b464f7995b08ce93aaf5e
+- Commit: b1b598c028fcbc0adcc7301ccf2dc9beac1640a2
 - Gate(s): none (context)
 - Severity: low; kind: evidence-gap; release impact: context only; no gate depends on it
-- Evidence: ev-one-small-studio-repo-structure-d6854de-4cd6c1c4
+- Evidence: ev-one-small-studio-repo-structure-b1b598c-640bb0f2
 
 ### Reproduction
 

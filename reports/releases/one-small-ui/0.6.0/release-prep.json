@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/release-preparation",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-11-25T17:42:13Z",
+  "asOf": "2026-12-21T06:51:13Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "b275d1d55255c448f8c38425a60cf87b7ff44610f7f0874140c06fa14a253f3a",
+  "registrySha256": "a1f0e74866ed999459c44ce02492eec90929328b6bbc31a3a3421a9cc715308e",
   "notice": "Draft preparation only. Nothing was published, tagged, deployed, merged or approved. Release authorization is manual and belongs to Joshua Small.",
   "project": {
     "id": "one-small-ui",
@@ -22,7 +22,20 @@
       "headSha": "9a13c9e22d094a95364262a1ae89f666febac892",
       "observedAt": "2026-11-02T21:30:00Z"
     },
-    "openPullRequests": [],
+    "openPullRequests": [
+      {
+        "number": 85,
+        "url": "https://github.com/WasteOfADrumBum/one-small-ui/pull/85",
+        "headSha": "84e675f8c8e1977f2370e2a40b849460f4905ba1",
+        "draft": false
+      },
+      {
+        "number": 88,
+        "url": "https://github.com/WasteOfADrumBum/one-small-ui/pull/88",
+        "headSha": "9823fca5e6b7803aef73d2f25987a5e2bb18737d",
+        "draft": false
+      }
+    ],
     "evidenceCommits": [
       {
         "commitSha": "408b8844db13037a22c718b790f0d769a910803a",
@@ -67,63 +80,89 @@
     "readiness": {
       "totalGates": 22,
       "applicableGates": 21,
-      "verifiedGates": 21,
-      "remainingGates": 0,
+      "verifiedGates": 0,
+      "remainingGates": 21,
       "byState": {
-        "verified": 21,
+        "verified": 0,
         "in_progress": 0,
         "not_started": 0,
         "blocked": 0,
         "not_applicable": 1,
-        "unknown_stale": 0
+        "unknown_stale": 21
       },
-      "percentage": 100,
+      "percentage": 0,
       "prePublication": {
         "applicable": 18,
-        "verified": 18
+        "verified": 0
       },
-      "blockingFindings": 0,
+      "blockingFindings": 22,
       "registryBlockers": 0,
       "missingIndependentVerification": [],
       "candidateMoved": false,
       "ownershipValid": true,
       "approvalRecorded": true,
-      "eligibility": "released",
-      "releaseReady": true
+      "eligibility": "not-eligible",
+      "releaseReady": false
     },
-    "eligibility": "released",
+    "eligibility": "not-eligible",
     "security": [
       {
         "id": "security-privacy-review",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code"
+        ]
       },
       {
         "id": "supply-chain-review",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days)",
+          "current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code"
+        ]
       }
     ],
     "accessibility": [
       {
         "id": "wcag-22-aa",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days)",
+          "current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code"
+        ]
       },
       {
         "id": "keyboard-screen-reader",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)",
+          "current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code"
+        ]
       },
       {
         "id": "responsive-layouts",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code"
+        ]
       }
     ],
     "testAndCiEvidence": [
@@ -135,7 +174,7 @@
         "commitSha": "9a13c9e22d094a95364262a1ae89f666febac892",
         "verifiedAt": "2026-11-01T03:37:34Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/41269483773",
-        "stale": null
+        "stale": "ui-ci-9a13c9e is 50 days old (window 30 days)"
       },
       {
         "id": "ui-ci-main",
@@ -145,7 +184,7 @@
         "commitSha": "94438ee63ed8c72c027be4d58fc0b168236d213d",
         "verifiedAt": "2026-10-22T16:33:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/38903087292",
-        "stale": "ui-ci-main is 34 days old (window 30 days)"
+        "stale": "ui-ci-main is 59 days old (window 30 days)"
       },
       {
         "id": "ui-owner-final-verification-2026-11-11",
@@ -155,12 +194,414 @@
         "commitSha": "9a13c9e22d094a95364262a1ae89f666febac892",
         "verifiedAt": "2026-11-11T01:30:08Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/181#issuecomment-6784298549",
-        "stale": null
+        "stale": "ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days)"
       }
     ],
     "blockers": {
       "merge": [],
-      "release": [],
+      "release": [
+        {
+          "id": "auto-critical-workflows-unverified",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "workflow",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "description": "Critical workflows are not independently verified (critical-workflows).",
+          "evidenceRefs": [],
+          "rule": "critical workflow gates must be verified before release",
+          "action": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+        },
+        {
+          "id": "auto-stale-automated-checks",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "description": "automated-checks: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-ci-main is 59 days old (window 30 days); current evidence: ui-ci-9a13c9e is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-ci-main",
+            "ui-ci-9a13c9e",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-ci-release-pipeline",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "ci-release-pipeline"
+          ],
+          "description": "ci-release-pipeline: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-clean-consumer-install",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "clean-consumer-install"
+          ],
+          "description": "clean-consumer-install: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-critical-workflows",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "description": "critical-workflows: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-distribution-verified",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "distribution-verified"
+          ],
+          "description": "distribution-verified: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); current evidence: ui-npm-0-6-0 is 48 days old (window 30 days); current evidence: sync-one-small-ui-release-v0-6-0 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-npm-0-6-0",
+            "sync-one-small-ui-release-v0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-documentation-accurate",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "documentation-accurate"
+          ],
+          "description": "documentation-accurate: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-report-2026-11-02",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-keyboard-screen-reader",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "keyboard-screen-reader"
+          ],
+          "description": "keyboard-screen-reader: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-owner-report-2026-11-02",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-no-release-blockers",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "no-release-blockers"
+          ],
+          "description": "no-release-blockers: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-package-archive-inspection",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "package-archive-inspection"
+          ],
+          "description": "package-archive-inspection: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-package-metadata-exports",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "package-metadata-exports"
+          ],
+          "description": "package-metadata-exports: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-production-deployment",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "production-deployment"
+          ],
+          "description": "production-deployment: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); current evidence: ui-vercel-408b884 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-vercel-408b884",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-public-docs-accurate",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "public-docs-accurate"
+          ],
+          "description": "public-docs-accurate: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-report-2026-11-02",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-published-artifact-matches",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "published-artifact-matches"
+          ],
+          "description": "published-artifact-matches: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-npm-0-6-0 is 48 days old (window 30 days); current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-npm-0-6-0",
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-responsive-layouts",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "responsive-layouts"
+          ],
+          "description": "responsive-layouts: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-runtime-compatibility",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "runtime-compatibility"
+          ],
+          "description": "runtime-compatibility: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for runtime-compatibility on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-scope-complete",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "description": "scope-complete: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-scope-0-6-0 is 50 days old (window 30 days); current evidence: ui-closeout-pr-36 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-scope-0-6-0",
+            "ui-closeout-pr-36",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-security-privacy-review",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "security-privacy-review"
+          ],
+          "description": "security-privacy-review: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-supply-chain-review",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "supply-chain-review"
+          ],
+          "description": "supply-chain-review: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-report-2026-11-02",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-upgrade-rollback-uninstall-docs",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "upgrade-rollback-uninstall-docs"
+          ],
+          "description": "upgrade-rollback-uninstall-docs: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-versioning-changelog",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "versioning-changelog"
+          ],
+          "description": "versioning-changelog: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-wcag-22-aa",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "wcag-22-aa"
+          ],
+          "description": "wcag-22-aa: current evidence: ui-owner-final-verification-2026-11-11 is 40 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: ui-readiness-0-6-0 is 50 days old (window 30 days); current evidence: ui-owner-report-2026-11-02 is 48 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code.",
+          "evidenceRefs": [
+            "ui-readiness-0-6-0",
+            "ui-owner-report-2026-11-02",
+            "ui-owner-final-verification-2026-11-11"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+        }
+      ],
       "postRelease": [
         {
           "id": "enhancement-1",
@@ -189,13 +630,300 @@
         }
       ]
     },
-    "nextActions": [],
+    "nextActions": [
+      {
+        "rank": 1,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-critical-workflows-unverified",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "critical-workflows"
+        ],
+        "text": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
+        "summary": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+      },
+      {
+        "rank": 2,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-automated-checks",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "automated-checks"
+        ],
+        "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 3,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-ci-release-pipeline",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "ci-release-pipeline"
+        ],
+        "text": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for ci-release-pipeline on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 4,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-clean-consumer-install",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "clean-consumer-install"
+        ],
+        "text": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for clean-consumer-install on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 5,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-critical-workflows",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "critical-workflows"
+        ],
+        "text": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 6,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-distribution-verified",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "distribution-verified"
+        ],
+        "text": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for distribution-verified on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 7,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-documentation-accurate",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "documentation-accurate"
+        ],
+        "text": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 8,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-keyboard-screen-reader",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "keyboard-screen-reader"
+        ],
+        "text": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 9,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-no-release-blockers",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "no-release-blockers"
+        ],
+        "text": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 10,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-package-archive-inspection",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "package-archive-inspection"
+        ],
+        "text": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for package-archive-inspection on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 11,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-package-metadata-exports",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "package-metadata-exports"
+        ],
+        "text": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for package-metadata-exports on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 12,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-production-deployment",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "production-deployment"
+        ],
+        "text": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 13,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-public-docs-accurate",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "public-docs-accurate"
+        ],
+        "text": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for public-docs-accurate on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 14,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-published-artifact-matches",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "published-artifact-matches"
+        ],
+        "text": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for published-artifact-matches on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 15,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-responsive-layouts",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "responsive-layouts"
+        ],
+        "text": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 16,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-runtime-compatibility",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "runtime-compatibility"
+        ],
+        "text": "Re-collect current evidence for runtime-compatibility on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for runtime-compatibility on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 17,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-scope-complete",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "scope-complete"
+        ],
+        "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 18,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-security-privacy-review",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "security-privacy-review"
+        ],
+        "text": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 19,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-supply-chain-review",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "supply-chain-review"
+        ],
+        "text": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for supply-chain-review on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 20,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-upgrade-rollback-uninstall-docs",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "upgrade-rollback-uninstall-docs"
+        ],
+        "text": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for upgrade-rollback-uninstall-docs on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 21,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-versioning-changelog",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "versioning-changelog"
+        ],
+        "text": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for versioning-changelog on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 22,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-wcag-22-aa",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "wcag-22-aa"
+        ],
+        "text": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+      }
+    ],
     "rollback": {
       "guidance": "npm versions cannot be reused: roll back with `npm deprecate <name>@<bad version>` plus a patch release, and point users to the previous version. A git revert of the merge restores the source. See standards/release.md#rollback-and-recovery.",
       "gates": [
         {
           "id": "upgrade-rollback-uninstall-docs",
-          "state": "verified",
+          "state": "unknown_stale",
           "provenance": "independent",
           "evidence": [
             "https://github.com/WasteOfADrumBum/one-small-ui/blob/408b8844db13037a22c718b790f0d769a910803a/docs/releases/0.6.0-readiness.md",
@@ -218,8 +946,8 @@
         "done": true
       },
       {
-        "item": "Every applicable pre-publication gate independently verified on current evidence (18/18)",
-        "done": true
+        "item": "Every applicable pre-publication gate independently verified on current evidence (0/18)",
+        "done": false
       },
       {
         "item": "No open merge blockers",
@@ -227,7 +955,7 @@
       },
       {
         "item": "No open release blockers other than the approval itself",
-        "done": true
+        "done": false
       },
       {
         "item": "Changelog and release notes reviewed against verified evidence (drafts below are unverified)",
@@ -241,7 +969,7 @@
       },
       {
         "item": "After the authorized publication or deployment: post-publication gates verified (production-deployment, distribution-verified, published-artifact-matches)",
-        "done": true
+        "done": false
       },
       {
         "item": "Registry updated by PR: currentVersion, releaseStatus released, lifecycle maintenance",
@@ -352,7 +1080,92 @@
       "registryMissingEvidence": [
         "npm provenance for 0.6.0 (none; accepted as an exception by the owner, required for the next release)."
       ],
-      "unverifiedGateNotes": [],
+      "unverifiedGateNotes": [
+        {
+          "gate": "scope-complete",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "automated-checks",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "security-privacy-review",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "wcag-22-aa",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "keyboard-screen-reader",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "responsive-layouts",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "critical-workflows",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "production-deployment",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "documentation-accurate",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "no-release-blockers",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "package-metadata-exports",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "clean-consumer-install",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "runtime-compatibility",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "package-archive-inspection",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "supply-chain-review",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "ci-release-pipeline",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "versioning-changelog",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "distribution-verified",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "upgrade-rollback-uninstall-docs",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "public-docs-accurate",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        },
+        {
+          "gate": "published-artifact-matches",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation (hub PR #181). The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Claude Code."
+        }
+      ],
       "changelogKnownLimitations": null
     }
   }

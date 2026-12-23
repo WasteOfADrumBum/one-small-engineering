@@ -3,124 +3,210 @@
   "evidence": [
     {
       "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-fa2d17f-f67b9da9",
+      "id": "ev-one-small-photography-deployment-health-c1b9f3f-b6c9c436",
       "project": "one-small-photography",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e1842df85583d7a8",
+      "cacheKey": "af8fb4557cc31a75",
       "execute": false,
-      "executedAt": "2026-10-28T21:06:58Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
+      "executedAt": "2026-12-21T00:46:35Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "checks": [
         {
           "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
+          "result": "pass",
+          "detail": "vercel.json"
         },
         {
           "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
           "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50703025241/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:06:58Z"
+        "expiresAt": "2026-12-22T00:46:35Z"
       },
-      "digest": "ffb5f0484341cc675b8380861f04440c9c774427b681e186f979cba923e13712"
+      "digest": "6c18c9197509f486ec87c7fb8a0b52eaebe048919ffc3838a21cc794a8475f65"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-ci-results-fa2d17f-05128f81",
+      "id": "ev-one-small-photography-deployment-health-c1b9f3f-66f5a033",
       "project": "one-small-photography",
       "gates": [
-        "automated-checks"
+        "deployment-rollback",
+        "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
+        "name": "deployment-health",
+        "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6785f6844580c57f",
+      "cacheKey": "af8fb4557cc31a75",
       "execute": false,
-      "executedAt": "2026-10-28T21:06:56Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
+      "executedAt": "2026-12-20T00:39:03Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:06:56Z"
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-21T00:39:03Z"
       },
-      "digest": "a748e38b1e834f6e0f52ed0915cf925b43c4bba6bbeb16fb479716b4dbc7eb61"
+      "digest": "ecb252578db0d8264055b1b973b1e018ac3f84b6c2d59d445513ee5b9897f00f"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-accessibility-fa2d17f-1abce92c",
+      "id": "ev-one-small-photography-documentation-c1b9f3f-686f8702",
+      "project": "one-small-photography",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c135baac7664915a",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:03Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "80 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "30 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:03Z"
+      },
+      "digest": "3f122c80fae2b7dec45e294420a59f4841f10403916caca55b3f93eee1bfddcd"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-accessibility-c1b9f3f-eae2a1b7",
       "project": "one-small-photography",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ed2b945aa807d2e1",
+      "cacheKey": "c4733b91dfc845e0",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:22Z",
+      "executedAt": "2026-12-20T00:39:01Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -137,60 +223,76 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:22Z"
+        "expiresAt": "2027-01-19T00:39:01Z"
       },
-      "digest": "5a7ca44242ec44fe3e6d5a8a9931f2e10033da7ae7b18ee3307caceffdcbb1e5"
+      "digest": "4b41c19bc2d26e3c8abf6de4abd9855450cc4c1e45a02483958bfc687aae1025"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-dependency-audit-fa2d17f-7b1ff911",
+      "id": "ev-one-small-photography-dependency-audit-c1b9f3f-7b9fe945",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "3b17783eaa73c1d6",
+      "cacheKey": "be2da8f7fa94f4a6",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:22Z",
+      "executedAt": "2026-12-20T00:39:01Z",
       "result": "pass",
-      "summary": "dependency audit: critical 0, high 0, moderate 4, low 0, info 0",
+      "summary": "dependency audit: critical 0, high 0, moderate 10, low 0, info 0",
       "failureReason": null,
       "checks": [
         {
           "name": "npm audit",
           "result": "pass",
-          "detail": "critical 0, high 0, moderate 4, low 0, info 0 across 737 packages"
+          "detail": "critical 0, high 0, moderate 10, low 0, info 0 across 787 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "b1cf4f9973339a17d94f069028b1575be2ea3d29bd048363add36b8a8d01e214",
+          "sha256": "708c2633450fbbedc2596c72a90760f712bd87c693a5c44d0a5ba643553667dd",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at fa2d17f)",
+      "reproduce": "npm audit --json --package-lock-only (at c1b9f3f)",
       "details": {
         "advisories": [
+          {
+            "name": "@astrojs/node",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@astrojs/node@10.0.1"
+          },
+          {
+            "name": "@astrojs/vercel",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "@astrojs/vercel@10.0.0"
+          },
           {
             "name": "@esbuild-kit/core-utils",
             "severity": "moderate",
@@ -208,6 +310,30 @@
             "fixVia": "drizzle-kit@0.18.1"
           },
           {
+            "name": "astro",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-select",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-what",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
             "name": "drizzle-kit",
             "severity": "moderate",
             "direct": true,
@@ -222,171 +348,62 @@
             "production": false,
             "fix": "major",
             "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "svgo",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
           }
         ],
         "productionAudit": "ran"
       },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:22Z"
+        "expiresAt": "2026-12-27T00:39:01Z"
       },
-      "digest": "cc21e232bb92278d047fc08967529ce6826e2b4a5223fe4077705551e448c56d"
+      "digest": "4e8613b8e2bfd9ddcdfb28caa92b91dad5c84946877cb6985902218b38a259a6"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-fa2d17f-ac05308c",
-      "project": "one-small-photography",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e1842df85583d7a8",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:22Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:04:22Z"
-      },
-      "digest": "3f2ab09fbd645667b0c16cefdaade244caf07a4741427ae853ad6d45fac2953f"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-documentation-fa2d17f-25b82d41",
-      "project": "one-small-photography",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "af7f94621dfb6d0e",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:22Z",
-      "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "56 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "1 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:22Z"
-      },
-      "digest": "c4831048ddcb22e5e4120c509df900c080cd9ac4f0e38c9eaa9864dfb40d21bc"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-secret-scan-fa2d17f-ea7ed43e",
+      "id": "ev-one-small-photography-secret-scan-c1b9f3f-5d88d5c5",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "dd5f5f8776a5c186",
+      "cacheKey": "2dd6e3f24426c670",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:22Z",
-      "result": "inconclusive",
-      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL))",
+      "executedAt": "2026-12-20T00:39:01Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
       "checks": [
         {
           "name": "credential patterns outside tests and docs",
-          "result": "pass",
-          "detail": "111 files scanned"
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -396,37 +413,37 @@
         {
           "name": "credential-shaped values in tests and docs",
           "result": "inconclusive",
-          "detail": "needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL)"
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
         }
       ],
       "artifacts": [
         {
           "name": "secret-scan-locations",
-          "sha256": "72e746716a239e0cc1b602f4d219e85f79027079692789ee96d41ae6a784986a",
-          "ref": "1 location(s), values withheld"
+          "sha256": "d40d6ae0144cddf63f16754c424280f71326aa633e29d7696e82676d49ec8e35",
+          "ref": "15 location(s), values withheld"
         }
       ],
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:22Z"
+        "expiresAt": "2027-01-19T00:39:01Z"
       },
-      "digest": "f566b93db81518d641b0d3911b46c36d517a01cdc4fb5d73471e9d77dd0cc934"
+      "digest": "d1705e4c9e03d1f0aee128d8c13841540b86e3ee37404bd9d4c3eac853392639"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-build-test-fa2d17f-6207ff46",
+      "id": "ev-one-small-photography-build-test-c1b9f3f-bac30c70",
       "project": "one-small-photography",
       "gates": [
         "automated-checks",
@@ -434,16 +451,16 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "086c4189938b9f06",
+      "cacheKey": "8abdd236fb3f0750",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:21Z",
+      "executedAt": "2026-12-20T00:38:58Z",
       "result": "inconclusive",
       "summary": "build and test: project code was not executed",
       "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
@@ -452,80 +469,182 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:21Z"
+        "expiresAt": "2027-01-19T00:38:58Z"
       },
-      "digest": "129536f8936876c788ea2ae0320f8bb0323c25fa4445fa4ae0a4ac5f6cf85f0f"
+      "digest": "a30c2b01688b60edf3e1764f2b8fb41ed04739e875860779ca90d5f180365aa2"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-ci-results-fa2d17f-23a42739",
+      "id": "ev-one-small-photography-ci-results-c1b9f3f-c665be4c",
       "project": "one-small-photography",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "ci-results",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6785f6844580c57f",
+      "cacheKey": "7bb445ffdf136b03",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:21Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "executedAt": "2026-12-20T00:38:58Z",
+      "result": "pass",
+      "summary": "CI check runs: 10 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Browser tests (Chromium)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Security checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941707255"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794537/job/155941656614"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155942252019"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941656652"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794361/job/155941656363"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941707240"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941656683"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941656403"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941656588"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50538794443/job/155941656659"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:21Z"
+        "expiresAt": "2026-12-27T00:38:58Z"
       },
-      "digest": "c0fe36c45791a2ddde6b981813fbed3e7908a3c65da606a2c1c657b2be351205"
+      "digest": "ded4b90c8a05da19cd6dc5aa721eaa41d635c8628e94e501385825bd51a3de72"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-lint-format-types-fa2d17f-5a25ef9a",
+      "id": "ev-one-small-photography-lint-format-types-c1b9f3f-6705588c",
       "project": "one-small-photography",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "lint-format-types",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6447b3b3a12bcd5a",
+      "cacheKey": "289cca598650f1a5",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:21Z",
+      "executedAt": "2026-12-20T00:38:58Z",
       "result": "inconclusive",
       "summary": "lint, format and types: project code was not executed",
       "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
@@ -534,37 +653,37 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:21Z"
+        "expiresAt": "2027-01-19T00:38:58Z"
       },
-      "digest": "bd5fc347aedffa6e793e4ef7d1a25b719479215c1f13c7603cf4724579801608"
+      "digest": "24b0186c9fb5b193c096f53035466658db103f4eb44211e3d9576c744da22cb3"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-repo-structure-fa2d17f-12f4047a",
+      "id": "ev-one-small-photography-repo-structure-c1b9f3f-1a899be5",
       "project": "one-small-photography",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "c1b9f3f6a801810924b59de3788dced657892d58",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e7378fce1ed5425a",
+      "cacheKey": "afb1161adf24b7ac",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:21Z",
+      "executedAt": "2026-12-20T00:38:58Z",
       "result": "inconclusive",
       "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: license (absent)",
@@ -592,248 +711,182 @@
         {
           "name": "workflows",
           "result": "pass",
-          "detail": "ci.yml"
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, db-backup.yml, modspack.yml, production-smoke.yml"
         }
       ],
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "5e3a29c7be6191a22be723183aa5c8fa3fd29b0384571351f1ec9930bbf070e8",
-          "ref": "128 files"
+          "sha256": "bdf12f05a3954b80ef7c3a8d76d791e7e09f9adaae15dfab691b409516125dd0",
+          "ref": "251 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:21Z"
+        "expiresAt": "2027-01-19T00:38:58Z"
       },
-      "digest": "1bf4f4992e09e455f439336757d38c07751d4fdca3a882b504953543c7efc144"
+      "digest": "ffe80203fb4f514516c42aafe5e0a5e856186b85a8f43b56b18b7c5333a5a982"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-ci-results-45a74ba-b919d9a0",
-      "project": "one-small-photography",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "dd2f7ada791a0dbe",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:25Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:25Z"
-      },
-      "digest": "99ff72dd8b884d812a8808dd39877ed79dbcebdfbc9db0ab09f25d60dafeda88"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-45a74ba-6f7249e7",
+      "id": "ev-one-small-photography-deployment-health-78bb12e-7f96a74d",
       "project": "one-small-photography",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ae9b32a703c75178",
+      "cacheKey": "c127110f19f3a1cf",
       "execute": false,
-      "executedAt": "2026-10-27T01:56:25Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
+      "executedAt": "2026-12-19T00:37:44Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "checks": [
         {
           "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
+          "result": "pass",
+          "detail": "vercel.json"
         },
         {
           "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
           "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:56:25Z"
+        "expiresAt": "2026-12-20T00:37:44Z"
       },
-      "digest": "b2109631f6586d2c5d0f14d8e047f2846cd8d3f1d7a54678ab654d7f3bcde2a6"
+      "digest": "70c63512c4c2cabdb4fd3cf538c154ba1bfb6d7f8e9903d813976a905be6449b"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-ci-results-45a74ba-acd0e7e8",
+      "id": "ev-one-small-photography-documentation-78bb12e-1a415344",
       "project": "one-small-photography",
       "gates": [
-        "automated-checks"
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
       "ref": null,
       "collector": {
-        "name": "ci-results",
+        "name": "documentation",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "dd2f7ada791a0dbe",
+      "cacheKey": "f96572efca230961",
       "execute": false,
-      "executedAt": "2026-10-27T01:55:45Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:45Z"
-      },
-      "digest": "039b90e9c7e2b1d878a8ae2d82423f664012db98bcf070ecd935abe59475ae9f"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-45a74ba-4e156a51",
-      "project": "one-small-photography",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ae9b32a703c75178",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:45Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
+      "executedAt": "2026-12-19T00:37:44Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
       "checks": [
         {
-          "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
+          "name": "README",
+          "result": "pass",
+          "detail": "78 lines"
         },
         {
-          "name": "health check",
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "28 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
           "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
+          "detail": "whether the documentation matches the product is a manual review"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:55:45Z"
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:44Z"
       },
-      "digest": "06f2ee43556d5bace29f9499f8c911986b07c6bf62245928f9c2e44685968b91"
+      "digest": "e717b9affe8005bbf26c4737335726618781b060cc45fa819987753d3036b598"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-accessibility-45a74ba-5ad5aff3",
+      "id": "ev-one-small-photography-accessibility-78bb12e-15e0120e",
       "project": "one-small-photography",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "3bf08d1e5ece467e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:17Z",
+      "cacheKey": "ebce3253d7dbb99d",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:42Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -850,40 +903,2157 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:17Z"
+        "expiresAt": "2027-01-18T00:37:42Z"
       },
-      "digest": "208c3feab710df3359cdb033c9d4d84f9cc034d55e29dada2585f4fc2eae4fbe"
+      "digest": "354b3da27726b666e28f512d630ae9458a8db2dfb0cd9265a5063c3bdddcdc58"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-dependency-audit-45a74ba-e4c11401",
+      "id": "ev-one-small-photography-dependency-audit-78bb12e-27d6608e",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "44392071b1fa9b46",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:17Z",
+      "cacheKey": "9802cdcd196f387c",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:42Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 11, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 11, low 0, info 0 across 786 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "88420d2223e74db9880d993e4799817a0ed9a087ac3b80e96e6cc27fde675ac6",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 78bb12e)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@astrojs/node",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@astrojs/node@10.0.1"
+          },
+          {
+            "name": "@astrojs/vercel",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "@astrojs/vercel@10.0.0"
+          },
+          {
+            "name": "@esbuild-kit/core-utils",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "@esbuild-kit/esm-loader",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "astro",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-select",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-what",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "drizzle-kit",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "esbuild",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "semver",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          },
+          {
+            "name": "svgo",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:42Z"
+      },
+      "digest": "be39f4c7a94d34ddd561826c8f860d894963c594c01b6dd90c383a11e24de77b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-secret-scan-78bb12e-4a9fba67",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14dc39dae4813010",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:42Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "36cbc41c0a6a57ac3b88fc7633575f1909bd43e9234e5eb14878fe5ef4bbdba7",
+          "ref": "14 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:42Z"
+      },
+      "digest": "184ca6aa5eb895c7a174f5f282c2e47230832c9fc4563bf40e425d6284589bab"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-build-test-78bb12e-f07b86e1",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "19be6c6089c69a89",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:40Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:40Z"
+      },
+      "digest": "3e416c5be5c48ee717cbf663812cd3e6b1f4b3c2aff3cd540129deee8d906520"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-ci-results-78bb12e-99cb2522",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9d40bf16eac78ab0",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:40Z",
+      "result": "fail",
+      "summary": "CI check runs: 2 of 12 check(s) failed",
+      "failureReason": "failed: CI gate, Security checks",
+      "checks": [
+        {
+          "name": "Browser tests (Chromium)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Check that main is protected",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Security checks",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "Smoke test the live site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486469016"
+        },
+        {
+          "name": "Check that main is protected",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396171067/job/155486611515"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108572/job/155486393300"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155487351485"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486400465"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486469186"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396171067/job/155486611168"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486400895"
+        },
+        {
+          "name": "Smoke test the live site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396171067/job/155486609100"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486400905"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486401072"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/50396108598/job/155486400900"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:40Z"
+      },
+      "digest": "e500bb9a2b5d18bed3555e5b8e3751f6b57bb81ab3d18ef223ee68a98978de3a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-lint-format-types-78bb12e-34c93fe9",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6d81a00fae940eee",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:40Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:40Z"
+      },
+      "digest": "0d4cb0c12226cb3a12180e076506e367c8bef87567b7945894ed89976384dc82"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-repo-structure-78bb12e-1771ab87",
+      "project": "one-small-photography",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "78bb12e3ba72bade241df5bb3929dc996b9f8c63",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8fb07e584a325f81",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:40Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-photography@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, production-smoke.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "c5b82daedd2c0bb3841cb7a0eb5d0aceee316adce6766523fffc94d06887c997",
+          "ref": "235 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:40Z"
+      },
+      "digest": "bb6ca8b1ef30494b538d5bfed8b805e4ecff44a5367ae0876d5b1d3ff04e7546"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-deployment-health-a32ca44-8cb52dad",
+      "project": "one-small-photography",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "003657621ce00cbd",
+      "execute": false,
+      "executedAt": "2026-12-18T06:30:50Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50240491272/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-19T06:30:50Z"
+      },
+      "digest": "dfa1d31493adaa375fed708f482a42a1a30a52326d9e698bd376bb54e9402aa4"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-deployment-health-a32ca44-0f92e549",
+      "project": "one-small-photography",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "003657621ce00cbd",
+      "execute": false,
+      "executedAt": "2026-12-17T00:38:35Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49943112947/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-18T00:38:35Z"
+      },
+      "digest": "ab3907adedd059c290a44a05ebb3e2512f14e2f0582c010a87dd63485abeaaf8"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-deployment-health-a32ca44-89a9253d",
+      "project": "one-small-photography",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "003657621ce00cbd",
+      "execute": false,
+      "executedAt": "2026-12-15T18:32:11Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "pass",
+          "detail": "https://photo.onesmall.company answered HTTP 200"
+        },
+        {
+          "name": "deployed revision matches the commit",
+          "result": "not_run",
+          "detail": "the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49615936644/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-16T18:32:11Z"
+      },
+      "digest": "fbf8a613193b69a2ccd9d459d5dbca88092a19a2231ea7c01bafcc012eef5dae"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-documentation-a32ca44-4ee96305",
+      "project": "one-small-photography",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "beae78f4da479e4d",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:44Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "78 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "28 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:44Z"
+      },
+      "digest": "d5b6bfa8a3321f8205fc69c4d0b215261c4e6e31b1be7a4a0aa425ddb16056d2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-accessibility-a32ca44-3f1dc585",
+      "project": "one-small-photography",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9a679748f85680b0",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:43Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:43Z"
+      },
+      "digest": "653db4f8c6842453c4cb848b508455a6b0649d04a0bf2c1a9b0a77b19cb41b6f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-dependency-audit-a32ca44-6c5a80f5",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "aef0e2066823c219",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:43Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 10, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 10, low 0, info 0 across 833 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "c4815c32590b07a44c2dfdb2b4557c2ba0a5f99eb8ccee93ac7c70dc2fcc5648",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at a32ca44)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@astrojs/node",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@astrojs/node@10.0.1"
+          },
+          {
+            "name": "@astrojs/vercel",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "@astrojs/vercel@10.0.0"
+          },
+          {
+            "name": "@esbuild-kit/core-utils",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "@esbuild-kit/esm-loader",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "astro",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-select",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-what",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "drizzle-kit",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "esbuild",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "svgo",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-21T18:29:43Z"
+      },
+      "digest": "1dd2edb3de9031c5cc7b40764b1a3df2d15f4bb3a614eef1d63dcc3e16fb5944"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-secret-scan-a32ca44-05600b03",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "81a2fd88dbcf8d51",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:43Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "36cbc41c0a6a57ac3b88fc7633575f1909bd43e9234e5eb14878fe5ef4bbdba7",
+          "ref": "14 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:43Z"
+      },
+      "digest": "5425de9d4ebc66deaef8612f56c511f87a932499b4d3138bcbe7d2d845e0ad19"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-build-test-a32ca44-2e013c9f",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "468c2a33213c8c95",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:42Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:42Z"
+      },
+      "digest": "6646a296b5a81d6116aa23592e23b6e381ff7e4a3546a4c85bbfd3c2de4bec47"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-ci-results-a32ca44-d4929b02",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "432b690b18d5097d",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:42Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 13 check(s) failed",
+      "failureReason": "failed: Smoke test the live site",
+      "checks": [
+        {
+          "name": "Browser tests (Chromium)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Check that main is protected",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Security checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Smoke test the live site",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151687098505"
+        },
+        {
+          "name": "Check that main is protected",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299371157/job/151687285542"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282692/job/151686958175"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151688320755"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151686958012"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299523740/job/151687842021"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151687098286"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299371157/job/151687384699"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151686957548"
+        },
+        {
+          "name": "Smoke test the live site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299371157/job/151687282126"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151686958180"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151686958298"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49299282668/job/151686958436"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-21T18:29:42Z"
+      },
+      "digest": "47852345dc7eb8e1fc7ea046b9befe4e7f8e14f6f0c9435666c339890610e4a4"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-lint-format-types-a32ca44-d5f22679",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c034d29d42921339",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:42Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:42Z"
+      },
+      "digest": "9e7dd24768fbea6db5169fba0c421fc81c381bb7ea5c657a3988973cede4e255"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-repo-structure-a32ca44-87777272",
+      "project": "one-small-photography",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "a32ca444177283e8ebb0eb0af81f6615c5e75488",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "aeca20435668e602",
+      "execute": false,
+      "executedAt": "2026-12-14T18:29:42Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-photography@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, production-smoke.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "5711db4ca98048d8906bdd60f91c7359dc33d784e45308f2375338647b17a6a6",
+          "ref": "235 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49360752670/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-13T18:29:42Z"
+      },
+      "digest": "5375253bb151b634b78a838fe03560684f475bb63a64e9d8199dab9c961f4b3a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-documentation-52516c9-0513960c",
+      "project": "one-small-photography",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "af227cc9e380172d",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:06Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "78 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "28 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:06Z"
+      },
+      "digest": "09d6f97f934a4346f42661e5401be69766f6b3e2a4a129eddc8b34658bd87fa0"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-accessibility-52516c9-edf66de1",
+      "project": "one-small-photography",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "00b56b49fa1c6531",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:03Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:03Z"
+      },
+      "digest": "e5a6b3602897583e0213a984626f2eac8dc7bf6003a37fc9247889f3050fb60e"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-dependency-audit-52516c9-b9f8d6b1",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "31db2bf9d5834382",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:03Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 10, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 10, low 0, info 0 across 791 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "11d4bff961ff101c9cf1ec613583c2910a7242bf682de3d2e1c357b1814c70b7",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 52516c9)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@astrojs/node",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@astrojs/node@10.0.1"
+          },
+          {
+            "name": "@astrojs/vercel",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "@astrojs/vercel@10.0.0"
+          },
+          {
+            "name": "@esbuild-kit/core-utils",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "@esbuild-kit/esm-loader",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "astro",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-select",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "css-what",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          },
+          {
+            "name": "drizzle-kit",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "esbuild",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "svgo",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "astro@5.15.9"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:03Z"
+      },
+      "digest": "6432ec15f80dd6111735aa7adc404a9dde9beae8c8973878e4c2da30b5033abb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-secret-scan-52516c9-9dc89780",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "af4dd0d80c10c0ca",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:03Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "inconclusive",
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "36cbc41c0a6a57ac3b88fc7633575f1909bd43e9234e5eb14878fe5ef4bbdba7",
+          "ref": "14 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:03Z"
+      },
+      "digest": "1fd8504f7176720592bafb60209b182424003be497f1fc97f47bc43dd22c2de2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-build-test-52516c9-23ceda69",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "188ad11b40009022",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:01Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:01Z"
+      },
+      "digest": "f43ee84b0bffb8838ca133293e59d21615f47970a2d05612dcc9936372eafd76"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-ci-results-52516c9-0d788b36",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "91bdf670ec452227",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:01Z",
+      "result": "pass",
+      "summary": "CI check runs: 12 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Browser tests (Chromium)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Check that main is protected",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Security checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Smoke test the live site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133053340"
+        },
+        {
+          "name": "Check that main is protected",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130822073/job/151133242165"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751857/job/151133008540"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133669559"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133009437"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133053318"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130822073/job/151133242060"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133009339"
+        },
+        {
+          "name": "Smoke test the live site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130822073/job/151133240718"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133009495"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133009401"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/49130751916/job/151133009171"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:01Z"
+      },
+      "digest": "47910ad08f91b0e46a47a58eb3d3ab834ece6ba20ea16c8157361412ba206e0a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-lint-format-types-52516c9-064c650d",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "1114850aeaca6bb6",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:01Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:01Z"
+      },
+      "digest": "d5bf08470cb8ce4bbbf405c19f840211a30ac8be261473b06e98d3c5e76d8780"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-repo-structure-52516c9-1a170224",
+      "project": "one-small-photography",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "52516c935fc4895238eda30a321a7228f3ae4fb0",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "39e81deae5cc4b6d",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:01Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-photography@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, production-smoke.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "c7db3d32524367a4cf4d6d3ed15ebdde200c7700d64254f4d8398533c43de9a6",
+          "ref": "235 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:01Z"
+      },
+      "digest": "30d2eeb8a6a3e4d633b88ae047c5a9e5db75e263f3b7ee14df00736b91e78b39"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-documentation-b81b356-89f617c1",
+      "project": "one-small-photography",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "1693893046ecacc8",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:30Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "78 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "28 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-07T06:33:30Z"
+      },
+      "digest": "e2dc5327281190306a707f4b8ca7cf189bccfe5f62c66b8e990b52dfc322b685"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-accessibility-b81b356-ba751990",
+      "project": "one-small-photography",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c52d9fa5d0a517a3",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:27Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "@axe-core/playwright"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-07T06:33:27Z"
+      },
+      "digest": "79e86f431bacea92f2aec6c463601211b89746c4a691f31c7d99769a39037496"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-dependency-audit-b81b356-4c46bda0",
+      "project": "one-small-photography",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ab351feea3eb2c48",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:27Z",
       "result": "pass",
       "summary": "dependency audit: critical 0, high 0, moderate 4, low 0, info 0",
       "failureReason": null,
@@ -891,17 +3061,17 @@
         {
           "name": "npm audit",
           "result": "pass",
-          "detail": "critical 0, high 0, moderate 4, low 0, info 0 across 736 packages"
+          "detail": "critical 0, high 0, moderate 4, low 0, info 0 across 791 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "a6547b27b45ed0c5b1246e117230efb01276b3201a836890cd93afe507bdc3c5",
+          "sha256": "dbe431d17f4828a4f9be26e71542b6a1620e58b3b9166ae86b6bcf5d45ddb447",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at 45a74ba)",
+      "reproduce": "npm audit --json --package-lock-only (at b81b356)",
       "details": {
         "advisories": [
           {
@@ -941,165 +3111,48 @@
       },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:52:17Z"
+        "expiresAt": "2026-12-15T06:33:27Z"
       },
-      "digest": "df8f9258cc02ec95e65db9c4d4e5cfaca9aad1b16e22f31dc9647877fb48f79f"
+      "digest": "35982633bf4ca27d84e43589d7d0467fe751ad5dc5c980285e9982006bd5034b"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-45a74ba-36845369",
-      "project": "one-small-photography",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "365c1835d3231b9b",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:17Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
-      "checks": [
-        {
-          "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
-        },
-        {
-          "name": "health check",
-          "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:52:17Z"
-      },
-      "digest": "ef6886dbb5558a7077a5f3ed3f9e8203a19ebd403775db83dd8baa1e0d377340"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-documentation-45a74ba-a1411b23",
-      "project": "one-small-photography",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "88d32a03af0eeed9",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:17Z",
-      "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "56 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "1 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:17Z"
-      },
-      "digest": "9b88ebae2f3ab0f7ea272171d0c246dec8a409db3ee8b38f4ff52dda30796153"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-secret-scan-45a74ba-3a0e0c19",
+      "id": "ev-one-small-photography-secret-scan-b81b356-9b5d2538",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "34480930036d186a",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:17Z",
-      "result": "inconclusive",
-      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL))",
+      "cacheKey": "ccec3dc51a00e8f5",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:27Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
       "checks": [
         {
           "name": "credential patterns outside tests and docs",
-          "result": "pass",
-          "detail": "223 files scanned"
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -1109,135 +3162,37 @@
         {
           "name": "credential-shaped values in tests and docs",
           "result": "inconclusive",
-          "detail": "needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL)"
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
         }
       ],
       "artifacts": [
         {
           "name": "secret-scan-locations",
-          "sha256": "72e746716a239e0cc1b602f4d219e85f79027079692789ee96d41ae6a784986a",
-          "ref": "1 location(s), values withheld"
+          "sha256": "36cbc41c0a6a57ac3b88fc7633575f1909bd43e9234e5eb14878fe5ef4bbdba7",
+          "ref": "14 location(s), values withheld"
         }
       ],
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:17Z"
+        "expiresAt": "2027-01-07T06:33:27Z"
       },
-      "digest": "c860e738b0aace7db784ab332f1bca9835226211a1e59a5f93ea37eb855db081"
+      "digest": "8e50c082f1e541d57138dfcfd4804aca02126483fdc906897362f92b51dce577"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-ci-results-45a74ba-f4281eac",
-      "project": "one-small-photography",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "a7d00fe3070d7fdc",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:15Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:52:15Z"
-      },
-      "digest": "e1253874a11068e8625a9253e38962f2ce8db96b76ff9b60eb35fa4f716779dc"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-lint-format-types-45a74ba-040ed0be",
-      "project": "one-small-photography",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e4ac04ae67b9a03c",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:15Z",
-      "result": "pass",
-      "summary": "lint, format and types: 3 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "lint",
-          "result": "pass",
-          "detail": "> one-small-photography@0.1.0 lint\n> eslint ."
-        },
-        {
-          "name": "check",
-          "result": "pass",
-          "detail": "- 0 errors\n- 0 warnings\n- 0 hints"
-        },
-        {
-          "name": "format:check",
-          "result": "pass",
-          "detail": "> prettier --check .\nChecking formatting...\nAll matched files use Prettier code style!"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-photography && git -C <dir> checkout 45a74bad8a05c47ed7d6027dfb76e621dc16ef8f && npm ci --ignore-scripts && npm run lint && npm run check && npm run format:check",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:15Z"
-      },
-      "digest": "764c212390cd5a8a5279dc38d9d65db27b5a62fddee3f34cf307cf4c29ec7b67"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-build-test-45a74ba-1c559c0f",
+      "id": "ev-one-small-photography-build-test-b81b356-7eee1ac4",
       "project": "one-small-photography",
       "gates": [
         "automated-checks",
@@ -1245,66 +3200,259 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "0a1e08421b17cb75",
-      "execute": true,
-      "executedAt": "2026-10-27T01:52:01Z",
-      "result": "pass",
-      "summary": "build and test: 2 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "\u001b[2m01:51:57\u001b[22m \u001b[34m[@astrojs/vercel]\u001b[39m Copying static files to .vercel/output/static\n\u001b[2m01:51:57\u001b[22m \u001b[34m[build]\u001b[39m Server built in \u001b[1m9.84s\u001b[22m\n\u001b[2m01:51:57\u001b[22m \u001b[34m[build]\u001b[39m \u001b[1mComplete!\u001b[22m"
-        },
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "\u001b[2m   Duration \u001b[22m 3.59s\u001b[2m (import 50%, transform 31%, environment 12%, tests 6%, worker 1%)\u001b[22m\n\u001b[2m    Isolate \u001b[22m \u001b[33m16 workers spawned\u001b[39m\u001b[2m · ~166ms startup each (spawn + environment, per file)\u001b[22m\n\u001b[2m            \u001b[22m \u001b[2mat least ~719ms faster with \u001b[22m\u001b[33misolate: false\u001b[39m\u001b[2m — reuses workers across files instead of one per file\u001b[22m"
-        }
-      ],
+      "cacheKey": "300019b325058eff",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:26Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
       "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-photography && git -C <dir> checkout 45a74bad8a05c47ed7d6027dfb76e621dc16ef8f && npm ci --ignore-scripts && npm run build && npm test",
+      "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:52:01Z"
+        "expiresAt": "2027-01-07T06:33:26Z"
       },
-      "digest": "5c54c7f36f64173e9f12ee19ddcf1393e46079a58b566e2a46963c8ff930a39f"
+      "digest": "6d6f93c561c14b31af7083ba409e111c765002cc9dde3d1c0309f53df7a0ec8b"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-repo-structure-45a74ba-761de6c0",
+      "id": "ev-one-small-photography-ci-results-b81b356-3cc3f80c",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5f2201734ead6d12",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:26Z",
+      "result": "pass",
+      "summary": "CI check runs: 12 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Browser tests (Chromium)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Check that main is protected",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Checkpoint contract",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Security checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Smoke test the live site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147145041580"
+        },
+        {
+          "name": "Check that main is protected",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967573364/job/147145130773"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515221/job/147144923011"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147145906435"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147144923256"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147145041555"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967573364/job/147145130726"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147144923727"
+        },
+        {
+          "name": "Smoke test the live site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967573364/job/147145128733"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147144923778"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147144923554"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47967515257/job/147144923695"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-15T06:33:26Z"
+      },
+      "digest": "b4dc26530d0e20f86dc2a7141ff1d502bca4f389b733663b358394a30c57a5de"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-lint-format-types-b81b356-995423dd",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ff082b85dc8f1d11",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:26Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-07T06:33:26Z"
+      },
+      "digest": "e77b4464e443deba0dbab8da6b0257d77aaf993cc6e9c21b39b6240c61a68117"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-repo-structure-b81b356-cea82e01",
       "project": "one-small-photography",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "b81b35601cab6d0ff177bbc0253eb6affb0729e2",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ae7dfc8eed620d7e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:51:34Z",
+      "cacheKey": "bead5825884d86c9",
+      "execute": false,
+      "executedAt": "2026-12-08T06:33:26Z",
       "result": "inconclusive",
       "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: license (absent)",
@@ -1332,208 +3480,124 @@
         {
           "name": "workflows",
           "result": "pass",
-          "detail": "ci.yml"
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, production-smoke.yml"
         }
       ],
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "a31a5371430d752c6c2819839176899325965353f980c4e19c1ae6eef7bab3bb",
-          "ref": "122 files"
+          "sha256": "aa517b3f5f2a2f4030f34d01876130f20de036846c2606dccdf41ac2fed828ab",
+          "ref": "235 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48003120300/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:51:34Z"
+        "expiresAt": "2027-01-07T06:33:26Z"
       },
-      "digest": "c6582a38b5dd6a1b150cbd0e8ae504a362e46eef7f568ac6c3966870669e8b66"
+      "digest": "f538c6bb65b2d5e8ff4a0013fd3352cb1b5da6d6da81aac3068d4372dc95a270"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-build-test-45a74ba-1883a99f",
+      "id": "ev-one-small-photography-documentation-ea7b43f-1310f502",
       "project": "one-small-photography",
       "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "b0413e1c0205403a",
-      "execute": true,
-      "executedAt": "2026-10-27T01:01:14Z",
-      "result": "pass",
-      "summary": "build and test: 2 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "\u001b[2m01:01:06\u001b[22m \u001b[34m[@astrojs/vercel]\u001b[39m Copying static files to .vercel/output/static\n\u001b[2m01:01:06\u001b[22m \u001b[34m[build]\u001b[39m Server built in \u001b[1m15.48s\u001b[22m\n\u001b[2m01:01:06\u001b[22m \u001b[34m[build]\u001b[39m \u001b[1mComplete!\u001b[22m"
-        },
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "\u001b[2m   Duration \u001b[22m 6.15s\u001b[2m (import 45%, transform 38%, environment 12%, tests 4%, worker 1%)\u001b[22m\n\u001b[2m    Isolate \u001b[22m \u001b[33m16 workers spawned\u001b[39m\u001b[2m · ~272ms startup each (spawn + environment, per file)\u001b[22m\n\u001b[2m            \u001b[22m \u001b[2mat least ~1.18s faster with \u001b[22m\u001b[33misolate: false\u001b[39m\u001b[2m — reuses workers across files instead of one per file\u001b[22m"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-photography && git -C <dir> checkout 45a74bad8a05c47ed7d6027dfb76e621dc16ef8f && npm ci --ignore-scripts && npm run build && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:01:14Z"
-      },
-      "digest": "82b144204292aa5d9c4f6cda5bbb78ab68242360ea748978fecfdc53c6d253df"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-ci-results-45a74ba-32fcc3c6",
-      "project": "one-small-photography",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
+        "name": "documentation",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "0ea773dc03e1ce2d",
-      "execute": true,
-      "executedAt": "2026-10-27T01:01:14Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:01:14Z"
-      },
-      "digest": "381e54d993bafc4ef779ae3e957f9fed21e48b66d3824dcb7cceedfc8e45e368"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-deployment-health-45a74ba-a51e90f7",
-      "project": "one-small-photography",
-      "gates": [
-        "deployment-rollback",
-        "production-deployment"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "deployment-health",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "84e9e45c29e0c43f",
-      "execute": true,
-      "executedAt": "2026-10-27T01:01:14Z",
-      "result": "unavailable",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9f32d11c76f59907",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:13Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
       "checks": [
         {
-          "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no deployment configuration file found"
+          "name": "README",
+          "result": "pass",
+          "detail": "78 lines"
         },
         {
-          "name": "health check",
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "28 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
           "result": "not_run",
-          "detail": "https://one-small-photography.vercel.app: network error"
+          "detail": "whether the documentation matches the product is a manual review"
         }
       ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
-        "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:01:14Z"
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-07T00:42:13Z"
       },
-      "digest": "740b64b29458dc2fa27c4b286bbb1470694df9cbd9bf730a552a198f3d71eab4"
+      "digest": "c0f9d41083e8dbbb07533fdce38a431c439496fabd4342f908a7abab54a8ef7a"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-accessibility-45a74ba-933f23e4",
+      "id": "ev-one-small-photography-accessibility-ea7b43f-34390aa6",
       "project": "one-small-photography",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "23f90400e431d2a4",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:44Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "93abd628d2ffbbb6",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:11Z",
       "result": "inconclusive",
-      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "checks": [
         {
           "name": "automated accessibility tooling",
-          "result": "inconclusive",
-          "detail": "none declared in package.json"
+          "result": "pass",
+          "detail": "@axe-core/playwright"
         },
         {
           "name": "automated accessibility run",
@@ -1550,166 +3614,160 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:44Z"
+        "expiresAt": "2027-01-07T00:42:11Z"
       },
-      "digest": "0b5eb6809de91323863990296f9f0a9e57356fcb38fd43aa5a0e164dbd530ddd"
+      "digest": "d9bfa92d029560dc058b26cd2d5db40cc295dd1d5cb8edeec64f2f039fa427de"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-dependency-audit-45a74ba-c75a1f11",
+      "id": "ev-one-small-photography-dependency-audit-ea7b43f-f661b0d0",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "fcc84892530e2be4",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:44Z",
-      "result": "pass",
-      "summary": "dependency audit: critical 0, high 0, moderate 4, low 0, info 0",
-      "failureReason": null,
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7bf6e1127ad4b256",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:11Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 1, high 2, moderate 4, low 1, info 0",
+      "failureReason": "critical or high advisories: cross-spawn, tar, ws",
       "checks": [
         {
           "name": "npm audit",
-          "result": "pass",
-          "detail": "critical 0, high 0, moderate 4, low 0, info 0 across 736 packages"
+          "result": "fail",
+          "detail": "critical 1, high 2, moderate 4, low 1, info 0 across 762 packages"
         }
       ],
       "artifacts": [
         {
           "name": "npm-audit.json",
-          "sha256": "a6547b27b45ed0c5b1246e117230efb01276b3201a836890cd93afe507bdc3c5",
+          "sha256": "144f220ecaaceedd8e43a07977efedab321da61d4d165f8e49a6f790b501a7ab",
           "ref": null
         }
       ],
-      "reproduce": "npm audit --json --package-lock-only (at 45a74ba)",
+      "reproduce": "npm audit --json --package-lock-only (at ea7b43f)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@esbuild-kit/core-utils",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "@esbuild-kit/esm-loader",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "cross-spawn",
+            "severity": "critical",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          },
+          {
+            "name": "drizzle-kit",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "esbuild",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "drizzle-kit@0.18.1"
+          },
+          {
+            "name": "tar",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          },
+          {
+            "name": "ws",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          }
+        ],
+        "productionAudit": "ran"
+      },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T00:51:44Z"
+        "expiresAt": "2026-12-15T00:42:11Z"
       },
-      "digest": "e46ae7094250d0cf4e224ce2dfd0fe656f58d9102dd49cc3f15b7842b5303d7b"
+      "digest": "467d1a66045a8372c06e41b53bdd1d2e72235c468433f5dd6557d18bca068b11"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-documentation-45a74ba-34cb2a4c",
-      "project": "one-small-photography",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "46a123c7f2047358",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:44Z",
-      "result": "inconclusive",
-      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
-      "checks": [
-        {
-          "name": "README",
-          "result": "pass",
-          "detail": "56 lines"
-        },
-        {
-          "name": "README install or usage section",
-          "result": "pass",
-          "detail": "heading naming install, usage, setup or getting started"
-        },
-        {
-          "name": "relative links resolve",
-          "result": "pass",
-          "detail": "1 Markdown file(s)"
-        },
-        {
-          "name": "accuracy against behaviour",
-          "result": "not_run",
-          "detail": "whether the documentation matches the product is a manual review"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:44Z"
-      },
-      "digest": "29d748658add0423c2b33720457e7d4bbbaf2501aa33f562b4e1d4012def6c97"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-photography-secret-scan-45a74ba-38ccfe10",
+      "id": "ev-one-small-photography-secret-scan-ea7b43f-1359c0c8",
       "project": "one-small-photography",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "dd17ad0c39f7cb2e",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:44Z",
-      "result": "inconclusive",
-      "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
-      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL))",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b8bdea52460cd62d",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:11Z",
+      "result": "fail",
+      "summary": "secret scan: 1 of 3 check(s) failed",
+      "failureReason": "failed: credential patterns outside tests and docs",
       "checks": [
         {
           "name": "credential patterns outside tests and docs",
-          "result": "pass",
-          "detail": "223 files scanned"
+          "result": "fail",
+          "detail": ".gitleaks.toml:10 (credentials in URL)"
         },
         {
           "name": "committed .env files with sensitive keys",
@@ -1719,94 +3777,210 @@
         {
           "name": "credential-shaped values in tests and docs",
           "result": "inconclusive",
-          "detail": "needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL)"
+          "detail": "needs human review (often deliberate fixtures): .github/workflows/browsers.yml:24 (credentials in URL); .github/workflows/ci.yml:29 (credentials in URL); .github/workflows/ci.yml:30 (credentials in URL); .github/workflows/ci.yml:143 (credentials in URL); .github/workflows/ci.yml:148 (credentials in URL); docs/TESTING.md:26 (credentials in URL); docs/TESTING.md:27 (credentials in URL); scripts/e2e.mjs:45 (credentials in URL); src/test/migrations.test.ts:246 (credentials in URL); src/test/test-safety.test.ts:17 (credentials in URL)"
         }
       ],
       "artifacts": [
         {
           "name": "secret-scan-locations",
-          "sha256": "72e746716a239e0cc1b602f4d219e85f79027079692789ee96d41ae6a784986a",
-          "ref": "1 location(s), values withheld"
+          "sha256": "36cbc41c0a6a57ac3b88fc7633575f1909bd43e9234e5eb14878fe5ef4bbdba7",
+          "ref": "14 location(s), values withheld"
         }
       ],
       "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:44Z"
+        "expiresAt": "2027-01-07T00:42:11Z"
       },
-      "digest": "97198cd0d1aa6157b5bb3856aeb3e379602ac36ac7bf9942b67a408e284554e4"
+      "digest": "d73216099c6f0d208e0fde763d5281b586b0d24091a24c5dfac60c0ace2b0e03"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-lint-format-types-45a74ba-e909ffaa",
+      "id": "ev-one-small-photography-ci-results-ea7b43f-e158b72a",
       "project": "one-small-photography",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
+        "name": "ci-results",
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "3aa0b2f7cf3ad59e",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:42Z",
-      "result": "pass",
-      "summary": "lint, format and types: 3 check(s) passed",
-      "failureReason": null,
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "4776d9157cc875a6",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:09Z",
+      "result": "fail",
+      "summary": "CI check runs: 2 of 13 check(s) failed",
+      "failureReason": "failed: CI gate, Security checks",
       "checks": [
         {
-          "name": "lint",
+          "name": "Browser tests (Chromium)",
           "result": "pass",
-          "detail": "> one-small-photography@0.1.0 lint\n> eslint ."
+          "detail": "completed/success"
         },
         {
-          "name": "check",
+          "name": "Check that main is protected",
           "result": "pass",
-          "detail": "- 0 errors\n- 0 warnings\n- 0 hints"
+          "detail": "completed/skipped"
         },
         {
-          "name": "format:check",
+          "name": "Checkpoint contract",
           "result": "pass",
-          "detail": "> prettier --check .\nChecking formatting...\nAll matched files use Prettier code style!"
+          "detail": "completed/success"
+        },
+        {
+          "name": "CI gate",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "CodeQL",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Production build and migrations",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "Security checks",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "Smoke test the live site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Static checks",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "What changed",
+          "result": "pass",
+          "detail": "completed/success"
         }
       ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-photography && git -C <dir> checkout 45a74bad8a05c47ed7d6027dfb76e621dc16ef8f && npm ci --ignore-scripts && npm run lint && npm run check && npm run format:check",
+      "artifacts": [
+        {
+          "name": "Browser tests (Chromium)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092130835"
+        },
+        {
+          "name": "Check that main is protected",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47952191049/job/147092862241"
+        },
+        {
+          "name": "Checkpoint contract",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945648/job/147092031112"
+        },
+        {
+          "name": "CI gate",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147093484734"
+        },
+        {
+          "name": "CodeQL",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092030614"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47952155286/job/147092744682"
+        },
+        {
+          "name": "Production build and migrations",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092130803"
+        },
+        {
+          "name": "Report a failed production deployment",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47952191049/job/147092862488"
+        },
+        {
+          "name": "Security checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092030427"
+        },
+        {
+          "name": "Smoke test the live site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47952191049/job/147092860192"
+        },
+        {
+          "name": "Static checks",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092030449"
+        },
+        {
+          "name": "Unit, integration and migration tests",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092030599"
+        },
+        {
+          "name": "What changed",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/47951945579/job/147092030077"
+        }
+      ],
+      "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:42Z"
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-15T00:42:09Z"
       },
-      "digest": "957202957f2ca063b57e5615cf62e33b436952fb8ddfc2fd5f4f622baae54a9e"
+      "digest": "3a816dfc797c7c9675e993732767ea74146ae83206132df64a8bff708409fe9e"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-build-test-45a74ba-469ea48f",
+      "id": "ev-one-small-photography-build-test-ea7b43f-1984881b",
       "project": "one-small-photography",
       "gates": [
         "automated-checks",
@@ -1814,66 +3988,96 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
         "name": "build-test",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "025bdc4e5ade34fe",
-      "execute": true,
-      "executedAt": "2026-10-27T00:51:14Z",
-      "result": "pass",
-      "summary": "build and test: 2 check(s) passed",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "\u001b[2m00:51:04\u001b[22m \u001b[34m[@astrojs/vercel]\u001b[39m Copying static files to .vercel/output/static\n\u001b[2m00:51:04\u001b[22m \u001b[34m[build]\u001b[39m Server built in \u001b[1m18.52s\u001b[22m\n\u001b[2m00:51:04\u001b[22m \u001b[34m[build]\u001b[39m \u001b[1mComplete!\u001b[22m"
-        },
-        {
-          "name": "test",
-          "result": "pass",
-          "detail": "\u001b[2m   Duration \u001b[22m 7.95s\u001b[2m (transform 45%, import 38%, environment 11%, tests 5%, worker 1%)\u001b[22m\n\u001b[2m    Isolate \u001b[22m \u001b[33m16 workers spawned\u001b[39m\u001b[2m · ~345ms startup each (spawn + environment, per file)\u001b[22m\n\u001b[2m            \u001b[22m \u001b[2mat least ~1.50s faster with \u001b[22m\u001b[33misolate: false\u001b[39m\u001b[2m — reuses workers across files instead of one per file\u001b[22m"
-        }
-      ],
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dd2937b30c2748eb",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:08Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
       "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-photography && git -C <dir> checkout 45a74bad8a05c47ed7d6027dfb76e621dc16ef8f && npm ci --ignore-scripts && npm run build && npm test",
+      "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:51:14Z"
+        "expiresAt": "2027-01-07T00:42:08Z"
       },
-      "digest": "431c9dfdc7f71549d18d635ea2bd9b79bd8307a40d7e35e59f33d52ceb435123"
+      "digest": "c358d832eff1cd0c27cc949fff2ec5b09d97ed53435e590a0596997b970aa180"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-photography-repo-structure-45a74ba-2c295a50",
+      "id": "ev-one-small-photography-lint-format-types-ea7b43f-1e4e2c53",
+      "project": "one-small-photography",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "3e1613d7c0cdd4d0",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:08Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-07T00:42:08Z"
+      },
+      "digest": "a3ff65d5e081e4953a38a9536511f87dda1751e6e6f2383124c14357be153fcc"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-photography-repo-structure-ea7b43f-82ccb02c",
       "project": "one-small-photography",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "45a74bad8a05c47ed7d6027dfb76e621dc16ef8f",
+      "commitSha": "ea7b43f88c8a7b7ebf2d478aa36d7cc6e03deb3d",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "9dfe0610542d5e7b",
-      "execute": true,
-      "executedAt": "2026-10-27T00:50:20Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d29e8a707caa2587",
+      "execute": false,
+      "executedAt": "2026-12-08T00:42:08Z",
       "result": "inconclusive",
       "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
       "failureReason": "not run or inconclusive: license (absent)",
@@ -1901,33 +4105,33 @@
         {
           "name": "workflows",
           "result": "pass",
-          "detail": "ci.yml"
+          "detail": "browsers.yml, checkpoint.yml, ci.yml, production-smoke.yml"
         }
       ],
       "artifacts": [
         {
           "name": "file-list",
-          "sha256": "3bf9b507a19f617ee8adf102c96e0c18a55bd380c257b1eb1a49add3c12571c7",
-          "ref": "275 files"
+          "sha256": "f00e2196968a419d2ce7cf686c669c31067c694de7c0f68233330e72b7ab0a94",
+          "ref": "235 files"
         }
       ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/47956004856/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:50:20Z"
+        "expiresAt": "2027-01-07T00:42:08Z"
       },
-      "digest": "81d1ea654581c39e51fbb577d2d5f600a21aa9f56973474b813c8ed7ab545d1c"
+      "digest": "e6cc16eb2898daa67afc4e48a64001568ec5cc1d327b3c45dba7031a49564b0d"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # OneSmallUI 0.6.0 release notes (draft)
 
-> **Draft, not approved, not published.** Status: Released and approved. 21 of 21 applicable gates independently verified (100%); 0 open blocker(s). Generated 2026-11-25T17:42:13Z.
+> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 21 applicable gates independently verified (0%); 22 open blocker(s). Generated 2026-12-21T06:51:13Z.
 
 ## Highlights
 
@@ -8,7 +8,7 @@ _Fill in from the approved scope document._
 
 ## Verification status
 
-- 21 of 21 applicable release gates independently verified.
+- 0 of 21 applicable release gates independently verified.
 
 ## Known limitations
 

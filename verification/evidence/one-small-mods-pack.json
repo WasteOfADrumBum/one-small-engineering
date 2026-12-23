@@ -3,167 +3,3303 @@
   "evidence": [
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-bd14b314",
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-0ffab5f5",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-12-17T06:31:06Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49992566737/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-24T06:31:06Z"
+      },
+      "digest": "8c48256350a063d94a4a8ba00d49f31307a04b0c77684ede978bede07b107143"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-bb204679",
       "project": "one-small-mods-pack",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
       "collector": {
         "name": "ci-results",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "726fe53d496eb454",
+      "cacheKey": "81698ed204005cb4",
       "execute": false,
-      "executedAt": "2026-10-28T21:06:49Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "executedAt": "2026-12-17T06:31:05Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49992566737/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:06:49Z"
+        "expiresAt": "2026-12-24T06:31:05Z"
       },
-      "digest": "1386892abad0d81340a558d764c821b983a9a65ad5b4a3cf9879d157aba3d56e"
+      "digest": "8360ca69a99405641d7b7c873bda0d2548f98246b27b642975ee4c25f3b6f1c1"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-4677e3ea",
+      "id": "ev-one-small-mods-pack-build-test-03ab44a-833c01b9",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cebc5a211b83be77",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "a0ffe7f829954f103fcda0f321c5c12f6aea49c40e144e37bdfb526b9c5b18fd"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-documentation-03ab44a-e8cfb5b7",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6769705ea625cffa",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "inconclusive",
+      "summary": "documentation: 5 of 6 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "195 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "48 Markdown file(s)"
+        },
+        {
+          "name": "CHANGELOG",
+          "result": "pass",
+          "detail": "CHANGELOG.md"
+        },
+        {
+          "name": "upgrade, rollback and uninstall documented",
+          "result": "pass",
+          "detail": "all three mentioned"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "9027b2c5a5bae1bd84e9f4352f85758645347b76dce40178c1dc870d9f225c01"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-lint-format-types-03ab44a-dfe00fbe",
       "project": "one-small-mods-pack",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b5dd2f96801ce627",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "8e1b97513a060c1fda7936274a01b9bfa83fbd02fce2ab4412a460dc8679636d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-release-packaging-03ab44a-e89e644c",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "ci-release-pipeline",
+        "clean-consumer-install",
+        "package-archive-inspection",
+        "package-metadata-exports",
+        "versioning-changelog"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "release-packaging",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "98a4306cdca07299",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "inconclusive",
+      "summary": "release packaging: 9 of 10 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: npm pack contents (execution is disabled for this run (pack runs the build))",
+      "checks": [
+        {
+          "name": "name and version",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "MIT"
+        },
+        {
+          "name": "publishable",
+          "result": "pass",
+          "detail": "not private"
+        },
+        {
+          "name": "entry points declared",
+          "result": "pass",
+          "detail": "bin"
+        },
+        {
+          "name": "files allowlist",
+          "result": "pass",
+          "detail": "13 pattern(s)"
+        },
+        {
+          "name": "engines and repository metadata",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "version matches the registry target",
+          "result": "pass",
+          "detail": "package 2.0.0, target 2.0.0"
+        },
+        {
+          "name": "CHANGELOG top entry matches the version",
+          "result": "pass",
+          "detail": "top entry 2.0.0"
+        },
+        {
+          "name": "publish workflow",
+          "result": "pass",
+          "detail": ".github/workflows/release.yml"
+        },
+        {
+          "name": "npm pack contents",
+          "result": "not_run",
+          "detail": "execution is disabled for this run (pack runs the build)"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "dfa3f808d674fe52c7a554944f4bd932517fac89f3f7723b3d2a24d4ea667d88"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-repo-structure-03ab44a-773f952e",
+      "project": "one-small-mods-pack",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "72a7c6964ae5b268",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, pages.yml, release.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "277dd9138190ba1248ddfce67f02e451ddb3cfe62a9af3f69c9d0bb590261349",
+          "ref": "153 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "bba4bb23157927de0130dd44cdb32d0e2e99298ad1551c8635213aa7d52d17bf"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-secret-scan-03ab44a-282f9213",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dac03bf334b9e706",
+      "execute": false,
+      "executedAt": "2026-12-11T18:30:50Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "153 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "38667d9af7458c780d40ed99efcffb609cadbfae4e6b4164a96af3c624a94684",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48847981133/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-10T18:30:50Z"
+      },
+      "digest": "4783b7f4a1505ce2e1a7ef746840e1a228a5a40fd3f85803ac5a571a663aab78"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-29eb62c3",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-12-10T00:50:05Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48443146375/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-17T00:50:05Z"
+      },
+      "digest": "3296f5b6d538e1758c5c2d4a4e5d4405bf37df9be2886bf2149de511a6390a04"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-6da408da",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
       "collector": {
         "name": "ci-results",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "726fe53d496eb454",
+      "cacheKey": "81698ed204005cb4",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:12Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "executedAt": "2026-12-10T00:50:03Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/48443146375/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:12Z"
+        "expiresAt": "2026-12-17T00:50:03Z"
       },
-      "digest": "7560af10aa65e2402055f4021d59e3bb6dbd6cbd9a254ac8e4bcac4af628b859"
+      "digest": "b1ed063e36658cd6ba66e78bb913b4992227ec67b66d2d562a6cf01d7a45f06f"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-35769d7e",
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-a8a81c7e",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-12-02T18:36:34Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-09T18:36:34Z"
+      },
+      "digest": "7f0e0dfe5038884e98d7696b1b1c15db907665753cd62d7838ea842998a8f9d1"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-c826cd1e",
       "project": "one-small-mods-pack",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
       "collector": {
         "name": "ci-results",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "d9ab955af0aff63c",
+      "cacheKey": "81698ed204005cb4",
       "execute": false,
-      "executedAt": "2026-10-27T01:56:22Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "executedAt": "2026-12-02T18:36:32Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/46942085561/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:22Z"
+        "expiresAt": "2026-12-09T18:36:32Z"
       },
-      "digest": "4b39d9da0ad2f2aec666dda46cb70a77fed062b563804f9e789c12b5ad74dd0b"
+      "digest": "eaaedeabd35ddce90ee12fa2cfe6fd6ac1506453d52e37831eda5d161452296c"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-ad9b54c8",
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-bd6d3561",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-11-25T18:25:00Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/45674843050/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-02T18:25:00Z"
+      },
+      "digest": "ccb30e2b6027d1555df8b96f89c412cada00ec7194542419f09ca95e48c175f7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-f514d5d8",
       "project": "one-small-mods-pack",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
       "collector": {
         "name": "ci-results",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "d9ab955af0aff63c",
+      "cacheKey": "81698ed204005cb4",
       "execute": false,
-      "executedAt": "2026-10-27T01:55:43Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "executedAt": "2026-11-25T18:24:59Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/45674843050/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.22.3",
+          "npm": "11.19.1",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:43Z"
+        "expiresAt": "2026-12-02T18:24:59Z"
       },
-      "digest": "63a0c127a78e35ed3aede42b66443e39a5181f02ab8178c3133dffde3939ad97"
+      "digest": "2e977324775681de8958b48f11ab7cb63fae128f0188c156987b3c4e64aa5f1d"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-8cf9e8bc",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-11-18T18:24:32Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/44369298987/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-11-25T18:24:32Z"
+      },
+      "digest": "a270c92ebd8179b8190d0529664e4bd147046f63b59a63eec793402520eb410a"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-c4d8b268",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "81698ed204005cb4",
+      "execute": false,
+      "executedAt": "2026-11-18T18:24:31Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/44369298987/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-11-25T18:24:31Z"
+      },
+      "digest": "1f919c3a3451c46e4f03c9c1790065e4f6b53c8c42712a36803792abb78243eb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-dependency-audit-03ab44a-e6aeb45e",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "14e7b75bbfa7505c",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:53Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 03ab44a)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-11-18T18:23:53Z"
+      },
+      "digest": "7c549107fbe0310591d0174e568c37f0ca5920b1d616aff20cd1940ddf6a3a34"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-documentation-03ab44a-584bb0c9",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6769705ea625cffa",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:53Z",
+      "result": "inconclusive",
+      "summary": "documentation: 5 of 6 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "195 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "48 Markdown file(s)"
+        },
+        {
+          "name": "CHANGELOG",
+          "result": "pass",
+          "detail": "CHANGELOG.md"
+        },
+        {
+          "name": "upgrade, rollback and uninstall documented",
+          "result": "pass",
+          "detail": "all three mentioned"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:53Z"
+      },
+      "digest": "c026b31bdbabfa2943743e3672dd5db2c62ca39bca1e325d3a82640db2a9df91"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-release-packaging-03ab44a-7daf1d2e",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "ci-release-pipeline",
+        "clean-consumer-install",
+        "package-archive-inspection",
+        "package-metadata-exports",
+        "versioning-changelog"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "release-packaging",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "98a4306cdca07299",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:53Z",
+      "result": "inconclusive",
+      "summary": "release packaging: 9 of 10 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: npm pack contents (execution is disabled for this run (pack runs the build))",
+      "checks": [
+        {
+          "name": "name and version",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "MIT"
+        },
+        {
+          "name": "publishable",
+          "result": "pass",
+          "detail": "not private"
+        },
+        {
+          "name": "entry points declared",
+          "result": "pass",
+          "detail": "bin"
+        },
+        {
+          "name": "files allowlist",
+          "result": "pass",
+          "detail": "13 pattern(s)"
+        },
+        {
+          "name": "engines and repository metadata",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "version matches the registry target",
+          "result": "pass",
+          "detail": "package 2.0.0, target 2.0.0"
+        },
+        {
+          "name": "CHANGELOG top entry matches the version",
+          "result": "pass",
+          "detail": "top entry 2.0.0"
+        },
+        {
+          "name": "publish workflow",
+          "result": "pass",
+          "detail": ".github/workflows/release.yml"
+        },
+        {
+          "name": "npm pack contents",
+          "result": "not_run",
+          "detail": "execution is disabled for this run (pack runs the build)"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:53Z"
+      },
+      "digest": "355392051e0eb52fb0c1d32a2f693effb96f018810cc6b41535381f860c7f6f6"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-secret-scan-03ab44a-5d339d4d",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dac03bf334b9e706",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:53Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "153 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "38667d9af7458c780d40ed99efcffb609cadbfae4e6b4164a96af3c624a94684",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:53Z"
+      },
+      "digest": "6d2e0106ade09f00a2e3d9564c2c1697674a12cf4b2602e5eee0c7958d703cff"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-ci-results-03ab44a-c01df36e",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "81698ed204005cb4",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:52Z",
+      "result": "fail",
+      "summary": "CI check runs: 1 of 15 check(s) failed",
+      "failureReason": "failed: publish",
+      "checks": [
+        {
+          "name": "build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "cli",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "deploy",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "mods",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "publish",
+          "result": "fail",
+          "detail": "completed/failure"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "publish",
+          "result": "pass",
+          "detail": "completed/skipped"
+        },
+        {
+          "name": "site",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "verify",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "windows",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470453286"
+        },
+        {
+          "name": "cli",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904707"
+        },
+        {
+          "name": "deploy",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/43005088624/job/130470833732"
+        },
+        {
+          "name": "mods",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904775"
+        },
+        {
+          "name": "node-compat (macos-latest, node 22)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904366"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 20)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904465"
+        },
+        {
+          "name": "node-compat (ubuntu-24.04, node 24)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904191"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467569514"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405890489"
+        },
+        {
+          "name": "publish",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356574464"
+        },
+        {
+          "name": "site",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904606"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42989562213/job/130467570702"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42985545793/job/130405724926"
+        },
+        {
+          "name": "verify",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42970116646/job/130356386899"
+        },
+        {
+          "name": "windows",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/42969970860/job/130355904252"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-11-18T18:23:52Z"
+      },
+      "digest": "62af7477510b9dd2b90bf0af1816865de2112ed371c130d435d598cce39619db"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-build-test-03ab44a-406bf967",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cebc5a211b83be77",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:51Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:51Z"
+      },
+      "digest": "c956c45fba287135ddf2234a0e4fadcb48e9a1d76a5d0ba4b48bf779397549f3"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-lint-format-types-03ab44a-400d0809",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b5dd2f96801ce627",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:51Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:51Z"
+      },
+      "digest": "60cbd44f4f00404c72ed0eacd7e811d67de1fcaf51b68db5fdd832d6253e7f82"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-repo-structure-03ab44a-df5070ad",
+      "project": "one-small-mods-pack",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+      "ref": "main",
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "72a7c6964ae5b268",
+      "execute": false,
+      "executedAt": "2026-11-11T18:23:51Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, pages.yml, release.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "277dd9138190ba1248ddfce67f02e451ddb3cfe62a9af3f69c9d0bb590261349",
+          "ref": "153 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/43077317696/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-11T18:23:51Z"
+      },
+      "digest": "12114a823c1f0dfbd8f9d7576ab3f6b8028d0159b22b6ce35191a664c6e59bc1"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-accessibility-b0ff54a-6de71a97",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dfec1d52eeb5de73",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:47Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 4 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); site:check (browser accessibility and layout checks) (needs a browser; not run by the collector); manual review (Screen reader (NVDA or similar), real 200%/400% zoom, text spacing and Windows forced-colors review of the generated documentation site.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "site:check (browser accessibility and layout checks)",
+          "result": "not_run",
+          "detail": "needs a browser; not run by the collector"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Screen reader (NVDA or similar), real 200%/400% zoom, text spacing and Windows forced-colors review of the generated documentation site."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:47Z"
+      },
+      "digest": "af464e36c8b34deb4cadb77d02be16ec513848e9e3a84eddf9d5c3b31ce2df28"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-compatibility-b0ff54a-26b55354",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "runtime-compatibility"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "compatibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9a63396164f597c5",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:47Z",
+      "result": "pass",
+      "summary": "compatibility: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "engines.node declared",
+          "result": "pass",
+          "detail": ">=20"
+        },
+        {
+          "name": "CI tests the engines floor",
+          "result": "pass",
+          "detail": "floor 20, CI Node 20, 22, 24"
+        },
+        {
+          "name": "collector runtime satisfies engines",
+          "result": "pass",
+          "detail": "collector Node 24.22.2"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:47Z"
+      },
+      "digest": "448eb6b470399b9954a450acb0d25f4e9e815dc5a696bcd5f1bc341eb1c45738"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-documentation-b0ff54a-443fb4e9",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5b4ccf4707be4db2",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:47Z",
+      "result": "inconclusive",
+      "summary": "documentation: 5 of 6 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "195 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "45 Markdown file(s)"
+        },
+        {
+          "name": "CHANGELOG",
+          "result": "pass",
+          "detail": "CHANGELOG.md"
+        },
+        {
+          "name": "upgrade, rollback and uninstall documented",
+          "result": "pass",
+          "detail": "all three mentioned"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:47Z"
+      },
+      "digest": "4fe1875ebb29c1f22f60886fcfb50cf97bd67e0e7f602c2745a28a4f1cc124c8"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-release-packaging-b0ff54a-ef25d6ca",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "ci-release-pipeline",
+        "clean-consumer-install",
+        "package-archive-inspection",
+        "package-metadata-exports",
+        "versioning-changelog"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "release-packaging",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "70278702da488b2c",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:47Z",
+      "result": "inconclusive",
+      "summary": "release packaging: 9 of 10 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: npm pack contents (execution is disabled for this run (pack runs the build))",
+      "checks": [
+        {
+          "name": "name and version",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "MIT"
+        },
+        {
+          "name": "publishable",
+          "result": "pass",
+          "detail": "not private"
+        },
+        {
+          "name": "entry points declared",
+          "result": "pass",
+          "detail": "bin"
+        },
+        {
+          "name": "files allowlist",
+          "result": "pass",
+          "detail": "13 pattern(s)"
+        },
+        {
+          "name": "engines and repository metadata",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "version matches the registry target",
+          "result": "pass",
+          "detail": "package 2.0.0, target 2.0.0"
+        },
+        {
+          "name": "CHANGELOG top entry matches the version",
+          "result": "pass",
+          "detail": "top entry 2.0.0"
+        },
+        {
+          "name": "publish workflow",
+          "result": "pass",
+          "detail": ".github/workflows/release.yml"
+        },
+        {
+          "name": "npm pack contents",
+          "result": "not_run",
+          "detail": "execution is disabled for this run (pack runs the build)"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:47Z"
+      },
+      "digest": "a6efaee3b32a1163a3ce04e0bbb40d927a608e3ee99ae611ea920e6583c7d82c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-secret-scan-b0ff54a-aeccf9db",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "12ac884c5e6d29f2",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:47Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "150 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "38667d9af7458c780d40ed99efcffb609cadbfae4e6b4164a96af3c624a94684",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:47Z"
+      },
+      "digest": "a880ddb1d8297bb7f1e062e0c058653633d21e48d159b9224d33212102c3574e"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-build-test-b0ff54a-300836b8",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "f35b485c62745675",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:45Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:45Z"
+      },
+      "digest": "2326467b759c1e75d7fce670d10c06d7b66e1f829814aeadda8b1c91d5211540"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-lint-format-types-b0ff54a-f4bc8726",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "3b081386a930b20a",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:45Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:45Z"
+      },
+      "digest": "3b5bf1ed2b9674407fa641dbc5e7a65d4b9f194533f2e0d5ff6bdfbc0f8911db"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-repo-structure-b0ff54a-d346c9ed",
+      "project": "one-small-mods-pack",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "b0ff54a436c90dc02b59cde3a1fca5e94334bc4f",
+      "ref": "main",
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cb3c8bfb371075ef",
+      "execute": false,
+      "executedAt": "2026-11-05T00:41:45Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, pages.yml, release.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "f797c17b1e64b7e119539c6bef4837d4b7a726b4f6763700bbc4f7f65fe50541",
+          "ref": "150 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41943165847/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.2",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-12-05T00:41:45Z"
+      },
+      "digest": "dc345e0407227bdb832d3f8cd672248704f735beaa3c6fa53120b293c3a23275"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-accessibility-c747cbd-2073aad3",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c3b6c6ccc11df62d",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:06Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 1 of 4 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); site:check (browser accessibility and layout checks) (needs a browser; not run by the collector); manual review (Screen reader (NVDA or similar), real 200%/400% zoom, text spacing and Windows forced-colors review of the generated documentation site.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "pass",
+          "detail": "axe-core"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "site:check (browser accessibility and layout checks)",
+          "result": "not_run",
+          "detail": "needs a browser; not run by the collector"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Screen reader (NVDA or similar), real 200%/400% zoom, text spacing and Windows forced-colors review of the generated documentation site."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:06Z"
+      },
+      "digest": "a9ed40c054cd428a9490ccc900b8cae090528645ca5d092f924ad241949567f2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-compatibility-c747cbd-14a4b9eb",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "runtime-compatibility"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "compatibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d46c17b3df75b175",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:06Z",
+      "result": "fail",
+      "summary": "compatibility: 1 of 3 check(s) failed",
+      "failureReason": "failed: CI tests the engines floor",
+      "checks": [
+        {
+          "name": "engines.node declared",
+          "result": "pass",
+          "detail": ">=20"
+        },
+        {
+          "name": "CI tests the engines floor",
+          "result": "fail",
+          "detail": "floor 20, CI Node 22"
+        },
+        {
+          "name": "collector runtime satisfies engines",
+          "result": "pass",
+          "detail": "collector Node 24.22.1"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:06Z"
+      },
+      "digest": "4fe08b008d4af8df66d945f180e7a430601cec37433c7eaa73362f850af85c95"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-documentation-c747cbd-224ded87",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a8a300394a10f650",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:06Z",
+      "result": "inconclusive",
+      "summary": "documentation: 5 of 6 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "195 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "35 Markdown file(s)"
+        },
+        {
+          "name": "CHANGELOG",
+          "result": "pass",
+          "detail": "CHANGELOG.md"
+        },
+        {
+          "name": "upgrade, rollback and uninstall documented",
+          "result": "pass",
+          "detail": "all three mentioned"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:06Z"
+      },
+      "digest": "52f49fa42ead3c72bc13497c0b645c4ea5fbf09ea4fabd1c35a350bbf0e2026f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-release-packaging-c747cbd-25069935",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "ci-release-pipeline",
+        "clean-consumer-install",
+        "package-archive-inspection",
+        "package-metadata-exports",
+        "versioning-changelog"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "release-packaging",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "e7c4566395a023ba",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:06Z",
+      "result": "fail",
+      "summary": "release packaging: 1 of 10 check(s) failed",
+      "failureReason": "failed: publish workflow",
+      "checks": [
+        {
+          "name": "name and version",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "MIT"
+        },
+        {
+          "name": "publishable",
+          "result": "pass",
+          "detail": "not private"
+        },
+        {
+          "name": "entry points declared",
+          "result": "pass",
+          "detail": "bin"
+        },
+        {
+          "name": "files allowlist",
+          "result": "pass",
+          "detail": "13 pattern(s)"
+        },
+        {
+          "name": "engines and repository metadata",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "version matches the registry target",
+          "result": "pass",
+          "detail": "package 2.0.0, target 2.0.0"
+        },
+        {
+          "name": "CHANGELOG top entry matches the version",
+          "result": "pass",
+          "detail": "top entry 2.0.0"
+        },
+        {
+          "name": "publish workflow",
+          "result": "fail",
+          "detail": "no workflow runs npm publish (1 workflow(s))"
+        },
+        {
+          "name": "npm pack contents",
+          "result": "not_run",
+          "detail": "execution is disabled for this run (pack runs the build)"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:06Z"
+      },
+      "digest": "ff44c65457b0595df23a3e0fdef2732685c3eb2e70ab178e099b1e033dc20bbc"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-secret-scan-c747cbd-6fc2ed2c",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "21f02d53d9ee2b55",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:06Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "135 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "d86349c5c7e4489a0ae6f5621d775269e2679c211c40f0d81d7968600320e816",
+          "ref": "3 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:06Z"
+      },
+      "digest": "1b240b47d7e92f5a468d31447c08b0bf4658bf08d22991bd0d8814f5b2fa365c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-build-test-c747cbd-6631f80e",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "719f81ece6b772db",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:05Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:05Z"
+      },
+      "digest": "5a026094e781927c8899d35ab15673f04ffc2cde6951c66e4f7901fb213069d2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-lint-format-types-c747cbd-449c5ae6",
+      "project": "one-small-mods-pack",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6073dc1db28759cd",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:05Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:05Z"
+      },
+      "digest": "66964ccc2de9ff09bb477d862719a27a2fab4a92dc1eba170a6de0432088fd4f"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-mods-pack-repo-structure-c747cbd-cae53d17",
+      "project": "one-small-mods-pack",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
+      "commitSha": "c747cbd6a9c3baddf2adca42798cd05f9511cef1",
+      "ref": "main",
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "75d29c0e9057f0b2",
+      "execute": false,
+      "executedAt": "2026-10-30T13:27:05Z",
+      "result": "pass",
+      "summary": "repository structure: 5 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-modspack@2.0.0"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "pass",
+          "detail": "present"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "0b1c3728f70464efd4033fb604a1adc7729dae506e1c4ffbac8f8ae90b013645",
+          "ref": "135 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/41063279932/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (workflow_dispatch)",
+        "toolchain": {
+          "node": "24.22.1",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2026-11-29T13:27:05Z"
+      },
+      "digest": "8fa53f2cbaad0a225f7ee1d92411f47900c2c588cf247c36831073698df68525"
     },
     {
       "schema": 1,
@@ -283,64 +3419,6 @@
         "expiresAt": "2026-11-26T01:48:54Z"
       },
       "digest": "1d841f5eb4638ed085279ae4e4549246077d5ee9ff82fde538509a8bb52b01e8"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-mods-pack-dependency-audit-80cc269-573eddb2",
-      "project": "one-small-mods-pack",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "acb2b6e65e1ad910",
-      "execute": true,
-      "executedAt": "2026-10-27T01:48:54Z",
-      "result": "pass",
-      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "npm audit",
-          "result": "pass",
-          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
-        }
-      ],
-      "artifacts": [
-        {
-          "name": "npm-audit.json",
-          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
-          "ref": null
-        }
-      ],
-      "reproduce": "npm audit --json --package-lock-only (at 80cc269)",
-      "details": {
-        "advisories": [],
-        "productionAudit": "not run"
-      },
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:48:54Z"
-      },
-      "digest": "0e6e0bc0626e9ae92e2f308074bc85aa5195779e703305f1895f2f1187eeaf2b"
     },
     {
       "schema": 1,
@@ -581,47 +3659,6 @@
         "expiresAt": "2026-11-26T01:48:54Z"
       },
       "digest": "93f444d30115bd889b9a4e2be8195a25648395603aa87e6e5ae48ad6c4924be6"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-fdd23412",
-      "project": "one-small-mods-pack",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "566b6f2ddb25b8be",
-      "execute": true,
-      "executedAt": "2026-10-27T01:48:53Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:48:53Z"
-      },
-      "digest": "1eb7109f61de50bbfe012505dc7d6747f744d10034ae6b82dad4f5e186c5d648"
     },
     {
       "schema": 1,
@@ -886,47 +3923,6 @@
     },
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-ci-results-80cc269-e9f8640e",
-      "project": "one-small-mods-pack",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "9f6bcc86824c8b32",
-      "execute": true,
-      "executedAt": "2026-10-27T00:58:04Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T00:58:04Z"
-      },
-      "digest": "34eb3bac624a5da8f5d68eaed6cf33061caea7d57036f62e89af869b904663c8"
-    },
-    {
-      "schema": 1,
       "id": "ev-one-small-mods-pack-compatibility-80cc269-9f4e6fcb",
       "project": "one-small-mods-pack",
       "gates": [
@@ -1148,60 +4144,6 @@
     },
     {
       "schema": 1,
-      "id": "ev-one-small-mods-pack-dependency-audit-80cc269-5aaa9dbf",
-      "project": "one-small-mods-pack",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "309f3cf31dd00b61",
-      "execute": true,
-      "executedAt": "2026-10-27T00:45:42Z",
-      "result": "pass",
-      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "npm audit",
-          "result": "pass",
-          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 67 packages"
-        }
-      ],
-      "artifacts": [
-        {
-          "name": "npm-audit.json",
-          "sha256": "0cf44ff6814be303a4ccb2181d69e204f7db4134abae30f7fd1300dcda875c89",
-          "ref": null
-        }
-      ],
-      "reproduce": "npm audit --json --package-lock-only (at 80cc269)",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T00:45:42Z"
-      },
-      "digest": "79affce323bfb613661cf723297330f6baf2568596b4edf6aa3349c1f78cc70b"
-    },
-    {
-      "schema": 1,
       "id": "ev-one-small-mods-pack-documentation-80cc269-c1d63737",
       "project": "one-small-mods-pack",
       "gates": [
@@ -1389,75 +4331,6 @@
         "expiresAt": "2026-11-26T00:45:41Z"
       },
       "digest": "c467ebf1eec334377a74b1778b6094556ff1bcd719351e82181edad7febb025f"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-mods-pack-build-test-80cc269-7a14a123",
-      "project": "one-small-mods-pack",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-mods-pack",
-      "commitSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-      "ref": "modspack-2-0",
-      "collector": {
-        "name": "build-test",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "9883b87bd673f741",
-      "execute": true,
-      "executedAt": "2026-10-27T00:45:38Z",
-      "result": "pass",
-      "summary": "build and test: 4 check(s) passed; 1 delegated to other collectors",
-      "failureReason": null,
-      "checks": [
-        {
-          "name": "build",
-          "result": "pass",
-          "detail": "> one-small-modspack@2.0.0 build\n> node scripts/build.mjs\nbuilt dist/modspack.mjs and dist/lib.mjs"
-        },
-        {
-          "name": "test:cli",
-          "result": "pass",
-          "detail": "# skipped 0\n# todo 0\n# duration_ms 8895.594003"
-        },
-        {
-          "name": "validate (plugin manifests)",
-          "result": "pass",
-          "detail": "  ❯ ./register.ts gating hook without .catch: classic.Stop\n  ❯ ./register.ts calls: $.fs.exists, $.fs.read (via check, readConfigFile), $.fs.stat, $.process.run (via dirtyFiles, runAxe, runEslint), $.ui.log (via readConfigFile), $.ui.status (via showStatus), $.ui.toast\n✔ Validation passed"
-        },
-        {
-          "name": "test (mod tests under the harness)",
-          "result": "pass",
-          "detail": " 23 pass\n 0 fail\nRan 23 tests across 1 file. [1.60s]"
-        },
-        {
-          "name": "windows job",
-          "result": "delegated",
-          "detail": "covered by the ci-results collector: native Windows checks run only on windows-latest in the project's CI"
-        }
-      ],
-      "artifacts": [],
-      "reproduce": "git clone https://github.com/WasteOfADrumBum/one-small-mods-pack && git -C <dir> checkout 80cc269ebb7c20aca5f6ca03214954726fb494f7 && npm ci --ignore-scripts && npm run build && npm run test:cli && npm run validate && npm test",
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T00:45:38Z"
-      },
-      "digest": "449372546aa714d86abf9f05b65afe2bb91eca3db4c3b61b6c0572e38dc1f657"
     },
     {
       "schema": 1,

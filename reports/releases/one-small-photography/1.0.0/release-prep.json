@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/release-preparation",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-11-25T17:42:13Z",
+  "asOf": "2026-12-21T06:51:13Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "b275d1d55255c448f8c38425a60cf87b7ff44610f7f0874140c06fa14a253f3a",
+  "registrySha256": "a1f0e74866ed999459c44ce02492eec90929328b6bbc31a3a3421a9cc715308e",
   "notice": "Draft preparation only. Nothing was published, tagged, deployed, merged or approved. Release authorization is manual and belongs to Joshua Small.",
   "project": {
     "id": "one-small-photography",
@@ -77,57 +77,80 @@
     "readiness": {
       "totalGates": 10,
       "applicableGates": 10,
-      "verifiedGates": 10,
-      "remainingGates": 0,
+      "verifiedGates": 0,
+      "remainingGates": 10,
       "byState": {
-        "verified": 10,
+        "verified": 0,
         "in_progress": 0,
         "not_started": 0,
         "blocked": 0,
         "not_applicable": 0,
-        "unknown_stale": 0
+        "unknown_stale": 10
       },
-      "percentage": 100,
+      "percentage": 0,
       "prePublication": {
         "applicable": 9,
-        "verified": 9
+        "verified": 0
       },
-      "blockingFindings": 0,
+      "blockingFindings": 11,
       "registryBlockers": 0,
       "missingIndependentVerification": [],
       "candidateMoved": false,
       "ownershipValid": true,
       "approvalRecorded": true,
-      "eligibility": "released",
-      "releaseReady": true
+      "eligibility": "not-eligible",
+      "releaseReady": false
     },
-    "eligibility": "released",
+    "eligibility": "not-eligible",
     "security": [
       {
         "id": "security-privacy-review",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: photo-release-record-d70f75f is 47 days old (window 30 days)",
+          "current evidence: photo-closeout-pr-22 is 48 days old (window 30 days)",
+          "current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+        ]
       }
     ],
     "accessibility": [
       {
         "id": "wcag-22-aa",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: photo-release-record-d70f75f is 47 days old (window 30 days)",
+          "current evidence: photo-closeout-pr-28 is 47 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+        ]
       },
       {
         "id": "keyboard-screen-reader",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+          "current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+        ]
       },
       {
         "id": "responsive-layouts",
-        "state": "verified",
+        "state": "unknown_stale",
         "provenance": "independent",
-        "missing": []
+        "missing": [
+          "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days)",
+          "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+          "current evidence: photo-release-record-d70f75f is 47 days old (window 30 days)",
+          "current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days)",
+          "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+        ]
       }
     ],
     "testAndCiEvidence": [
@@ -139,7 +162,7 @@
         "commitSha": "d70f75f04942f8026871c701a4b69460d088ae34",
         "verifiedAt": "2026-11-03T18:48:55Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/88#issuecomment-6612638149",
-        "stale": null
+        "stale": "one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days)"
       },
       {
         "id": "photo-ci-main",
@@ -149,7 +172,7 @@
         "commitSha": "2471b183c9886f3a1a6d148588e99fba21ceabb1",
         "verifiedAt": "2026-10-22T16:33:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/39043021690",
-        "stale": "photo-ci-main is 34 days old (window 30 days)"
+        "stale": "photo-ci-main is 59 days old (window 30 days)"
       },
       {
         "id": "photo-ci-run-c850853",
@@ -159,7 +182,7 @@
         "commitSha": "c850853c0ffd16042941c5030e273b47f17a0cdf",
         "verifiedAt": "2026-11-02T21:30:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/41497803452",
-        "stale": null
+        "stale": "photo-ci-run-c850853 is 48 days old (window 30 days)"
       },
       {
         "id": "photo-ci-run-d70f75f",
@@ -169,7 +192,7 @@
         "commitSha": "d70f75f04942f8026871c701a4b69460d088ae34",
         "verifiedAt": "2026-11-03T17:00:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/41676021387",
-        "stale": null
+        "stale": "photo-ci-run-d70f75f is 47 days old (window 30 days)"
       },
       {
         "id": "photo-ci-run-e3bc6d2",
@@ -179,7 +202,7 @@
         "commitSha": "e3bc6d20844f460eeb0ec6159e8946cda7bcd2ed",
         "verifiedAt": "2026-11-02T23:00:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/41535743335",
-        "stale": null
+        "stale": "photo-ci-run-e3bc6d2 is 48 days old (window 30 days)"
       },
       {
         "id": "photo-smoke-run-c850853",
@@ -189,12 +212,220 @@
         "commitSha": "c850853c0ffd16042941c5030e273b47f17a0cdf",
         "verifiedAt": "2026-11-02T21:30:00Z",
         "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/41498801968",
-        "stale": null
+        "stale": "photo-smoke-run-c850853 is 48 days old (window 30 days)"
       }
     ],
     "blockers": {
       "merge": [],
-      "release": [],
+      "release": [
+        {
+          "id": "auto-critical-workflows-unverified",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "workflow",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "description": "Critical workflows are not independently verified (critical-workflows).",
+          "evidenceRefs": [],
+          "rule": "critical workflow gates must be verified before release",
+          "action": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+        },
+        {
+          "id": "auto-stale-automated-checks",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "description": "automated-checks: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-ci-main is 59 days old (window 30 days); current evidence: photo-ci-run-c850853 is 48 days old (window 30 days); current evidence: photo-ci-run-e3bc6d2 is 48 days old (window 30 days); current evidence: photo-ci-run-d70f75f is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-ci-main",
+            "photo-ci-run-c850853",
+            "photo-ci-run-e3bc6d2",
+            "photo-ci-run-d70f75f",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-critical-workflows",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "description": "critical-workflows: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: one-small-photography-owner-report-2026-11-02 is 48 days old (window 30 days); current evidence: photo-smoke-run-c850853 is 48 days old (window 30 days); current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "one-small-photography-owner-report-2026-11-02",
+            "photo-smoke-run-c850853",
+            "photo-release-record-d70f75f",
+            "photo-owner-report-2026-11-03",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-documentation-accurate",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "documentation-accurate"
+          ],
+          "description": "documentation-accurate: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-release-record-d70f75f",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-keyboard-screen-reader",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "keyboard-screen-reader"
+          ],
+          "description": "keyboard-screen-reader: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-owner-report-2026-11-03",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-no-release-blockers",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "no-release-blockers"
+          ],
+          "description": "no-release-blockers: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-production-deployment",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "production-deployment"
+          ],
+          "description": "production-deployment: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-vercel-e3bc6d2 is 48 days old (window 30 days); current evidence: one-small-photography-vercel-c850853 is 48 days old (window 30 days); current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-vercel-e3bc6d2",
+            "one-small-photography-vercel-c850853",
+            "photo-release-record-d70f75f",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-responsive-layouts",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "responsive-layouts"
+          ],
+          "description": "responsive-layouts: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-release-record-d70f75f",
+            "photo-owner-report-2026-11-03",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-scope-complete",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "description": "scope-complete: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); current evidence: photo-closeout-pr-29 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-release-record-d70f75f",
+            "photo-closeout-pr-29",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-security-privacy-review",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "security-privacy-review"
+          ],
+          "description": "security-privacy-review: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); current evidence: photo-closeout-pr-22 is 48 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-release-record-d70f75f",
+            "photo-closeout-pr-22",
+            "photo-owner-report-2026-11-03",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-wcag-22-aa",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "wcag-22-aa"
+          ],
+          "description": "wcag-22-aa: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 47 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 47 days old (window 30 days); current evidence: photo-closeout-pr-28 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+          "evidenceRefs": [
+            "photo-release-record-d70f75f",
+            "photo-closeout-pr-28",
+            "one-small-photography-owner-final-verification-2026-11-03"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+        }
+      ],
       "postRelease": [
         {
           "id": "enhancement-1",
@@ -208,7 +439,151 @@
         }
       ]
     },
-    "nextActions": [],
+    "nextActions": [
+      {
+        "rank": 1,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-critical-workflows-unverified",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "critical-workflows"
+        ],
+        "text": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
+        "summary": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+      },
+      {
+        "rank": 2,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-automated-checks",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "automated-checks"
+        ],
+        "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 3,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-critical-workflows",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "critical-workflows"
+        ],
+        "text": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 4,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-documentation-accurate",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "documentation-accurate"
+        ],
+        "text": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 5,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-keyboard-screen-reader",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "keyboard-screen-reader"
+        ],
+        "text": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 6,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-no-release-blockers",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "no-release-blockers"
+        ],
+        "text": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 7,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-production-deployment",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "production-deployment"
+        ],
+        "text": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 8,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-responsive-layouts",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "responsive-layouts"
+        ],
+        "text": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 9,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-scope-complete",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "scope-complete"
+        ],
+        "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 10,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-security-privacy-review",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "security-privacy-review"
+        ],
+        "text": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 11,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-wcag-22-aa",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "wcag-22-aa"
+        ],
+        "text": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+      }
+    ],
     "rollback": {
       "guidance": "Promote the previous production deployment in the hosting provider (for Vercel, the previous deployment), then revert the merge on main. See standards/release.md#rollback-and-recovery.",
       "gates": []
@@ -227,8 +602,8 @@
         "done": true
       },
       {
-        "item": "Every applicable pre-publication gate independently verified on current evidence (9/9)",
-        "done": true
+        "item": "Every applicable pre-publication gate independently verified on current evidence (0/9)",
+        "done": false
       },
       {
         "item": "No open merge blockers",
@@ -236,7 +611,7 @@
       },
       {
         "item": "No open release blockers other than the approval itself",
-        "done": true
+        "done": false
       },
       {
         "item": "Changelog and release notes reviewed against verified evidence (drafts below are unverified)",
@@ -250,7 +625,7 @@
       },
       {
         "item": "After the authorized publication or deployment: post-publication gates verified (production-deployment)",
-        "done": true
+        "done": false
       },
       {
         "item": "Registry updated by PR: currentVersion, releaseStatus released, lifecycle maintenance",
@@ -339,7 +714,48 @@
     "changelog": null,
     "limitations": {
       "registryMissingEvidence": [],
-      "unverifiedGateNotes": [],
+      "unverifiedGateNotes": [
+        {
+          "gate": "scope-complete",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "automated-checks",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "security-privacy-review",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "wcag-22-aa",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "keyboard-screen-reader",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "responsive-layouts",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "critical-workflows",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "production-deployment",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "documentation-accurate",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        },
+        {
+          "gate": "no-release-blockers",
+          "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+        }
+      ],
       "changelogKnownLimitations": null
     }
   }
