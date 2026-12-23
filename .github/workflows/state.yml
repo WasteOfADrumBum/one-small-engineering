@@ -25,13 +25,33 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 22
+      # Read-only installation token of the sync GitHub App; it replaced the SYNC_READER_TOKEN
+      # personal access token (docs/sync-setup.md#private-projects). Minted only on main, only when
+      # the registry lists a non-public project, for exactly those repositories, with read
+      # permissions only; masked and revoked when the job ends. If it cannot be minted the job goes
+      # on with the job token, and a private project reports needs-reader-token / not readable.
+      - id: private
+        name: Private projects to read
+        run: node scripts/sync/private-repos.mjs >> "$GITHUB_OUTPUT"
+      - id: reader
+        name: Sync App read-only token
+        if: github.ref == 'refs/heads/main' && vars.SYNC_APP_CLIENT_ID != '' && steps.private.outputs.repos != ''
+        continue-on-error: true
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        with:
+          client-id: ${{ vars.SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SYNC_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ steps.private.outputs.repos }}
+          permission-contents: read
+          permission-pull-requests: read
       - name: Aggregate project state
         env:
-          # The reader token (read-only) lets the private AI Workforce repository be read.
-          GITHUB_TOKEN: ${{ secrets.SYNC_READER_TOKEN || github.token }}
+          # The App's read-only token also reads a private project the App is installed on.
+          GITHUB_TOKEN: ${{ steps.reader.outputs.token || github.token }}
         run: node scripts/state/cli.mjs aggregate --out out/state
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:

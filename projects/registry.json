@@ -1,7 +1,7 @@
 {
   "$schema": "./registry.schema.json",
   "schemaVersion": "1.3.0",
-  "lastUpdatedAt": "2026-12-02T05:03:19Z",
+  "lastUpdatedAt": "2026-12-23T18:27:14Z",
   "approvalOwner": "Joshua Small",
   "gateCatalog": {
     "showcase": [
@@ -74,9 +74,9 @@
       "productionUrl": "https://one-small-mods-pack.vercel.app",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "734188e8eec3ab268c6b600c7aad663d36569de2",
+        "headSha": "785ac29fb8f281e3ef39cdeffb2938da8def6a79",
         "archived": false,
-        "observedAt": "2026-11-20T04:18:43Z",
+        "observedAt": "2026-12-22T18:20:07Z",
         "visibility": "public",
         "latestTag": {
           "name": "v2.0.0",
@@ -86,14 +86,14 @@
         "package": {
           "status": "observed",
           "name": "one-small-modspack",
-          "version": "2.0.0",
+          "version": "2.0.1",
           "private": false
         }
       },
       "openPullRequests": [],
       "release": {
         "currentVersion": "2.0.0",
-        "currentVersionSource": "one-small-modspack 2.0.0 on npm (dist-tag latest, provenance) from one-small-mods-pack 03ab44a, approved by Joshua Small on 2026-11-11 (evidence msp-owner-final-verification-2026-11-11). No git tag or GitHub release yet.",
+        "currentVersionSource": "one-small-modspack 2.0.0 on npm (dist-tag latest, provenance) from one-small-mods-pack 03ab44a, approved by Joshua Small on 2026-11-11 (evidence msp-owner-final-verification-2026-11-11). Git tag v2.0.0 and GitHub release v2.0.0 point at 03ab44a (evidence msp-tag-release-v2-0-0).",
         "targetVersion": "2.0.0",
         "releaseStatus": "released",
         "scopeDocument": "https://github.com/WasteOfADrumBum/one-small-mods-pack/blob/03ab44a4f4be78e8298371eaabdb4d35cf1874a0/release/2.0.0/tracker.md",
@@ -221,7 +221,7 @@
             "gates": []
           }
         ],
-        "nextAction": "Owner, optional: GitHub release v2.0.0 and the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
+        "nextAction": "Owner, optional: the documentation website deploy; delete the one-day npm token; set up npm trusted publishing at the next release. Deferred checks (manual accessibility rows and P1-P3) remain to be performed.",
         "enhancements": [
           "Plugin icon artwork and plugin-directory submission (not needed for npm or local use); ModsPack ROADMAP.md R1.",
           "Live Codex, Copilot and Gemini CLI enforcement evidence; ModsPack ROADMAP.md R2.",
@@ -446,28 +446,38 @@
           "eventKey": "one-small-mods-pack:release:v2-0-0"
         },
         {
-          "id": "sync-one-small-mods-pack-run-checkpoint-yml-734188e-kisfgkm-1",
-          "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/44671788454",
-          "commitSha": "734188e8eec3ab268c6b600c7aad663d36569de2",
-          "verifiedAt": "2026-11-20T04:03:49Z",
-          "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 734188e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
-          "recordedBy": "One Small Engineering Sync",
-          "origin": "sync",
-          "eventKey": "one-small-mods-pack:workflow_run:checkpoint.yml/734188e/kisfgkm/1"
+          "id": "msp-tag-release-v2-0-0",
+          "type": "release",
+          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/releases/tag/v2.0.0",
+          "commitSha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "Tag v2.0.0 resolves to commit 03ab44a, the published npm 2.0.0 commit, and GitHub release v2.0.0 was published on 2026-11-11 (read from the GitHub API on 2026-12-19). Corrects the 'no git tag or GitHub release yet' text.",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
         },
         {
-          "id": "sync-one-small-mods-pack-run-ci-yml-734188e-kisfgnr-1",
+          "id": "sync-one-small-mods-pack-run-checkpoint-yml-785ac29-nhm9sw0-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/44671788567",
-          "commitSha": "734188e8eec3ab268c6b600c7aad663d36569de2",
-          "verifiedAt": "2026-11-20T04:07:03Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/51131327616",
+          "commitSha": "785ac29fb8f281e3ef39cdeffb2938da8def6a79",
+          "verifiedAt": "2026-12-22T18:06:03Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 734188e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 785ac29 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-mods-pack:workflow_run:ci.yml/734188e/kisfgnr/1"
+          "eventKey": "one-small-mods-pack:workflow_run:checkpoint.yml/785ac29/nhm9sw0/1"
+        },
+        {
+          "id": "sync-one-small-mods-pack-run-ci-yml-785ac29-nhm9syf-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/one-small-mods-pack/actions/runs/51131327703",
+          "commitSha": "785ac29fb8f281e3ef39cdeffb2938da8def6a79",
+          "verifiedAt": "2026-12-22T18:07:59Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 785ac29 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "one-small-mods-pack:workflow_run:ci.yml/785ac29/nhm9syf/1"
         }
       ],
       "releaseGates": [
@@ -710,8 +720,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1413933787,
-        "lastSyncedAt": "2026-11-20T04:18:43Z",
-        "lastSyncedHead": "734188e8eec3ab268c6b600c7aad663d36569de2",
+        "lastSyncedAt": "2026-12-22T18:20:07Z",
+        "lastSyncedHead": "785ac29fb8f281e3ef39cdeffb2938da8def6a79",
         "configSource": "defaults"
       }
     },
@@ -725,9 +735,9 @@
       "productionUrl": "https://one-small-ui.vercel.app",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
+        "headSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
         "archived": false,
-        "observedAt": "2026-11-20T04:20:33Z",
+        "observedAt": "2026-12-22T18:18:13Z",
         "visibility": "public",
         "latestTag": {
           "name": "v0.6.0",
@@ -741,7 +751,22 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 85,
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/pull/85",
+          "title": "feat(icons): add BotOffIcon",
+          "headSha": "84e675f8c8e1977f2370e2a40b849460f4905ba1",
+          "draft": false
+        },
+        {
+          "number": 88,
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/pull/88",
+          "title": "deps: Bump the dev-tooling group across 1 directory with 10 updates",
+          "headSha": "42e98fdf445130315dd959a5f2a6dd7338a9c4a2",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": "0.6.0",
         "currentVersionSource": "npm @onesmall/ui 0.6.0 and GitHub release v0.6.0 (evidence sync-one-small-ui-release-v0-6-0), approved by Joshua Small on 2026-11-11 (evidence ui-owner-final-verification-2026-11-11).",
@@ -941,52 +966,64 @@
           "recordedBy": "Joshua Small"
         },
         {
-          "id": "sync-one-small-ui-run-checkpoint-yml-1277cd9-kisqsya-1",
+          "id": "sync-one-small-ui-run-checkpoint-yml-95bd12e-nhm8llu-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/44672317714",
-          "commitSha": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
-          "verifiedAt": "2026-11-20T04:07:59Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/51131271522",
+          "commitSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
+          "verifiedAt": "2026-12-22T18:06:24Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 1277cd9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 95bd12e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-ui:workflow_run:checkpoint.yml/1277cd9/kisqsya/1"
+          "eventKey": "one-small-ui:workflow_run:checkpoint.yml/95bd12e/nhm8llu/1"
         },
         {
-          "id": "sync-one-small-ui-run-ci-yml-1277cd9-kisqsx6-1",
+          "id": "sync-one-small-ui-run-ci-yml-95bd12e-nhm8ll1-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/44672317674",
-          "commitSha": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
-          "verifiedAt": "2026-11-20T04:17:31Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/51131271493",
+          "commitSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
+          "verifiedAt": "2026-12-22T18:09:59Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 1277cd9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 95bd12e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-ui:workflow_run:ci.yml/1277cd9/kisqsx6/1"
+          "eventKey": "one-small-ui:workflow_run:ci.yml/95bd12e/nhm8ll1/1"
         },
         {
-          "id": "sync-one-small-ui-run-codeql-yml-1277cd9-kisqszq-1",
+          "id": "sync-one-small-ui-run-codeql-yml-95bd12e-nhm8lmj-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/44672317766",
-          "commitSha": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
-          "verifiedAt": "2026-11-20T04:08:54Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/51131271547",
+          "commitSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
+          "verifiedAt": "2026-12-22T18:07:14Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow codeql.yml (\"CodeQL\") concluded success on main at 1277cd9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow codeql.yml (\"CodeQL\") concluded success on main at 95bd12e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-ui:workflow_run:codeql.yml/1277cd9/kisqszq/1"
+          "eventKey": "one-small-ui:workflow_run:codeql.yml/95bd12e/nhm8lmj/1"
         },
         {
-          "id": "sync-one-small-ui-run-docs-smoke-yml-1277cd9-kisrykc-1",
+          "id": "sync-one-small-ui-run-docs-smoke-yml-95bd12e-nhmjtzf-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/44672371644",
-          "commitSha": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
-          "verifiedAt": "2026-11-20T04:09:04Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/51131795595",
+          "commitSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
+          "verifiedAt": "2026-12-22T18:09:10Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow docs-smoke.yml (\"Docs smoke\") concluded success on main at 1277cd9 (deployment_status event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow docs-smoke.yml (\"Docs smoke\") concluded success on main at 95bd12e (deployment_status event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-ui:workflow_run:docs-smoke.yml/1277cd9/kisrykc/1"
+          "eventKey": "one-small-ui:workflow_run:docs-smoke.yml/95bd12e/nhmjtzf/1"
+        },
+        {
+          "id": "sync-one-small-ui-run-modspack-yml-95bd12e-nhm8lo1-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ui/actions/runs/51131271601",
+          "commitSha": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
+          "verifiedAt": "2026-12-22T18:07:16Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at 95bd12e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "one-small-ui:workflow_run:modspack.yml/95bd12e/nhm8lo1/1"
         }
       ],
       "releaseGates": [
@@ -1238,8 +1275,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1411378047,
-        "lastSyncedAt": "2026-11-20T04:20:33Z",
-        "lastSyncedHead": "1277cd963cbe8bc96cbd1fe02efa9feb254c08bb",
+        "lastSyncedAt": "2026-12-22T18:18:13Z",
+        "lastSyncedHead": "95bd12e54b84833bc4bc60be5396fe3ec6842849",
         "configSource": "defaults"
       }
     },
@@ -1253,9 +1290,9 @@
       "productionUrl": "https://onesmall.company",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
+        "headSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
         "archived": false,
-        "observedAt": "2026-11-21T12:28:00Z",
+        "observedAt": "2026-12-23T18:22:52Z",
         "visibility": "public",
         "latestTag": null,
         "package": {
@@ -1265,7 +1302,22 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 74,
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/74",
+          "title": "Bump the actions group with 2 updates",
+          "headSha": "579b684261b9467a9384d2edbf2b993992856473",
+          "draft": false
+        },
+        {
+          "number": 75,
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/75",
+          "title": "Bump the minor-and-patch group with 6 updates",
+          "headSha": "619e4e2a3f9137f1ce241f135d57e1708614b66d",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": "1.0.0",
         "currentVersionSource": "Production showcase release 1.0.0 approved by Joshua Small (evidence personal-portfolio-owner-final-verification-2026-11-03). Website release; no npm publication or GitHub tag is claimed.",
@@ -1490,52 +1542,64 @@
           "recordedBy": "Joshua Small"
         },
         {
-          "id": "sync-personal-portfolio-run-checkpoint-yml-f81e306-kisf4fb-1",
+          "id": "sync-personal-portfolio-run-checkpoint-yml-a2fa562-nhm6rrs-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/44671772711",
-          "commitSha": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
-          "verifiedAt": "2026-11-20T04:03:24Z",
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/51131186200",
+          "commitSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
+          "verifiedAt": "2026-12-22T18:05:09Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at f81e306 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at a2fa562 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "personal-portfolio:workflow_run:checkpoint.yml/f81e306/kisf4fb/1"
+          "eventKey": "personal-portfolio:workflow_run:checkpoint.yml/a2fa562/nhm6rrs/1"
         },
         {
-          "id": "sync-personal-portfolio-run-ci-yml-f81e306-kisf4fa-1",
+          "id": "sync-personal-portfolio-run-ci-yml-a2fa562-nhm6rrb-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/44671772710",
-          "commitSha": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
-          "verifiedAt": "2026-11-20T04:06:50Z",
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/51131186183",
+          "commitSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
+          "verifiedAt": "2026-12-22T18:08:03Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at f81e306 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at a2fa562 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "personal-portfolio:workflow_run:ci.yml/f81e306/kisf4fa/1"
+          "eventKey": "personal-portfolio:workflow_run:ci.yml/a2fa562/nhm6rrb/1"
         },
         {
-          "id": "sync-personal-portfolio-run-codeql-yml-f81e306-kisf4fw-1",
+          "id": "sync-personal-portfolio-run-codeql-yml-a2fa562-nhm6rqe-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/44671772732",
-          "commitSha": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
-          "verifiedAt": "2026-11-20T04:04:26Z",
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/51131186150",
+          "commitSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
+          "verifiedAt": "2026-12-22T18:06:10Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow codeql.yml (\"CodeQL\") concluded success on main at f81e306 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow codeql.yml (\"CodeQL\") concluded success on main at a2fa562 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "personal-portfolio:workflow_run:codeql.yml/f81e306/kisf4fw/1"
+          "eventKey": "personal-portfolio:workflow_run:codeql.yml/a2fa562/nhm6rqe/1"
         },
         {
-          "id": "sync-personal-portfolio-run-production-yml-f81e306-kmmg5ke-1",
+          "id": "sync-personal-portfolio-run-modspack-yml-a2fa562-nhm6rp3-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/44903607854",
-          "commitSha": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
-          "verifiedAt": "2026-11-21T12:23:34Z",
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/51131186103",
+          "commitSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
+          "verifiedAt": "2026-12-22T18:05:44Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow production.yml (\"Production verification\") concluded success on main at f81e306 (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at a2fa562 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "personal-portfolio:workflow_run:production.yml/f81e306/kmmg5ke/1"
+          "eventKey": "personal-portfolio:workflow_run:modspack.yml/a2fa562/nhm6rp3/1"
+        },
+        {
+          "id": "sync-personal-portfolio-run-production-yml-a2fa562-nm5gr1n-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/actions/runs/51405429227",
+          "commitSha": "a2fa56205e2add8c49e84466a19b535ede65b374",
+          "verifiedAt": "2026-12-23T18:21:31Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow production.yml (\"Production verification\") concluded success on main at a2fa562 (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "personal-portfolio:workflow_run:production.yml/a2fa562/nm5gr1n/1"
         }
       ],
       "releaseGates": [
@@ -1666,8 +1730,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1406067959,
-        "lastSyncedAt": "2026-11-21T12:28:00Z",
-        "lastSyncedHead": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
+        "lastSyncedAt": "2026-12-23T18:22:52Z",
+        "lastSyncedHead": "a2fa56205e2add8c49e84466a19b535ede65b374",
         "configSource": "defaults"
       }
     },
@@ -1681,9 +1745,9 @@
       "productionUrl": "https://studio.onesmall.company",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "fb092abec418c05bfc3ad6ee641e2b70ff0ec9a6",
+        "headSha": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
         "archived": false,
-        "observedAt": "2026-11-21T12:29:56Z",
+        "observedAt": "2026-12-23T18:27:14Z",
         "visibility": "public",
         "latestTag": null,
         "package": {
@@ -1693,7 +1757,15 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 56,
+          "url": "https://github.com/WasteOfADrumBum/one-small-studio/pull/56",
+          "title": "ci: Bump the actions group with 2 updates",
+          "headSha": "3e3e7312912fa2d8fb72c8dc9ff48911625c7acf",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": "1.0.0",
         "currentVersionSource": "Production showcase release 1.0.0 approved by Joshua Small (evidence one-small-studio-owner-final-verification-2026-11-03). Website release; no npm publication or GitHub tag is claimed.",
@@ -1873,40 +1945,52 @@
           "recordedBy": "Joshua Small"
         },
         {
-          "id": "sync-one-small-studio-run-checkpoint-yml-fb092ab-kisen35-1",
+          "id": "sync-one-small-studio-run-checkpoint-yml-c2d3ceb-nhm7bo8-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/44671750241",
-          "commitSha": "fb092abec418c05bfc3ad6ee641e2b70ff0ec9a6",
-          "verifiedAt": "2026-11-20T04:03:09Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/51131211992",
+          "commitSha": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
+          "verifiedAt": "2026-12-22T18:05:17Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at fb092ab (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at c2d3ceb (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-studio:workflow_run:checkpoint.yml/fb092ab/kisen35/1"
+          "eventKey": "one-small-studio:workflow_run:checkpoint.yml/c2d3ceb/nhm7bo8/1"
         },
         {
-          "id": "sync-one-small-studio-run-ci-yml-fb092ab-kisen4d-1",
+          "id": "sync-one-small-studio-run-ci-yml-c2d3ceb-nhm7bs4-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/44671750285",
-          "commitSha": "fb092abec418c05bfc3ad6ee641e2b70ff0ec9a6",
-          "verifiedAt": "2026-11-20T04:05:44Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/51131212132",
+          "commitSha": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
+          "verifiedAt": "2026-12-22T18:07:47Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at fb092ab (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at c2d3ceb (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-studio:workflow_run:ci.yml/fb092ab/kisen4d/1"
+          "eventKey": "one-small-studio:workflow_run:ci.yml/c2d3ceb/nhm7bs4/1"
         },
         {
-          "id": "sync-one-small-studio-run-smoke-yml-fb092ab-kmmipas-1",
+          "id": "sync-one-small-studio-run-modspack-yml-c2d3ceb-nhm7bpc-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/44903726740",
-          "commitSha": "fb092abec418c05bfc3ad6ee641e2b70ff0ec9a6",
-          "verifiedAt": "2026-11-21T12:25:21Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/51131212032",
+          "commitSha": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
+          "verifiedAt": "2026-12-22T18:05:51Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow smoke.yml (\"Production smoke\") concluded success on main at fb092ab (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at c2d3ceb (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-studio:workflow_run:smoke.yml/fb092ab/kmmipas/1"
+          "eventKey": "one-small-studio:workflow_run:modspack.yml/c2d3ceb/nhm7bpc/1"
+        },
+        {
+          "id": "sync-one-small-studio-run-smoke-yml-c2d3ceb-nm5nm07-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/one-small-studio/actions/runs/51405749287",
+          "commitSha": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
+          "verifiedAt": "2026-12-23T18:24:00Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow smoke.yml (\"Production smoke\") concluded success on main at c2d3ceb (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "one-small-studio:workflow_run:smoke.yml/c2d3ceb/nm5nm07/1"
         }
       ],
       "releaseGates": [
@@ -2035,8 +2119,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1410748339,
-        "lastSyncedAt": "2026-11-21T12:29:56Z",
-        "lastSyncedHead": "fb092abec418c05bfc3ad6ee641e2b70ff0ec9a6",
+        "lastSyncedAt": "2026-12-23T18:27:14Z",
+        "lastSyncedHead": "c2d3ceba7f95d2dd210341609e24c3d1470fad87",
         "configSource": "defaults"
       }
     },
@@ -2050,9 +2134,9 @@
       "productionUrl": "https://photo.onesmall.company",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "336a192ec48da36eb60c71013f39bdd7554ce3c3",
+        "headSha": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
         "archived": false,
-        "observedAt": "2026-11-20T18:31:55Z",
+        "observedAt": "2026-12-23T18:18:04Z",
         "visibility": "public",
         "latestTag": null,
         "package": {
@@ -2062,7 +2146,15 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 78,
+          "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/78",
+          "title": "Bump the actions group with 2 updates",
+          "headSha": "3ee8fdfba12506721641f1b96cfef9937c076196",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": "1.0.0",
         "currentVersionSource": "Production showcase release 1.0.0 approved by Joshua Small (evidence one-small-photography-owner-final-verification-2026-11-03). Website release; no npm publication or GitHub tag is claimed.",
@@ -2279,40 +2371,52 @@
           "recordedBy": "Joshua Small"
         },
         {
-          "id": "sync-one-small-photography-run-checkpoint-yml-336a192-kisfb3u-1",
+          "id": "sync-one-small-photography-run-checkpoint-yml-dcd4bf9-nhm7vbf-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/44671781370",
-          "commitSha": "336a192ec48da36eb60c71013f39bdd7554ce3c3",
-          "verifiedAt": "2026-11-20T04:03:42Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/51131237451",
+          "commitSha": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
+          "verifiedAt": "2026-12-22T18:05:26Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 336a192 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at dcd4bf9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-photography:workflow_run:checkpoint.yml/336a192/kisfb3u/1"
+          "eventKey": "one-small-photography:workflow_run:checkpoint.yml/dcd4bf9/nhm7vbf/1"
         },
         {
-          "id": "sync-one-small-photography-run-ci-yml-336a192-kisfb5s-1",
+          "id": "sync-one-small-photography-run-ci-yml-dcd4bf9-nhm7v3s-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/44671781440",
-          "commitSha": "336a192ec48da36eb60c71013f39bdd7554ce3c3",
-          "verifiedAt": "2026-11-20T04:06:10Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/51131237176",
+          "commitSha": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
+          "verifiedAt": "2026-12-22T18:07:54Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 336a192 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at dcd4bf9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-photography:workflow_run:ci.yml/336a192/kisfb5s/1"
+          "eventKey": "one-small-photography:workflow_run:ci.yml/dcd4bf9/nhm7v3s/1"
         },
         {
-          "id": "sync-one-small-photography-run-production-smoke-yml-336a192-kjyzgkj-1",
+          "id": "sync-one-small-photography-run-modspack-yml-dcd4bf9-nhm7vfn-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/44743265443",
-          "commitSha": "336a192ec48da36eb60c71013f39bdd7554ce3c3",
-          "verifiedAt": "2026-11-20T13:20:56Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/51131237603",
+          "commitSha": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
+          "verifiedAt": "2026-12-22T18:06:08Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow production-smoke.yml (\"Production smoke\") concluded success on main at 336a192 (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at dcd4bf9 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-photography:workflow_run:production-smoke.yml/336a192/kjyzgkj/1"
+          "eventKey": "one-small-photography:workflow_run:modspack.yml/dcd4bf9/nhm7vfn/1"
+        },
+        {
+          "id": "sync-one-small-photography-run-production-smoke-yml-dcd4bf9-nl3s43r-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/one-small-photography/actions/runs/51342133959",
+          "commitSha": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
+          "verifiedAt": "2026-12-23T13:20:30Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow production-smoke.yml (\"Production smoke\") concluded success on main at dcd4bf9 (schedule event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "one-small-photography:workflow_run:production-smoke.yml/dcd4bf9/nl3s43r/1"
         }
       ],
       "releaseGates": [
@@ -2446,8 +2550,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1406355122,
-        "lastSyncedAt": "2026-11-20T18:31:55Z",
-        "lastSyncedHead": "336a192ec48da36eb60c71013f39bdd7554ce3c3",
+        "lastSyncedAt": "2026-12-23T18:18:04Z",
+        "lastSyncedHead": "dcd4bf917128f1cab8cc04c59dd29d30ee7be12a",
         "configSource": "defaults"
       }
     },
@@ -2461,11 +2565,15 @@
       "productionUrl": "https://taskforge-alpha-six.vercel.app",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "bde52edc7aef87d18541b98e2b402c036e54c76b",
+        "headSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
         "archived": false,
-        "observedAt": "2026-11-20T04:29:45Z",
+        "observedAt": "2026-12-23T18:25:01Z",
         "visibility": "public",
-        "latestTag": null,
+        "latestTag": {
+          "name": "v1.0.0",
+          "version": "1.0.0",
+          "commitSha": "f7810c7410fc1209dd8814e16759badd98b80f01"
+        },
         "package": {
           "status": "observed",
           "name": "taskforge",
@@ -2473,10 +2581,46 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 93,
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/93",
+          "title": "deps: bump @types/node from 22.20.4 to 26.6.12",
+          "headSha": "c3fc98eb5f00a65c13a89b141c89f921cfb74d35",
+          "draft": false
+        },
+        {
+          "number": 94,
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/94",
+          "title": "deps: bump web-vitals from 4.2.4 to 6.2.3",
+          "headSha": "543d75b0675ab452ec0ad3fb484bb0b0cb05f690",
+          "draft": false
+        },
+        {
+          "number": 95,
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/95",
+          "title": "deps: bump @eslint/js from 9.39.5 to 10.0.1",
+          "headSha": "2a136e502e571b66c8fa14981888ed8efd0eacb4",
+          "draft": false
+        },
+        {
+          "number": 96,
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/96",
+          "title": "deps: bump concurrently from 9.2.4 to 10.1.0",
+          "headSha": "d07a67479f0df5c9757f79c63b7bf4d968c7a501",
+          "draft": false
+        },
+        {
+          "number": 102,
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/102",
+          "title": "deps: bump the minor-and-patch group across 1 directory with 27 updates",
+          "headSha": "3e65741a2c35b9aa1f2b2f6e80f18e4eca775cd8",
+          "draft": false
+        }
+      ],
       "release": {
-        "currentVersion": null,
-        "currentVersionSource": "No tags, releases or package version. Delivery is tracked by phase and KAN ticket in docs/roadmap.md and CHANGELOG.md (Unreleased).",
+        "currentVersion": "1.0.0",
+        "currentVersionSource": "GitHub release v1.0.0, recorded by One Small Engineering Sync (evidence sync-taskforge-release-v1-0-0)",
         "targetVersion": "1.0.0",
         "releaseStatus": "in_progress",
         "scopeDocument": "https://github.com/WasteOfADrumBum/TaskForge/blob/57d0b6fc3f6333e6f6ff737f8a24a558b9099843/docs/phases/phase-3-knowledge.md",
@@ -2650,16 +2794,40 @@
           "recordedBy": "Claude Code (TaskForge builder, Claude Duet thread)"
         },
         {
-          "id": "sync-taskforge-run-ci-yml-bde52ed-kiskctd-1",
-          "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/44672016865",
-          "commitSha": "bde52edc7aef87d18541b98e2b402c036e54c76b",
-          "verifiedAt": "2026-11-20T04:12:34Z",
-          "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at bde52ed (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "id": "sync-taskforge-release-v1-0-0",
+          "type": "release",
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/releases/tag/v1.0.0",
+          "commitSha": "f7810c7410fc1209dd8814e16759badd98b80f01",
+          "verifiedAt": "2026-12-02T04:53:24Z",
+          "result": "informational",
+          "description": "Automated observation: GitHub release v1.0.0 published at f7810c7 on main. Distribution and artifact checks remain manual.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "taskforge:workflow_run:ci.yml/bde52ed/kiskctd/1"
+          "eventKey": "taskforge:release:v1-0-0"
+        },
+        {
+          "id": "sync-taskforge-run-ci-yml-fbe1b1e-n9kh333-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50644578783",
+          "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
+          "verifiedAt": "2026-12-20T15:40:27Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at fbe1b1e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "taskforge:workflow_run:ci.yml/fbe1b1e/n9kh333/1"
+        },
+        {
+          "id": "sync-taskforge-run-modspack-yml-fbe1b1e-n9kh32v-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/50644578775",
+          "commitSha": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
+          "verifiedAt": "2026-12-20T15:36:56Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at fbe1b1e (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "taskforge:workflow_run:modspack.yml/fbe1b1e/n9kh32v/1"
         }
       ],
       "releaseGates": [
@@ -2834,8 +3002,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 962181990,
-        "lastSyncedAt": "2026-11-20T04:29:45Z",
-        "lastSyncedHead": "bde52edc7aef87d18541b98e2b402c036e54c76b",
+        "lastSyncedAt": "2026-12-23T18:25:01Z",
+        "lastSyncedHead": "fbe1b1eca8065a9932e60ef5a4360f4bdb18a819",
         "configSource": "defaults"
       }
     },
@@ -2846,12 +3014,12 @@
       "tier": "application",
       "visibility": "public",
       "lifecycle": "active",
-      "productionUrl": "https://cortex-brain-nu.vercel.app",
+      "productionUrl": "https://cortex.onesmall.company",
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
+        "headSha": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
         "archived": false,
-        "observedAt": "2026-11-20T04:28:15Z",
+        "observedAt": "2026-12-22T18:31:09Z",
         "visibility": "public",
         "latestTag": null,
         "package": {
@@ -2861,7 +3029,15 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 63,
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/63",
+          "title": "Move personal Drive file ids out of the public config.js",
+          "headSha": "5ce8bfcfd3ba6fb0415eda660e0b9d7061210106",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": "1.0.0",
         "currentVersionSource": "Cortex 1.0 live on Vercel from cortex-brain-task main at 842d1e4 (package.json 1.0.0), approved by Joshua Small on 2026-11-11 (evidence cortex-owner-final-verification-2026-11-11). No git tag yet.",
@@ -3106,30 +3282,6 @@
           "recordedBy": "Claude Code"
         },
         {
-          "id": "sync-cortex-run-checkpoint-yml-42c8c7a-kiseh9e-1",
-          "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742690",
-          "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-          "verifiedAt": "2026-11-20T04:03:09Z",
-          "result": "builder_reported",
-          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 42c8c7a (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
-          "recordedBy": "One Small Engineering Sync",
-          "origin": "sync",
-          "eventKey": "cortex:workflow_run:checkpoint.yml/42c8c7a/kiseh9e/1"
-        },
-        {
-          "id": "sync-cortex-run-ci-yml-42c8c7a-kiseh5v-1",
-          "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-          "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-          "verifiedAt": "2026-11-20T04:05:54Z",
-          "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 42c8c7a (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
-          "recordedBy": "One Small Engineering Sync",
-          "origin": "sync",
-          "eventKey": "cortex:workflow_run:ci.yml/42c8c7a/kiseh5v/1"
-        },
-        {
           "id": "cortex-vercel-env-2026-11-25",
           "type": "audit",
           "url": "https://vercel.com/task-forge3/cortex-brain/settings/environment-variables",
@@ -3158,6 +3310,64 @@
           "result": "builder_reported",
           "description": "Vercel Production deployment of main at 42c8c7a is READY and serves cortex.onesmall.company (read from the Vercel API on 2026-11-25). Live behaviour with the owner signed in not inspected.",
           "recordedBy": "Claude Code"
+        },
+        {
+          "id": "cortex-production-domain-2026-12-19",
+          "type": "document",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/8b58e2c67fac57519117c49dff65370f0fd61183/config/ops.json",
+          "commitSha": "8b58e2c67fac57519117c49dff65370f0fd61183",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "Cortex's own ops config (config/ops.json), README and v2 spec at 8b58e2c name https://cortex.onesmall.company as the Cortex site; the registry's productionUrl still pointed at the cortex-brain-nu.vercel.app deployment alias, which the hub's deployment-health collector could not reach. Live domain not probed from this session (network-restricted).",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
+        },
+        {
+          "id": "sync-cortex-run-checkpoint-yml-346cdb5-nhm91to-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/51131292540",
+          "commitSha": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
+          "verifiedAt": "2026-12-22T18:06:19Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow checkpoint.yml (\"Checkpoint contract\") concluded success on main at 346cdb5 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "cortex:workflow_run:checkpoint.yml/346cdb5/nhm91to/1"
+        },
+        {
+          "id": "sync-cortex-run-ci-yml-346cdb5-nhm91ax-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/51131291865",
+          "commitSha": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
+          "verifiedAt": "2026-12-22T18:06:59Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 346cdb5 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "cortex:workflow_run:ci.yml/346cdb5/nhm91ax/1"
+        },
+        {
+          "id": "sync-cortex-run-modspack-yml-346cdb5-nhm91ew-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/51131292008",
+          "commitSha": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
+          "verifiedAt": "2026-12-22T18:06:26Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at 346cdb5 (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "cortex:workflow_run:modspack.yml/346cdb5/nhm91ew/1"
+        },
+        {
+          "id": "sync-cortex-run-settings-live-yml-346cdb5-nhmkjw5-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/51131829173",
+          "commitSha": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
+          "verifiedAt": "2026-12-22T18:08:03Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow settings-live.yml (\"Settings (live)\") concluded success on main at 346cdb5 (deployment_status event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "cortex:workflow_run:settings-live.yml/346cdb5/nhmkjw5/1"
         },
         {
           "id": "cortex-owner-signoff-2026-12-02",
@@ -3424,8 +3634,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1413298530,
-        "lastSyncedAt": "2026-11-20T04:28:15Z",
-        "lastSyncedHead": "42c8c7a7966509052f9ee7a27b577976775211ef",
+        "lastSyncedAt": "2026-12-22T18:31:09Z",
+        "lastSyncedHead": "346cdb595a7b602b02d41d0eca0d79df5209eef3",
         "configSource": "defaults"
       }
     },
@@ -3434,14 +3644,14 @@
       "name": "One Small AI Workforce",
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
       "tier": "application",
-      "visibility": "private",
+      "visibility": "public",
       "lifecycle": "active",
       "productionUrl": null,
       "repositorySnapshot": {
         "defaultBranch": "main",
-        "headSha": "f7610fdacabf17410b64c3008792a47354ac4c91",
+        "headSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
         "archived": false,
-        "observedAt": "2026-11-20T04:31:44Z",
+        "observedAt": "2026-12-23T18:20:37Z",
         "visibility": "public",
         "latestTag": null,
         "package": {
@@ -3451,7 +3661,22 @@
           "private": true
         }
       },
-      "openPullRequests": [],
+      "openPullRequests": [
+        {
+          "number": 8,
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/pull/8",
+          "title": "deps: Bump vitest from 3.2.7 to 5.1.2",
+          "headSha": "a0a7dc95233be1e464b27f653e99ff39186b81e0",
+          "draft": false
+        },
+        {
+          "number": 10,
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/pull/10",
+          "title": "deps: Bump prisma from 6.19.3 to 7.10.1",
+          "headSha": "87928d10eb02cb43bd25f33876b5f25511473877",
+          "draft": false
+        }
+      ],
       "release": {
         "currentVersion": null,
         "currentVersionSource": "No tags or releases. package.json 0.1.0 is a private placeholder.",
@@ -3510,16 +3735,38 @@
           "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)"
         },
         {
-          "id": "sync-one-small-ai-workforce-run-ci-yml-f7610fd-kisex6s-1",
+          "id": "aiw-visibility-public-2026-12-19",
+          "type": "repository_metadata",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+          "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+          "verifiedAt": "2026-12-19T19:00:00Z",
+          "result": "informational",
+          "description": "GitHub reports the repository as public: registry sync's repositorySnapshot observed visibility public at d5c0977 on 2026-12-18 (the owner made it public on 2026-11-10). The hand-kept visibility field still said private.",
+          "recordedBy": "Claude Code (registry correction, read-only GitHub inspection)"
+        },
+        {
+          "id": "sync-one-small-ai-workforce-run-ci-yml-2f55bad-nm4pdg5-1",
           "type": "workflow_run",
-          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/44671763332",
-          "commitSha": "f7610fdacabf17410b64c3008792a47354ac4c91",
-          "verifiedAt": "2026-11-20T04:04:34Z",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51404151893",
+          "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+          "verifiedAt": "2026-12-23T18:15:38Z",
           "result": "builder_reported",
-          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at f7610fd (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "description": "Automated observation: workflow ci.yml (\"CI\") concluded success on main at 2f55bad (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
           "recordedBy": "One Small Engineering Sync",
           "origin": "sync",
-          "eventKey": "one-small-ai-workforce:workflow_run:ci.yml/f7610fd/kisex6s/1"
+          "eventKey": "one-small-ai-workforce:workflow_run:ci.yml/2f55bad/nm4pdg5/1"
+        },
+        {
+          "id": "sync-one-small-ai-workforce-run-modspack-yml-2f55bad-nm4pdbl-1",
+          "type": "workflow_run",
+          "url": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51404151729",
+          "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+          "verifiedAt": "2026-12-23T18:15:34Z",
+          "result": "builder_reported",
+          "description": "Automated observation: workflow modspack.yml (\"ModsPack release check\") concluded success on main at 2f55bad (push event, attempt 1). Project CI is builder evidence; a verifier must re-check before any gate is verified.",
+          "recordedBy": "One Small Engineering Sync",
+          "origin": "sync",
+          "eventKey": "one-small-ai-workforce:workflow_run:modspack.yml/2f55bad/nm4pdbl/1"
         }
       ],
       "releaseGates": [
@@ -3687,8 +3934,8 @@
         "enabled": true,
         "mode": "observe",
         "repositoryId": 1417207069,
-        "lastSyncedAt": "2026-11-20T04:31:44Z",
-        "lastSyncedHead": "f7610fdacabf17410b64c3008792a47354ac4c91",
+        "lastSyncedAt": "2026-12-23T18:20:37Z",
+        "lastSyncedHead": "2f55badb39ddb36f9cb8c390b0a1331578238861",
         "configSource": "defaults"
       }
     }
@@ -3750,7 +3997,7 @@
       "name": "one-small-engineering",
       "repository": "https://github.com/WasteOfADrumBum/one-small-engineering",
       "classification": "governance",
-      "visibility": "private",
+      "visibility": "public",
       "archived": false,
       "defaultBranch": "main",
       "lastPushedAt": "2026-10-22T16:22:43Z",

@@ -52,3 +52,30 @@ Check the current Claude Code hooks documentation before relying on event names.
 ## Installing into a project
 
 `installPlan` (`scripts/state/install.mjs`) adds or refreshes one marked block in `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`, leaving existing text untouched, and creates `.engineering/` only if absent. Install is a normal PR in the project repository.
+
+<a id="freshness"></a>
+## Checkpoint contract and freshness
+
+Each project's **Checkpoint contract** workflow (hub roadmap E9) runs `node .hub/scripts/state/cli.mjs validate .engineering/state.json` from this repository at a pinned commit (`HUB_REF`). A schema problem fails the job. Since 2026-12-19 the same command also checks freshness and **warns without failing**:
+
+- the checkpoint is older than 21 days (`handoff.checkpointedAt`, else `recorded.recordedAt`), or was never written;
+- `development.activePr` is already merged, or closed without merging (one read of that pull request; a failed lookup is itself a warning, never a failure).
+
+In Actions the warnings are `::warning title=Checkpoint freshness::` annotations on the run and the PR. Options: `--freshness fail` (or `CHECKPOINT_FRESHNESS=fail`) turns them into errors once projects keep their checkpoints current; `--freshness off` skips them; `--offline` skips the pull request lookup. The hub aggregate (`state.yml`) keeps its own flags (`stale-checkpoint` after 14 days, `active-pr-not-open`).
+
+To pick this up, a project's workflow needs `HUB_REF` set to a hub commit that contains it, and the pull request lookup works best with the project's own read token (no hub credential):
+
+```yaml
+    permissions:
+      contents: read
+      pull-requests: read
+    ...
+      - name: Validate .engineering/state.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          ...
+          node .hub/scripts/state/cli.mjs validate .engineering/state.json
+```
+
+Clear a warning by recording a new checkpoint (`cli.mjs checkpoint ...`) that names the current task and clears or replaces a merged `activePr`.

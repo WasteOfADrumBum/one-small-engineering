@@ -139,7 +139,7 @@ async function main(argv) {
   console.log(`onboard: project files written to ${outDir}`)
   console.log('Next steps:')
   console.log('  1. Open a hub PR with the projects/registry.json change; Joshua Small reviews and merges it.')
-  if (result.project.visibility !== 'public') console.log('  2. Private repository: add it to the read-only reader credential (docs/sync-setup.md) or it will report needs-reader-token.')
+  if (result.project.visibility !== 'public') console.log('  2. Private repository: install the sync GitHub App on it (read-only reader token, docs/sync-setup.md#private-projects) or it will report needs-reader-token.')
   console.log(`  ${result.project.visibility !== 'public' ? 3 : 2}. Optional for observe mode, required for integrated: with the owner's go-ahead, open a PR in ${result.project.repository} adding ${CONFIG_PATH} and ${TEMPLATE_WORKFLOW_PATH} from ${outDir}.`)
   return 0
 }
