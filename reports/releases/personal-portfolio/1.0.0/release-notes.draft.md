@@ -1,6 +1,6 @@
 # Personal Portfolio 1.0.0 release notes (draft)
 
-> **Draft, not approved, not published.** Status: Released and approved. 10 of 10 applicable gates independently verified (100%); 0 open blocker(s). Generated 2026-11-25T17:42:13Z.
+> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 10 applicable gates independently verified (0%); 12 open blocker(s). Generated 2026-12-19T19:30:00Z.
 
 ## Highlights
 
@@ -8,7 +8,7 @@ _Fill in from the approved scope document._
 
 ## Verification status
 
-- 10 of 10 applicable release gates independently verified.
+- 0 of 10 applicable release gates independently verified.
 
 ## Known limitations
 

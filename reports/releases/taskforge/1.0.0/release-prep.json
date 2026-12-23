@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/release-preparation",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-11-25T17:42:13Z",
+  "asOf": "2026-12-19T19:30:00Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "b275d1d55255c448f8c38425a60cf87b7ff44610f7f0874140c06fa14a253f3a",
+  "registrySha256": "8d23dd669b3d3c0495179e0c095ac2fc5ca2106b7092c3c138e66589f8f9d972",
   "notice": "Draft preparation only. Nothing was published, tagged, deployed, merged or approved. Release authorization is manual and belongs to Joshua Small.",
   "project": {
     "id": "taskforge",
@@ -12,12 +12,43 @@
     "tier": "application"
   },
   "facts": {
-    "currentVersion": null,
+    "currentVersion": "1.0.0",
     "targetVersion": "1.0.0",
     "releaseStatus": "in_progress",
     "scopeDocument": "https://github.com/WasteOfADrumBum/TaskForge/blob/57d0b6fc3f6333e6f6ff737f8a24a558b9099843/docs/phases/phase-3-knowledge.md",
     "candidate": null,
-    "openPullRequests": [],
+    "openPullRequests": [
+      {
+        "number": 92,
+        "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/92",
+        "headSha": "e3894aac3f73e4552a01db5043f286fe88c4d213",
+        "draft": false
+      },
+      {
+        "number": 93,
+        "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/93",
+        "headSha": "c908dfecf8900669f66522f18131014d70950388",
+        "draft": false
+      },
+      {
+        "number": 94,
+        "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/94",
+        "headSha": "6a530bbee6fd7b18bc1c1c616403e22e8288985f",
+        "draft": false
+      },
+      {
+        "number": 95,
+        "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/95",
+        "headSha": "bb5ed08261e841531a8730f27437a0045f5eba86",
+        "draft": false
+      },
+      {
+        "number": 96,
+        "url": "https://github.com/WasteOfADrumBum/TaskForge/pull/96",
+        "headSha": "03eb83d8ae8bec67c5d81e468c6147049a9b7bc5",
+        "draft": false
+      }
+    ],
     "evidenceCommits": [
       {
         "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
@@ -60,18 +91,18 @@
       "remainingGates": 20,
       "byState": {
         "verified": 0,
-        "in_progress": 2,
+        "in_progress": 0,
         "not_started": 18,
         "blocked": 0,
         "not_applicable": 0,
-        "unknown_stale": 0
+        "unknown_stale": 2
       },
       "percentage": 0,
       "prePublication": {
         "applicable": 19,
         "verified": 0
       },
-      "blockingFindings": 4,
+      "blockingFindings": 6,
       "registryBlockers": 1,
       "missingIndependentVerification": [
         "scope-complete",
@@ -178,7 +209,7 @@
         "commitSha": "11975d0278c7f04db5033c0461295c734e3b4134",
         "verifiedAt": "2026-10-22T16:33:00Z",
         "url": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/37977747687",
-        "stale": "tf-ci-main is 34 days old (window 30 days)"
+        "stale": "tf-ci-main is 58 days old (window 30 days)"
       },
       {
         "id": "tf-ci-main-57d0b6f",
@@ -188,7 +219,7 @@
         "commitSha": "57d0b6fc3f6333e6f6ff737f8a24a558b9099843",
         "verifiedAt": "2026-11-12T18:15:00Z",
         "url": "https://github.com/WasteOfADrumBum/TaskForge/actions/runs/43275082370",
-        "stale": null
+        "stale": "tf-ci-main-57d0b6f is 37 days old (window 30 days)"
       }
     ],
     "blockers": {
@@ -235,8 +266,6 @@
           "severity": null,
           "blocks": "release",
           "gates": [
-            "scope-complete",
-            "automated-checks",
             "security-privacy-review",
             "wcag-22-aa",
             "keyboard-screen-reader",
@@ -254,7 +283,7 @@
             "e2e-critical-workflows",
             "user-data-isolation"
           ],
-          "description": "18 applicable pre-publication gate(s) lack current independent verification.",
+          "description": "16 applicable pre-publication gate(s) lack current independent verification.",
           "evidenceRefs": [],
           "rule": "every applicable gate needs independent pass evidence",
           "action": null
@@ -271,6 +300,41 @@
           "evidenceRefs": [],
           "rule": "approval.status approved with evidence, by the approval owner",
           "action": "Ask Joshua Small to review the evidence and approve or decline the release."
+        },
+        {
+          "id": "auto-stale-automated-checks",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "description": "automated-checks: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: tf-ci-main is 58 days old (window 30 days); current evidence: tf-ci-main-57d0b6f is 37 days old (window 30 days); registry notes: Builder-reported: main CI passed at 57d0b6f, the proposed v1.0.0 candidate. Verifier must re-check on the tagged commit.",
+          "evidenceRefs": [
+            "tf-ci-main",
+            "tf-ci-main-57d0b6f"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "id": "auto-stale-scope-complete",
+          "origin": "derived",
+          "status": "proposed",
+          "category": "stale-evidence",
+          "severity": null,
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "description": "scope-complete: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: tf-phase3-acceptance-package is 37 days old (window 30 days); registry notes: Phase 3 engineering delivery complete (KAN-48 to KAN-50); owner acceptance in KAN-27 pending.",
+          "evidenceRefs": [
+            "tf-phase3-acceptance-package"
+          ],
+          "rule": "verified or in-progress gates need current evidence for the candidate",
+          "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
         }
       ],
       "postRelease": [
@@ -317,8 +381,6 @@
         "origin": "derived",
         "blocks": "release",
         "gates": [
-          "scope-complete",
-          "automated-checks",
           "security-privacy-review",
           "wcag-22-aa",
           "keyboard-screen-reader",
@@ -336,8 +398,34 @@
           "e2e-critical-workflows",
           "user-data-isolation"
         ],
-        "text": "Independently re-check the builder evidence for scope-complete, automated-checks; produce evidence for security-privacy-review, wcag-22-aa, keyboard-screen-reader, responsive-layouts, documentation-accurate, authentication, authorization-boundaries, sensitive-data-handling, api-integration-security, integration-failure-handling, audit-logging, deployment-rollback, user-data-isolation; then verify critical-workflows, backup-recovery, e2e-critical-workflows once their blockers are resolved.",
-        "summary": "Independently re-check the builder evidence for scope-complete, automated-checks."
+        "text": "Produce evidence for security-privacy-review, wcag-22-aa, keyboard-screen-reader, responsive-layouts, documentation-accurate, authentication, authorization-boundaries, sensitive-data-handling, api-integration-security, integration-failure-handling, audit-logging, deployment-rollback, user-data-isolation; then verify critical-workflows, backup-recovery, e2e-critical-workflows once their blockers are resolved.",
+        "summary": "Produce evidence for security-privacy-review, wcag-22-aa, keyboard-screen-reader, responsive-layouts, documentation-accurate..."
+      },
+      {
+        "rank": 4,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-automated-checks",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "automated-checks"
+        ],
+        "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+      },
+      {
+        "rank": 5,
+        "priority": 3,
+        "bucket": "Missing required verification",
+        "source": "auto-stale-scope-complete",
+        "origin": "derived",
+        "blocks": "release",
+        "gates": [
+          "scope-complete"
+        ],
+        "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+        "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
       }
     ],
     "rollback": {

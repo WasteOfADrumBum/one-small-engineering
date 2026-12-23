@@ -1,6 +1,6 @@
 # TaskForge 1.0.0 release notes (draft)
 
-> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 20 applicable gates independently verified (0%); 4 open blocker(s). Generated 2026-11-25T17:42:13Z.
+> **Draft, not approved, not published.** Status: Not eligible for release. 0 of 20 applicable gates independently verified (0%); 6 open blocker(s). Generated 2026-12-19T19:30:00Z.
 
 ## Highlights
 

@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/project-readiness",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-11-25T17:42:13Z",
+  "asOf": "2026-12-19T19:30:00Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "b275d1d55255c448f8c38425a60cf87b7ff44610f7f0874140c06fa14a253f3a",
+  "registrySha256": "8d23dd669b3d3c0495179e0c095ac2fc5ca2106b7092c3c138e66589f8f9d972",
   "notice": "Readiness percentages are progress indicators, not release authorization. Only Joshua Small approves a release.",
   "project": {
     "id": "personal-portfolio",
@@ -17,11 +17,30 @@
       "releaseStatus": "released",
       "scopeDocument": "https://github.com/WasteOfADrumBum/joshsmall-site/blob/773fca08a2e33b213e51577315381f08ff601208/docs/release/2026-11-portfolio-release.md",
       "candidate": null,
-      "openPullRequests": [],
-      "head": "f81e3061dd2b51c412faf9531728831a3cf6d6aa",
-      "snapshotObservedAt": "2026-11-21T12:28:00Z",
-      "lastSyncedAt": "2026-11-21T12:28:00Z",
-      "lastEvidenceAt": "2026-11-21T12:23:34Z",
+      "openPullRequests": [
+        {
+          "number": 65,
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/65",
+          "headSha": "ebf13906d8a051fe5d9d6dc5e5d55dab3611f8b6",
+          "draft": false
+        },
+        {
+          "number": 66,
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/66",
+          "headSha": "8878cb5a312b4a3f7cf78bf2d91fdd9b1277a80a",
+          "draft": false
+        },
+        {
+          "number": 67,
+          "url": "https://github.com/WasteOfADrumBum/joshsmall-site/pull/67",
+          "headSha": "37cfcee46ba82eb6de256edaa9585d7f068ec23a",
+          "draft": false
+        }
+      ],
+      "head": "db63bfaf87793a0f40a400f488cbf300295ceb29",
+      "snapshotObservedAt": "2026-12-19T18:25:50Z",
+      "lastSyncedAt": "2026-12-19T18:25:50Z",
+      "lastEvidenceAt": "2026-12-19T18:19:33Z",
       "ownership": {
         "builder": "Claude Code",
         "verifier": "Joshua Small",
@@ -43,29 +62,29 @@
       "readiness": {
         "totalGates": 10,
         "applicableGates": 10,
-        "verifiedGates": 10,
-        "remainingGates": 0,
+        "verifiedGates": 0,
+        "remainingGates": 10,
         "byState": {
-          "verified": 10,
+          "verified": 0,
           "in_progress": 0,
           "not_started": 0,
           "blocked": 0,
           "not_applicable": 0,
-          "unknown_stale": 0
+          "unknown_stale": 10
         },
-        "percentage": 100,
+        "percentage": 0,
         "prePublication": {
           "applicable": 9,
-          "verified": 9
+          "verified": 0
         },
-        "blockingFindings": 0,
+        "blockingFindings": 12,
         "registryBlockers": 0,
         "missingIndependentVerification": [],
         "candidateMoved": false,
         "ownershipValid": true,
         "approvalRecorded": true,
-        "eligibility": "released",
-        "releaseReady": true
+        "eligibility": "not-eligible",
+        "releaseReady": false
       },
       "gates": [
         {
@@ -73,7 +92,7 @@
           "requirement": "The approved release scope document is complete; every in-scope item is done.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -87,7 +106,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-approval-2026-11-02",
@@ -99,7 +118,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-approval-2026-11-02 is 47 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -111,22 +130,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-approval-2026-11-02 is 47 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-scope-complete"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "automated-checks",
           "requirement": "Applicable build, lint, type check and automated tests pass in CI on the release commit.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -140,7 +167,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-ci-run-1435e75 is 46 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -152,22 +179,29 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-ci-run-1435e75 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-automated-checks"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "security-privacy-review",
           "requirement": "Security and privacy review completed against [security.md](security.md).",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -181,7 +215,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-approval-2026-11-02",
@@ -193,7 +227,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-approval-2026-11-02 is 47 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -205,22 +239,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-approval-2026-11-02 is 47 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-security-privacy-review"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "wcag-22-aa",
           "requirement": "Applicable WCAG 2.2 AA success criteria verified (automated checks plus manual review).",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -234,7 +276,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-postdeploy-2026-11-02",
@@ -246,7 +288,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -258,22 +300,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-wcag-22-aa"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "keyboard-screen-reader",
           "requirement": "Keyboard-only and screen-reader testing completed on the critical pages.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -287,7 +337,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-a11y-2026-11-02",
@@ -299,7 +349,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-a11y-2026-11-02 is 46 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -311,22 +361,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-a11y-2026-11-02 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-keyboard-screen-reader"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "responsive-layouts",
           "requirement": "Layouts tested at phone, tablet and desktop widths and at 200% zoom.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -340,7 +398,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-a11y-2026-11-02",
@@ -352,7 +410,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-a11y-2026-11-02 is 46 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -364,22 +422,30 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-a11y-2026-11-02 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-responsive-layouts"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "critical-workflows",
           "requirement": "Critical user workflows (navigation, contact form, media playback, galleries) tested.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -393,7 +459,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "personal-portfolio-owner-report-2026-11-02 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-smoke-run-1435e75",
@@ -405,7 +471,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-smoke-run-1435e75 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-owner-postdeploy-2026-11-02",
@@ -417,7 +483,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -429,22 +495,32 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: personal-portfolio-owner-report-2026-11-02 is 46 days old (window 30 days)",
+            "current evidence: pf-smoke-run-1435e75 is 46 days old (window 30 days)",
+            "current evidence: pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-critical-workflows-unverified",
+            "auto-stale-critical-workflows"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "production-deployment",
           "requirement": "The production deployment serves the release commit and behaves as tested.",
           "phase": "post-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -458,7 +534,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "personal-portfolio-vercel-1435e75 is 46 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -470,22 +546,28 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "current evidence: personal-portfolio-vercel-1435e75 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-production-deployment"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "documentation-accurate",
           "requirement": "README and essential docs describe the actual project, setup and deployment.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -499,7 +581,7 @@
               "recordedBy": "Claude Code (Phase 0 baseline, read-only GitHub inspection)",
               "origin": "manual",
               "provenance": "observation",
-              "stale": "pf-repo-metadata is 34 days old (window 30 days)"
+              "stale": "pf-repo-metadata is 58 days old (window 30 days)"
             },
             {
               "id": "pf-readme-5f0a849",
@@ -511,7 +593,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "observation",
-              "stale": null
+              "stale": "pf-readme-5f0a849 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-release-record-1435e75",
@@ -523,7 +605,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-1435e75 is 46 days old (window 30 days)"
             },
             {
               "id": "pf-release-record-829ffc8",
@@ -535,7 +617,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "pf-release-record-829ffc8 is 46 days old (window 30 days)"
             },
             {
               "id": "personal-portfolio-owner-final-verification-2026-11-03",
@@ -547,22 +629,32 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: pf-repo-metadata is 58 days old (window 30 days)",
+            "current evidence: pf-readme-5f0a849 is 46 days old (window 30 days)",
+            "current evidence: pf-release-record-1435e75 is 46 days old (window 30 days)",
+            "current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
-          "blockers": [],
-          "nextAction": null
+          "blockers": [
+            "auto-stale-documentation-accurate"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "no-release-blockers",
           "requirement": "No unresolved release-blocking findings.",
           "phase": "pre-publication",
           "registryStatus": "verified",
-          "state": "verified",
+          "state": "unknown_stale",
           "applicable": true,
           "provenance": "independent",
           "evidence": [
@@ -576,20 +668,244 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-03T18:48:55Z",
           "failed": false,
-          "missing": [],
+          "missing": [
+            "current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days)",
+            "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+          ],
           "notes": "Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
           "blockers": [],
-          "nextAction": null
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         }
       ],
       "blockers": {
-        "merge": [],
-        "release": [],
+        "merge": [
+          {
+            "id": "auto-ci-failed-sync-personal-portfolio-run-ci-yml-db63bfa-n5ghvys-1",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "ci",
+            "severity": null,
+            "blocks": "merge",
+            "gates": [],
+            "description": "CI did not pass on db63bfa (failure).",
+            "evidenceRefs": [
+              "sync-personal-portfolio-run-ci-yml-db63bfa-n5ghvys-1"
+            ],
+            "rule": "a failing workflow run on the head or candidate commit blocks merge",
+            "action": "Fix the failing CI run on db63bfa and re-run it (never skip or disable tests)."
+          }
+        ],
+        "release": [
+          {
+            "id": "auto-critical-workflows-unverified",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "workflow",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "critical-workflows"
+            ],
+            "description": "Critical workflows are not independently verified (critical-workflows).",
+            "evidenceRefs": [],
+            "rule": "critical workflow gates must be verified before release",
+            "action": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+          },
+          {
+            "id": "auto-stale-automated-checks",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "automated-checks"
+            ],
+            "description": "automated-checks: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-ci-run-1435e75 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-ci-run-1435e75",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-critical-workflows",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "critical-workflows"
+            ],
+            "description": "critical-workflows: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: personal-portfolio-owner-report-2026-11-02 is 46 days old (window 30 days); current evidence: pf-smoke-run-1435e75 is 46 days old (window 30 days); current evidence: pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "personal-portfolio-owner-report-2026-11-02",
+              "pf-smoke-run-1435e75",
+              "pf-owner-postdeploy-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-documentation-accurate",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "documentation-accurate"
+            ],
+            "description": "documentation-accurate: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-repo-metadata is 58 days old (window 30 days); current evidence: pf-readme-5f0a849 is 46 days old (window 30 days); current evidence: pf-release-record-1435e75 is 46 days old (window 30 days); current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-repo-metadata",
+              "pf-readme-5f0a849",
+              "pf-release-record-1435e75",
+              "pf-release-record-829ffc8",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-keyboard-screen-reader",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "keyboard-screen-reader"
+            ],
+            "description": "keyboard-screen-reader: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); current evidence: pf-owner-a11y-2026-11-02 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-release-record-829ffc8",
+              "pf-owner-a11y-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-no-release-blockers",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "no-release-blockers"
+            ],
+            "description": "no-release-blockers: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-production-deployment",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "production-deployment"
+            ],
+            "description": "production-deployment: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); current evidence: personal-portfolio-vercel-1435e75 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "personal-portfolio-vercel-1435e75",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-responsive-layouts",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "responsive-layouts"
+            ],
+            "description": "responsive-layouts: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); current evidence: pf-owner-a11y-2026-11-02 is 46 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-release-record-829ffc8",
+              "pf-owner-a11y-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-scope-complete",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "scope-complete"
+            ],
+            "description": "scope-complete: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); current evidence: pf-owner-approval-2026-11-02 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-release-record-829ffc8",
+              "pf-owner-approval-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-security-privacy-review",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "security-privacy-review"
+            ],
+            "description": "security-privacy-review: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); current evidence: pf-owner-approval-2026-11-02 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-release-record-829ffc8",
+              "pf-owner-approval-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-wcag-22-aa",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "wcag-22-aa"
+            ],
+            "description": "wcag-22-aa: current evidence: personal-portfolio-owner-final-verification-2026-11-03 is 46 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: pf-release-record-829ffc8 is 46 days old (window 30 days); current evidence: pf-owner-postdeploy-2026-11-02 is 47 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex.",
+            "evidenceRefs": [
+              "pf-release-record-829ffc8",
+              "pf-owner-postdeploy-2026-11-02",
+              "personal-portfolio-owner-final-verification-2026-11-03"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+          }
+        ],
         "postRelease": [
           {
             "id": "enhancement-1",
@@ -598,7 +914,162 @@
           }
         ]
       },
-      "nextActions": [],
+      "nextActions": [
+        {
+          "rank": 1,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-critical-workflows-unverified",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "text": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
+          "summary": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+        },
+        {
+          "rank": 2,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-automated-checks",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 3,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-critical-workflows",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "critical-workflows"
+          ],
+          "text": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for critical-workflows on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 4,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-documentation-accurate",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "documentation-accurate"
+          ],
+          "text": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 5,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-keyboard-screen-reader",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "keyboard-screen-reader"
+          ],
+          "text": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 6,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-no-release-blockers",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "no-release-blockers"
+          ],
+          "text": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for no-release-blockers on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 7,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-production-deployment",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "production-deployment"
+          ],
+          "text": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 8,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-responsive-layouts",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "responsive-layouts"
+          ],
+          "text": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 9,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-scope-complete",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 10,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-security-privacy-review",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "security-privacy-review"
+          ],
+          "text": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 11,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-wcag-22-aa",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "wcag-22-aa"
+          ],
+          "text": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 12,
+          "priority": 4,
+          "bucket": "Failed or missing CI",
+          "source": "auto-ci-failed-sync-personal-portfolio-run-ci-yml-db63bfa-n5ghvys-1",
+          "origin": "derived",
+          "blocks": "merge",
+          "gates": [],
+          "text": "Fix the failing CI run on db63bfa and re-run it (never skip or disable tests).",
+          "summary": "Fix the failing CI run on db63bfa and re-run it (never skip or disable tests)."
+        }
+      ],
       "dependencies": [],
       "findings": [],
       "approval": {
