@@ -61,6 +61,18 @@ export function loadSource(dir = SOURCE_DIR) {
     if (!templates[a.template] && !manifest.templates.some(t => t.id === a.template)) problems.push(`adapter ${a.id}: unknown template ${a.template}`)
   }
   if (!manifest.templates.some(t => t.id === manifest.projectTemplate)) problems.push(`projectTemplate ${manifest.projectTemplate} is not a listed template`)
+  const docs = manifest.projectDocs || []
+  const adapterPaths = new Set(manifest.adapters.map(a => a.path.toLowerCase()))
+  const docPaths = new Set()
+  for (const d of docs) {
+    if (!manifest.templates.some(t => t.id === d.template)) problems.push(`projectDocs ${d.id}: unknown template ${d.template}`)
+    if (d.path.includes('..') || d.path.startsWith('/')) problems.push(`projectDocs ${d.id}: path must be relative inside the repository`)
+    if (d.path === PROJECT_FILE || d.path.startsWith(`${TARGET_DIR}/`)) problems.push(`projectDocs ${d.id}: starter docs live outside ${TARGET_DIR}/`)
+    if (adapterPaths.has(d.path.toLowerCase())) problems.push(`projectDocs ${d.id}: path is also written by an adapter`)
+    if (docPaths.has(d.path.toLowerCase())) problems.push(`projectDocs ${d.id}: duplicate path ${d.path}`)
+    docPaths.add(d.path.toLowerCase())
+  }
+  if (new Set(docs.map(d => d.id)).size !== docs.length) problems.push('projectDocs: duplicate id')
   for (const id of manifest.defaultAdapters) if (!manifest.adapters.some(a => a.id === id)) problems.push(`defaultAdapters: unknown adapter ${id}`)
   const ids = manifest.adapters.map(a => a.id)
   if (new Set(ids).size !== ids.length) problems.push('adapters: duplicate id')
@@ -145,6 +157,14 @@ export function renderProject(source, ctx) {
     stack: list(ctx.stack, '- Not detected at install. Describe the stack here.'),
     commands: list(ctx.commands.map(c => `\`${c.command}\`${c.purpose ? `: ${c.purpose}` : ''}`), '- No package scripts detected. List the commands that verify a change here.')
   }, source.manifest.projectTemplate).replace(/\n*$/, '\n')
+}
+
+// Starter for a project-owned doc (docs/PRODUCT.md, docs/DESIGN.md, docs/SECURITY.md,
+// .claude/skills/verify/SKILL.md). Written once when missing; the project owns it afterwards.
+export const projectDocs = source => source.manifest.projectDocs || []
+
+export function renderProjectDoc(source, doc, { projectName }) {
+  return renderTemplate(source.templates[doc.template], { projectName }, doc.template).replace(/\n*$/, '\n')
 }
 
 // Detection for the project seed. Reads only package metadata, never source code.

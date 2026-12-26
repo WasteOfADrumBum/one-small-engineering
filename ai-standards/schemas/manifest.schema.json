@@ -17,6 +17,11 @@
     "adapters": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/adapter" } },
     "defaultAdapters": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]+$" } },
     "projectTemplate": { "type": "string", "pattern": "^[a-z0-9.-]+$" },
+    "projectDocs": {
+      "description": "Project-owned starter files (product, design, threat model, verify skill). Created once when missing, never changed afterwards.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/projectDoc" }
+    },
     "history": {
       "type": "object",
       "additionalProperties": false,
@@ -39,6 +44,17 @@
         "id": { "type": "string", "pattern": "^[a-z0-9.-]+$" },
         "file": { "type": "string", "pattern": "^(policies|templates)/[a-z0-9.-]+$" },
         "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "projectDoc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "path", "template"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string", "minLength": 1 },
+        "path": { "type": "string", "pattern": "^[A-Za-z0-9._/-]+$" },
+        "template": { "type": "string", "pattern": "^[a-z0-9.-]+$" }
       }
     },
     "adapter": {

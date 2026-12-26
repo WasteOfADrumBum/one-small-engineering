@@ -578,3 +578,52 @@ test('generated JSON uses the layout Prettier expects (short primitive arrays in
   const long = Array.from({ length: 12 }, (_, i) => `adapter-number-${i}`)
   assert.match(serializeJson({ long }), /"long": \[\n {4}"adapter-number-0",/)
 })
+
+// ---------------------------------------------------------------- project context docs
+
+const DOC_PATHS = ['docs/PRODUCT.md', 'docs/DESIGN.md', 'docs/SECURITY.md', '.claude/skills/verify/SKILL.md']
+
+test('project docs: missing starters are created once, named for the project, and never changed afterwards', () => {
+  const { root } = demoRepo()
+  install(source, root)
+  const after = snapshotTree(root)
+  for (const p of DOC_PATHS) assert.ok(after[p], `${p} created`)
+  assert.match(after['docs/SECURITY.md'], /^# Threat model: /)
+  assert.match(after['.claude/skills/verify/SKILL.md'], /^---\nname: verify\n/)
+  writeFileSync(join(root, 'docs/PRODUCT.md'), '# Product principles: Demo\n\n1. Real content.\n')
+  const again = install(source, root)
+  assert.equal(again.plan.changed, false, 'an edited starter is project-owned, not a conflict')
+  assert.equal(readFileSync(join(root, 'docs/PRODUCT.md'), 'utf8'), '# Product principles: Demo\n\n1. Real content.\n')
+})
+
+test('project docs: existing files are adopted untouched, including a root SECURITY.md policy', () => {
+  const existing = { 'docs/SECURITY.md': '# Threat model: mine\n', 'SECURITY.md': '# Security policy\n', '.claude/skills/verify/SKILL.md': '---\nname: verify\ndescription: mine\n---\n' }
+  const { root } = demoRepo(existing)
+  const { plan } = install(source, root)
+  const seeds = plan.actions.filter(a => a.kind === 'seed')
+  assert.deepEqual(seeds.filter(a => a.op === 'create').map(a => a.path).sort(), ['.ai/project.md', 'docs/DESIGN.md', 'docs/PRODUCT.md'])
+  const tree = snapshotTree(root)
+  for (const [p, text] of Object.entries(existing)) assert.equal(tree[p], text)
+})
+
+test('project docs: rollback of an install removes untouched starters and keeps edited ones', () => {
+  const { root } = demoRepo()
+  install(source, root)
+  writeFileSync(join(root, 'docs/DESIGN.md'), '# Design principles: Demo\n\nEdited.\n')
+  const r = cli(['ai', 'rollback', '--target', root])
+  assert.equal(r.code, 0, r.stderr)
+  assert.equal(existsSync(join(root, 'docs/PRODUCT.md')), false)
+  assert.equal(readFileSync(join(root, 'docs/DESIGN.md'), 'utf8'), '# Design principles: Demo\n\nEdited.\n')
+})
+
+test('project docs: source validation rejects unsafe or conflicting starter paths', () => {
+  const dir = copySource()
+  const mp = join(dir, 'manifest.json')
+  const m = JSON.parse(readFileSync(mp, 'utf8'))
+  m.projectDocs.push({ id: 'bad', title: 'Bad', path: '.ai/x.md', template: 'doc.product' }, { id: 'dup', title: 'Dup', path: 'CLAUDE.md', template: 'nope' })
+  writeFileSync(mp, JSON.stringify(m, null, 2) + '\n')
+  const problems = loadSource(dir).problems.join('\n')
+  assert.match(problems, /projectDocs bad: starter docs live outside \.ai\//)
+  assert.match(problems, /projectDocs dup: path is also written by an adapter/)
+  assert.match(problems, /projectDocs dup: unknown template nope/)
+})
