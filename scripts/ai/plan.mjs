@@ -6,7 +6,7 @@ import {
   TARGET_DIR, TARGET_MANIFEST, PROJECT_FILE, compareVersions, extractBlock, isoNow, normalizeEol,
   removeBlock, sameText, serializeJson, sha256, writeBlock
 } from './lib.mjs'
-import { renderBlock, renderChatgpt, renderGitignore, renderProject, renderSharedFile, resolveAdapters, adapterById } from './source.mjs'
+import { renderBlock, renderChatgpt, renderGitignore, renderProject, renderProjectDoc, renderSharedFile, resolveAdapters, adapterById, projectDocs } from './source.mjs'
 
 export const GITIGNORE_PATH = `${TARGET_DIR}/.gitignore`
 const OTHER_BLOCKS = [
@@ -29,6 +29,7 @@ export function pathsToRead(source, oldManifest) {
   const set = new Set([TARGET_MANIFEST, PROJECT_FILE, GITIGNORE_PATH])
   for (const p of source.policies) set.add(p.targetPath)
   for (const a of source.manifest.adapters) set.add(a.path)
+  for (const d of projectDocs(source)) set.add(d.path)
   if (oldManifest) {
     for (const p of Object.keys(oldManifest.files || {})) set.add(p)
     for (const p of Object.keys(oldManifest.blocks || {})) set.add(p)
@@ -123,10 +124,22 @@ export function planSync(source, target, options = {}) {
     actions.push({ path: PROJECT_FILE, kind: 'seed', op: 'unchanged', content: null, original: projectMd, reason: 'project-owned; never modified by sync', part: null })
   }
 
+  const projectName = /^# Project rules: (.+)$/m.exec(normalizeEol(projectMd))?.[1]?.trim() || target.name
+
+  // Project context docs: starters written once when missing, then project-owned (never changed).
+  for (const doc of projectDocs(source)) {
+    const current = read(doc.path)
+    if (current === null) {
+      const content = renderProjectDoc(source, doc, { projectName })
+      actions.push({ path: doc.path, kind: 'seed', op: 'create', content, original: null, reason: `${doc.title} starter created (project-owned from now on)`, part: { before: null, after: content } })
+    } else {
+      actions.push({ path: doc.path, kind: 'seed', op: 'unchanged', content: null, original: current, reason: 'project-owned; never modified by sync', part: null })
+    }
+  }
+
   const desiredFiles = {}
   for (const p of source.policies) desiredFiles[p.targetPath] = renderSharedFile(source, p)
   desiredFiles[GITIGNORE_PATH] = renderGitignore()
-  const projectName = /^# Project rules: (.+)$/m.exec(normalizeEol(projectMd))?.[1]?.trim() || target.name
   if (adapters.includes('chatgpt')) desiredFiles[adapterById(source, 'chatgpt').path] = renderChatgpt(source, { projectName, projectMd })
 
   for (const [path, desired] of Object.entries(desiredFiles)) {

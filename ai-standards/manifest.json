@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "one-small-engineering/ai-standards",
   "repository": "WasteOfADrumBum/one-small-engineering",
-  "policyVersion": "1.0.0",
+  "policyVersion": "1.1.0",
   "policies": [
     {
       "id": "autonomy",
@@ -54,6 +54,11 @@
       "id": "learning",
       "file": "policies/learning.md",
       "sha256": "ab967ae2d3f6da912980f4eb757159d30e1cc62936be590d9a194e6c9d5600b5"
+    },
+    {
+      "id": "project-context",
+      "file": "policies/project-context.md",
+      "sha256": "00b3752ad915843617134f17985fa59e1331b1216d41f52a48d1075e0faf2b47"
     }
   ],
   "templates": [
@@ -86,6 +91,26 @@
       "id": "project",
       "file": "templates/project.md.tmpl",
       "sha256": "148f1952b8f08cf9fdcf0b1a63f64bb1d610c35c65045588da0fa00e8a1925b5"
+    },
+    {
+      "id": "doc.product",
+      "file": "templates/doc-product.md.tmpl",
+      "sha256": "e89ecd81dd075dc7fb7ff12aea92b3c739ced7187388fecc28304cc31e523dd3"
+    },
+    {
+      "id": "doc.design",
+      "file": "templates/doc-design.md.tmpl",
+      "sha256": "cd17785c019b5c473e06295a1b57bf438af85d05830fa7172a0662a9662af017"
+    },
+    {
+      "id": "doc.security",
+      "file": "templates/doc-security.md.tmpl",
+      "sha256": "d0e3842f3d38f79d6a3d2c5b6f8c64a749a38215a0965c82c425bfdab887ea04"
+    },
+    {
+      "id": "skill.verify",
+      "file": "templates/verify-skill.md.tmpl",
+      "sha256": "0ae03dcb39077c94e1b39763993dd68f21ff1e02de360d998063e11605b8d8f3"
     }
   ],
   "adapters": [
@@ -135,14 +160,34 @@
       "note": "Portable file. ChatGPT does not read repositories; paste or upload it into a ChatGPT Project by hand."
     }
   ],
-  "defaultAdapters": [
-    "claude",
-    "codex",
-    "copilot",
-    "gemini",
-    "chatgpt"
-  ],
+  "defaultAdapters": ["claude", "codex", "copilot", "gemini", "chatgpt"],
   "projectTemplate": "project",
+  "projectDocs": [
+    {
+      "id": "product",
+      "title": "Product principles",
+      "path": "docs/PRODUCT.md",
+      "template": "doc.product"
+    },
+    {
+      "id": "design",
+      "title": "Design principles",
+      "path": "docs/DESIGN.md",
+      "template": "doc.design"
+    },
+    {
+      "id": "security",
+      "title": "Threat model",
+      "path": "docs/SECURITY.md",
+      "template": "doc.security"
+    },
+    {
+      "id": "verify",
+      "title": "Verify skill",
+      "path": ".claude/skills/verify/SKILL.md",
+      "template": "skill.verify"
+    }
+  ],
   "history": {
     "keep": 5
   },

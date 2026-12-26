@@ -23,7 +23,7 @@ ai-standards/                                .ai/
 - **Copied, not linked.** Every repository carries its own versioned copy, so cloud agents, CI and offline clones see the same rules without reaching this hub.
 - **Adapters.** The policies are provider-neutral Markdown. Each agent format is an adapter in `manifest.json` (a marked block in an instruction file, or a whole generated file). A new agent is one manifest entry and one template; the policies are never duplicated.
 - **Marked blocks.** In instruction files, `ose ai` owns only the text between `<!-- one-small-engineering:ai-standards v1 -->` and `<!-- /one-small-engineering:ai-standards -->`. Everything outside it, including the Hub continuity block and any ModsPack block, is left byte for byte.
-- **Compact by design.** Blocks carry the short "Core rules" of each policy (about 1,700 tokens) and point to `.ai/shared/` for detail, so every session loads the essentials without pulling in all ten files. Blocks use no Claude `@imports`, which keeps references one-way and free of cycles.
+- **Compact by design.** Blocks carry the short "Core rules" of each policy (about 2,000 tokens) and point to `.ai/shared/` for detail, so every session loads the essentials without pulling in all eleven files. Blocks use no Claude `@imports`, which keeps references one-way and free of cycles.
 
 | Agent | File | How it is found |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ ai-standards/                                .ai/
 3. Project rules: `.ai/project.md` and project text outside managed blocks. They refine shared policies but never remove a Level 3 safeguard. A project rule may define what counts as authorization (for example Reflections Manga: "commit and push once a story is approved").
 4. Shared policies: `.ai/shared/*.md`.
 
-The task brief adds scope and acceptance criteria on top. Policies: autonomy, security, architecture, code quality, testing, accessibility (WCAG 2.2 AA), documentation, completion, collaboration (multi-agent roles), learning (turning repeat corrections into rules).
+The task brief adds scope and acceptance criteria on top. Policies: autonomy, security, architecture, code quality, testing, accessibility (WCAG 2.2 AA), documentation, completion, collaboration (multi-agent roles), learning (turning repeat corrections into rules), project context (product, design and threat model docs plus the verify skill, section 12a).
 
 ## 3. Risk-based autonomy (default policy)
 
@@ -140,6 +140,23 @@ Add an entry to `manifest.json` `adapters` (`kind: block` for a marked block in 
 ## 12. Project-specific rules
 
 Put them in each repository's `.ai/project.md`, or keep them where they already are (text outside the managed block in `CLAUDE.md` or `AGENTS.md`). `ose ai` never edits either. After editing `.ai/project.md`, run `ose ai sync --target <repo>` so the ChatGPT file picks it up.
+
+## 12a. Project context docs and the verify skill (policy 1.1.0)
+
+Every managed repository carries four project-owned files. `ose ai sync` writes a starter for each one that is missing, from `ai-standards/templates/`, and never changes it again (like `.ai/project.md`). Rollback of an install removes starters only while they are untouched.
+
+| File | What goes in it | Who reads it |
+| --- | --- | --- |
+| `docs/PRODUCT.md` | Who it is for, ranked principles, scope, quality bar, decisions not to reopen | Agents before changing behavior, scope or copy |
+| `docs/DESIGN.md` | Visual language, components to reuse, voice, accessibility bar | Agents before UI work |
+| `docs/SECURITY.md` | Threat model: assets, actors, entry points, controls and where they are enforced, accepted risks, out of scope | Agents before touching auth, data, secrets, input, CI or dependencies |
+| `.claude/skills/verify/SKILL.md` | The exact commands and live-deploy checks that prove a change works | Claude Code as a skill; other agents as a checklist |
+
+Why: without written principles agents guess, and without a threat model they either miss real risks or add friction for threats the project already accepts. The `project-context` policy tells every agent to read these files, keep the controls they list, update the threat model when a change adds an asset or entry point, and follow the verify skill before reporting done.
+
+The root `SECURITY.md`, where it exists, stays the GitHub vulnerability reporting policy; `docs/SECURITY.md` links to it. In public repositories the threat model is public: names of environment variables are fine, values and step-by-step details of unfixed weaknesses are not.
+
+A starter is a prompt, not documentation: replace it with real content from the code. An agent that finds a doc still a starter, missing, or out of date says so and proposes the fix.
 
 ## 13. ChatGPT Projects setup (manual)
 

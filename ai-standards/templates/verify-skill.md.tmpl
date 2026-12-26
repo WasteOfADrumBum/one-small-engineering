@@ -1,0 +1,17 @@
+---
+name: verify
+description: How to prove a change to {{projectName}} works before calling it done: the checks to run, how to test UI and accessibility, and how to check the live deployment. Use after any code, content or config change and before opening or merging a pull request.
+---
+
+# Verify a change to {{projectName}}
+
+<!-- Starter from One Small Engineering ai-standards. This file belongs to the project: `ose ai sync` creates it once and never changes it. Replace each prompt with this project's real commands, then delete this comment. -->
+
+Run the steps that apply to the change. Report each as passed, failed or not run (with the reason), quoting the command and its summary line. Never skip or weaken a check to get green.
+
+1. **Install:** the clean install command.
+2. **Static checks:** lint, format, type check.
+3. **Tests:** unit and integration commands; add a test for changed behavior.
+4. **UI and accessibility:** end-to-end and axe commands; then a keyboard-only pass and a screen reader pass of the changed flow (list them as not run if you could not do them).
+5. **Build:** the production build command.
+6. **Live deployment:** where it deploys, how a preview is produced for a PR, and what to check on production after merge.
