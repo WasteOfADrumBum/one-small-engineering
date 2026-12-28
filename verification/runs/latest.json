@@ -1,8 +1,8 @@
 {
-  "collectedAt": "2026-10-28T21:07:07Z",
-  "executor": "local",
-  "runUrl": null,
-  "invokedBy": "local run via engineering:check",
+  "collectedAt": "2026-12-28T06:42:42Z",
+  "executor": "github-actions",
+  "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/52241516399/attempts/1",
+  "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
   "execute": false,
   "remediation": {
     "personal-portfolio": [
@@ -30,83 +30,83 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+        "sha": "c6fcad225b6a0c8c9de0440f2df2959aff28576f",
         "source": "live head of main",
-        "liveSha": "ec49fd7907e9c901e6e4871732c7fe51881e5d3d",
+        "liveSha": "c6fcad225b6a0c8c9de0440f2df2959aff28576f",
         "drift": null
       },
       "collectors": [
         {
+          "name": "repo-structure",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-repo-structure-c6fcad2-5759b0eb",
+          "reused": false
+        },
+        {
+          "name": "build-test",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-build-test-c6fcad2-eb4185a1",
+          "reused": false
+        },
+        {
+          "name": "lint-format-types",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-lint-format-types-c6fcad2-135afc86",
+          "reused": false
+        },
+        {
           "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-cortex-ci-results-ec49fd7-330a5ec7",
+          "result": "pass",
+          "evidenceId": "ev-cortex-ci-results-c6fcad2-39060c77",
+          "reused": false
+        },
+        {
+          "name": "dependency-audit",
+          "result": "pass",
+          "evidenceId": "ev-cortex-dependency-audit-c6fcad2-01019609",
+          "reused": false
+        },
+        {
+          "name": "secret-scan",
+          "result": "pass",
+          "evidenceId": "ev-cortex-secret-scan-c6fcad2-fee86cc3",
+          "reused": false
+        },
+        {
+          "name": "accessibility",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-accessibility-c6fcad2-8296a810",
           "reused": false
         },
         {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-cortex-deployment-health-ec49fd7-80f95d1a",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-deployment-health-c6fcad2-a3ff051a",
+          "reused": false
+        },
+        {
+          "name": "documentation",
+          "result": "inconclusive",
+          "evidenceId": "ev-cortex-documentation-c6fcad2-f9ff3b29",
           "reused": false
         }
       ]
     },
     {
       "project": "one-small-ai-workforce",
-      "access": "not-visible",
-      "accessReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "access": "ok",
+      "accessReason": null,
       "target": {
-        "sha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-        "source": "registry snapshot (live head unavailable)",
-        "liveSha": null,
+        "sha": "3bf3725f85ef7538e937dce4666ee1197627600f",
+        "source": "live head of main",
+        "liveSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
         "drift": null
       },
       "collectors": [
         {
-          "name": "repo-structure",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-repo-structure-c70d8b1-956c945b",
-          "reused": false
-        },
-        {
-          "name": "build-test",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-          "reused": false
-        },
-        {
-          "name": "lint-format-types",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-0e87bc58",
-          "reused": false
-        },
-        {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-ci-results-c70d8b1-1f512833",
-          "reused": false
-        },
-        {
-          "name": "dependency-audit",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-ad200744",
-          "reused": false
-        },
-        {
-          "name": "secret-scan",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
-          "reused": false
-        },
-        {
-          "name": "accessibility",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-accessibility-c70d8b1-8770fa90",
-          "reused": false
-        },
-        {
-          "name": "documentation",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ai-workforce-documentation-c70d8b1-ffee6cea",
+          "name": "deployment-health",
+          "result": "inconclusive",
+          "evidenceId": "ev-one-small-ai-workforce-deployment-health-3bf3725-eb8e9f2e",
           "reused": false
         }
       ]
@@ -116,16 +116,22 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-        "source": "release candidate (PR #3, modspack-2-0)",
-        "liveSha": "80cc269ebb7c20aca5f6ca03214954726fb494f7",
-        "drift": null
+        "sha": "03ab44a4f4be78e8298371eaabdb4d35cf1874a0",
+        "source": "release candidate (PR #5, main)",
+        "liveSha": "785ac29fb8f281e3ef39cdeffb2938da8def6a79",
+        "drift": "live main is at 785ac29; the registry candidate is 03ab44a (an owner update)"
       },
       "collectors": [
         {
           "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-mods-pack-ci-results-80cc269-bd14b314",
+          "result": "fail",
+          "evidenceId": "ev-one-small-mods-pack-ci-results-03ab44a-52c05893",
+          "reused": false
+        },
+        {
+          "name": "dependency-audit",
+          "result": "fail",
+          "evidenceId": "ev-one-small-mods-pack-dependency-audit-03ab44a-40830f36",
           "reused": false
         }
       ]
@@ -135,22 +141,16 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+        "sha": "225090c8e2400e34664d581292aea634465f655a",
         "source": "live head of main",
-        "liveSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
-        "drift": "registry snapshot is 2471b18; live head is fa2d17f (registry sync refreshes it)"
+        "liveSha": "225090c8e2400e34664d581292aea634465f655a",
+        "drift": null
       },
       "collectors": [
         {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-photography-ci-results-fa2d17f-05128f81",
-          "reused": false
-        },
-        {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-photography-deployment-health-fa2d17f-f67b9da9",
+          "result": "inconclusive",
+          "evidenceId": "ev-one-small-photography-deployment-health-225090c-a5486776",
           "reused": false
         }
       ]
@@ -160,22 +160,16 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
+        "sha": "cbb918ecd37743993ed359ce400f186720625d56",
         "source": "live head of main",
-        "liveSha": "d6854deb5cb40e248a7b464f7995b08ce93aaf5e",
-        "drift": "registry snapshot is 923fb11; live head is d6854de (registry sync refreshes it)"
+        "liveSha": "cbb918ecd37743993ed359ce400f186720625d56",
+        "drift": null
       },
       "collectors": [
         {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-studio-ci-results-d6854de-fa913bb0",
-          "reused": false
-        },
-        {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-studio-deployment-health-d6854de-970cfe92",
+          "result": "inconclusive",
+          "evidenceId": "ev-one-small-studio-deployment-health-cbb918e-d9753a33",
           "reused": false
         }
       ]
@@ -185,22 +179,16 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "94438ee63ed8c72c027be4d58fc0b168236d213d",
-        "source": "live head of main",
-        "liveSha": "94438ee63ed8c72c027be4d58fc0b168236d213d",
-        "drift": null
+        "sha": "9a13c9e22d094a95364262a1ae89f666febac892",
+        "source": "release candidate (PR #34, main)",
+        "liveSha": "5d5ef01e95ef6c031e85809b81df83584cd7dd56",
+        "drift": "live main is at 5d5ef01; the registry candidate is 9a13c9e (an owner update)"
       },
       "collectors": [
         {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ui-ci-results-94438ee-0475c8d2",
-          "reused": false
-        },
-        {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-one-small-ui-deployment-health-94438ee-ae0893ff",
+          "result": "inconclusive",
+          "evidenceId": "ev-one-small-ui-deployment-health-9a13c9e-c761360c",
           "reused": false
         }
       ]
@@ -210,22 +198,16 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
+        "sha": "b0b81c9cd51026d04d7f022c881da6669ec6f92e",
         "source": "live head of main",
-        "liveSha": "56ea76e631008695d6b8c4cd6ee8fecd2ae5e302",
-        "drift": "registry snapshot is 684ef3c; live head is 56ea76e (registry sync refreshes it)"
+        "liveSha": "b0b81c9cd51026d04d7f022c881da6669ec6f92e",
+        "drift": null
       },
       "collectors": [
         {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-personal-portfolio-ci-results-56ea76e-ea76ee50",
-          "reused": false
-        },
-        {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-personal-portfolio-deployment-health-56ea76e-439cbcc3",
+          "result": "inconclusive",
+          "evidenceId": "ev-personal-portfolio-deployment-health-b0b81c9-9f51096d",
           "reused": false
         }
       ]
@@ -235,22 +217,16 @@
       "access": "ok",
       "accessReason": null,
       "target": {
-        "sha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
+        "sha": "166b0df82d2db965a29e65060311ff5514b9ce62",
         "source": "live head of main",
-        "liveSha": "f9f14be45796bf5919e58f6b34ee1636ecd48a77",
-        "drift": "registry snapshot is 11975d0; live head is f9f14be (registry sync refreshes it)"
+        "liveSha": "166b0df82d2db965a29e65060311ff5514b9ce62",
+        "drift": null
       },
       "collectors": [
         {
-          "name": "ci-results",
-          "result": "unavailable",
-          "evidenceId": "ev-taskforge-ci-results-f9f14be-ef462fd9",
-          "reused": false
-        },
-        {
           "name": "deployment-health",
-          "result": "unavailable",
-          "evidenceId": "ev-taskforge-deployment-health-f9f14be-69d2920c",
+          "result": "inconclusive",
+          "evidenceId": "ev-taskforge-deployment-health-166b0df-b0a3b8c8",
           "reused": false
         }
       ]
