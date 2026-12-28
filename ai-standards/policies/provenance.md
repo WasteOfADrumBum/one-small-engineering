@@ -17,7 +17,7 @@ title: AI provenance (who did what, and why)
 
 ### Formats
 
-Commit (trailers go in the last paragraph, one per line, after any `Co-Authored-By`):
+Commit (trailers go in the last paragraph, one per line, with any `Co-Authored-By` line last in that same paragraph so git and GitHub both read them):
 
 ```text
 fix(nav): keep focus inside the mobile menu
@@ -26,6 +26,7 @@ AI-Agent: claude-duet
 AI-Role: made
 AI-Reason: keyboard users could tab out of the open menu (WCAG 2.4.3)
 AI-Task: #42
+Co-Authored-By: <name> <email>
 ```
 
 PR body:
@@ -52,7 +53,7 @@ Ledger line in `.engineering/PROVENANCE.md` (use the PR number, or the branch na
 
 ### Claude Duet (`claude-duet`)
 
-Claude sessions run from Joshua's Claude Duet app (cloud Claude Code). Add the trailers to every commit you author (after `Co-Authored-By`), fill the PR's Provenance section with what you made and what you ran, append the ledger line in the same PR, and when you merge add a `merged` line to the PR as a comment. Claude Code run by Joshua on his own machine signs as `claude-code`.
+Claude sessions run from Joshua's Claude Duet app (cloud Claude Code). Add the trailers to every commit you author (in the same last paragraph as `Co-Authored-By`, which stays last), fill the PR's Provenance section with what you made and what you ran, append the ledger line in the same PR, and when you merge add a `merged` line to the PR as a comment. Claude Code run by Joshua on his own machine signs as `claude-code`.
 
 ### ChatGPT Codex (`chatgpt-codex`)
 
