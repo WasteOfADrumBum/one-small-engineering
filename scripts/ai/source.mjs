@@ -71,6 +71,7 @@ export function loadSource(dir = SOURCE_DIR) {
     if (adapterPaths.has(d.path.toLowerCase())) problems.push(`projectDocs ${d.id}: path is also written by an adapter`)
     if (docPaths.has(d.path.toLowerCase())) problems.push(`projectDocs ${d.id}: duplicate path ${d.path}`)
     docPaths.add(d.path.toLowerCase())
+    if (d.skipIfExists !== undefined && (!Array.isArray(d.skipIfExists) || d.skipIfExists.some(p => typeof p !== 'string' || !p || p.includes('..') || p.startsWith('/')))) problems.push(`projectDocs ${d.id}: skipIfExists must list relative paths inside the repository`)
   }
   if (new Set(docs.map(d => d.id)).size !== docs.length) problems.push('projectDocs: duplicate id')
   for (const id of manifest.defaultAdapters) if (!manifest.adapters.some(a => a.id === id)) problems.push(`defaultAdapters: unknown adapter ${id}`)

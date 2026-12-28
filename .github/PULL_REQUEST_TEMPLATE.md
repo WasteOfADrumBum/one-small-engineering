@@ -53,6 +53,12 @@
 - Builder (person or AI tool):
 - Independent verifier (must differ from the builder):
 
+## Provenance
+
+<!-- One line per agent action: "- <agent id> | <role> | <why> | <checked>". Roles: made, reviewed, approved, merged, reverted. Reviewers and mergers add their line in a review or comment. Rules: ai-standards/policies/provenance.md -->
+
+-
+
 ## Human approval requirement
 
 - [ ] This PR records or depends on **Joshua Small's** approval, linked as evidence. AI assistants never record approval on their own.
