@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "one-small-engineering/ai-standards",
   "repository": "WasteOfADrumBum/one-small-engineering",
-  "policyVersion": "1.2.0",
+  "policyVersion": "1.3.0",
   "policies": [
     {
       "id": "autonomy",
@@ -59,6 +59,11 @@
       "id": "project-context",
       "file": "policies/project-context.md",
       "sha256": "00b3752ad915843617134f17985fa59e1331b1216d41f52a48d1075e0faf2b47"
+    },
+    {
+      "id": "provenance",
+      "file": "policies/provenance.md",
+      "sha256": "4271fe3c971ad77f3b078dc963bbc32ae3babd5475ad957f7c48892937731138"
     }
   ],
   "templates": [
@@ -111,6 +116,21 @@
       "id": "skill.verify",
       "file": "templates/verify-skill.md.tmpl",
       "sha256": "0ae03dcb39077c94e1b39763993dd68f21ff1e02de360d998063e11605b8d8f3"
+    },
+    {
+      "id": "doc.provenance-ledger",
+      "file": "templates/provenance-ledger.md.tmpl",
+      "sha256": "6ab0f4245657bb53ebba5e16c63d0bebd5fd7fb459e10fe5f6abd9ede4a2fd51"
+    },
+    {
+      "id": "github.pr-template",
+      "file": "templates/pr-template.md.tmpl",
+      "sha256": "3ffc44b10c48ab476f1d59854340724e3c1edf67448da6cad40facb54f0b9a3d"
+    },
+    {
+      "id": "github.provenance-workflow",
+      "file": "templates/provenance-workflow.yml.tmpl",
+      "sha256": "d72523de05c3b560057270844d92209a8dca836d5c050e12556aad8bcac8d643"
     }
   ],
   "adapters": [
@@ -186,6 +206,32 @@
       "title": "Verify skill",
       "path": ".claude/skills/verify/SKILL.md",
       "template": "skill.verify"
+    },
+    {
+      "id": "provenance-ledger",
+      "title": "Provenance ledger",
+      "path": ".engineering/PROVENANCE.md",
+      "template": "doc.provenance-ledger"
+    },
+    {
+      "id": "pr-template",
+      "title": "Pull request template with a Provenance section",
+      "path": ".github/pull_request_template.md",
+      "template": "github.pr-template",
+      "skipIfExists": [
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        "PULL_REQUEST_TEMPLATE.md",
+        "pull_request_template.md",
+        "docs/PULL_REQUEST_TEMPLATE.md",
+        "docs/pull_request_template.md",
+        ".github/PULL_REQUEST_TEMPLATE"
+      ]
+    },
+    {
+      "id": "provenance-workflow",
+      "title": "Provenance check (advisory)",
+      "path": ".github/workflows/provenance.yml",
+      "template": "github.provenance-workflow"
     }
   ],
   "history": {

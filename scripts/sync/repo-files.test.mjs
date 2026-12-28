@@ -24,7 +24,8 @@ test('no workflow uses pull_request_target, unpinned actions or an unlisted priv
       if (!(ALLOWED_EVENTS[f] || []).includes(ev)) assert.doesNotMatch(text, new RegExp(ev), f)
     }
     for (const m of text.matchAll(/uses:\s*(\S+)/g)) assert.match(m[1], /@[0-9a-f]{40}$/, `${f}: ${m[1]} must be pinned to a commit SHA`)
-    assert.match(text, /persist-credentials: false/, f)
+    // A workflow with no checkout (provenance.yml reads only the event file) has no credentials to persist.
+    if (/actions\/checkout@/.test(text)) assert.match(text, /persist-credentials: false/, f)
   }
 })
 

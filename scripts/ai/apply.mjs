@@ -41,12 +41,14 @@ export function readTarget(root, source, io = nodeIo) {
   if (manifestText !== null) { try { old = JSON.parse(manifestText) } catch { old = null } }
   const files = {}
   for (const rel of pathsToRead(source, old)) files[rel] = readOrNull(io, inside(root, rel))
+  const present = {}
+  for (const doc of source.manifest.projectDocs || []) for (const rel of doc.skipIfExists || []) present[rel] = io.exists(inside(root, rel))
   let packageJson = null
   const pkgText = readOrNull(io, join(root, 'package.json'))
   if (pkgText) { try { packageJson = JSON.parse(pkgText) } catch { packageJson = null } }
   const lockfiles = ['package-lock.json', 'pnpm-lock.yaml', 'yarn.lock'].filter(f => io.exists(join(root, f)))
   const name = root.split(/[\\/]/).filter(Boolean).pop()
-  return { root, name, files, packageJson, lockfiles, detected: detectProject({ name: null, packageJson, lockfiles }) }
+  return { root, name, files, present, packageJson, lockfiles, detected: detectProject({ name: null, packageJson, lockfiles }) }
 }
 
 export function isSourceRepository(root, source, io = nodeIo) {

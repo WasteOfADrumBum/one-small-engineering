@@ -40,7 +40,7 @@ ai-standards/                                .ai/
 3. Project rules: `.ai/project.md` and project text outside managed blocks. They refine shared policies but never remove a Level 3 safeguard. A project rule may define what counts as authorization (for example Reflections Manga: "commit and push once a story is approved").
 4. Shared policies: `.ai/shared/*.md`.
 
-The task brief adds scope and acceptance criteria on top. Policies: autonomy, security, architecture, code quality, testing, accessibility (WCAG 2.2 AA), documentation, completion, collaboration (multi-agent roles), learning (turning repeat corrections into rules), project context (product, design and threat model docs plus the verify skill, section 12a).
+The task brief adds scope and acceptance criteria on top. Policies: autonomy, security, architecture, code quality, testing, accessibility (WCAG 2.2 AA), documentation, completion, collaboration (multi-agent roles), learning (turning repeat corrections into rules), project context (product, design and threat model docs plus the verify skill, section 12a), provenance (who did what and why, section 12b).
 
 ## 3. Risk-based autonomy (default policy)
 
@@ -157,6 +157,22 @@ Why: without written principles agents guess, and without a threat model they ei
 The root `SECURITY.md`, where it exists, stays the GitHub vulnerability reporting policy; `docs/SECURITY.md` links to it. In public repositories the threat model is public: names of environment variables are fine, values and step-by-step details of unfixed weaknesses are not.
 
 A starter is a prompt, not documentation: replace it with real content from the code. An agent that finds a doc still a starter, missing, or out of date says so and proposes the fix.
+
+## 12b. Provenance: who did what, and why (policy 1.3.0)
+
+Separate from the changelog, every change records which agent made, reviewed, approved, merged or reverted it, and why. Policy: [`ai-standards/policies/provenance.md`](../ai-standards/policies/provenance.md), with a section of instructions for each agent (Claude Duet, ChatGPT Codex, Grok's Bulma) and for Joshua Small.
+
+| Where | Format | Written by |
+| --- | --- | --- |
+| Commit trailers | `AI-Agent: claude-duet`, `AI-Role: made`, `AI-Reason: <why>`, `AI-Task: <ref>` | the agent that authors the commit |
+| PR body `## Provenance` | `- <agent> \| <role> \| <why> \| <checked>` | the maker in the body; reviewers, approvers and mergers in their review or comment |
+| `.engineering/PROVENANCE.md` | `- date \| #PR \| agent: role \| why`, append-only, one line per PR | the PR's maker, in the same PR |
+
+Agent ids: `claude-duet`, `claude-code`, `chatgpt-codex`, `chatgpt`, `grok-bulma`, `copilot`, `gemini`, `joshua`; a new agent uses `<tool>-<name>`. Roles: `made`, `reviewed`, `approved`, `merged`, `reverted`.
+
+`ose ai sync` seeds three project-owned starters once: the ledger, a pull request template with the Provenance section (skipped when the repository already has a template anywhere GitHub reads one, through the `skipIfExists` manifest field) and `.github/workflows/provenance.yml`. That workflow is advisory: it reads the PR body from the event file, warns when there is no valid Provenance line, never fails, needs no checkout, token or secret, skips bot PRs, and is never added to a ruleset.
+
+Read it back: `git log --format='%h %(trailers:key=AI-Agent,valueonly,separator=%x2C) %s'`, the ledger, and each PR's Provenance section. Provenance is a record, never an approval: the autonomy and collaboration policies still decide who may merge. ChatGPT and Grok read their instructions outside the repository, so paste the policy's section for them into their own instructions.
 
 ## 13. ChatGPT Projects setup (manual)
 
