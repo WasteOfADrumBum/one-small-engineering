@@ -2,6 +2,10 @@
 
 Each policy version is applied to managed repositories with `ose ai sync --all`. Versions follow semver: patch for wording that does not change behavior, minor for new or stricter rules, major for changes that remove or reverse a rule.
 
+## 1.2.0 (2026-12-28)
+
+- `collaboration` policy: every PR with a meaningful change also refreshes the project's continuity checkpoint (`.engineering/state.json`), which regenerates `.engineering/HANDOFF.md`; sessions start by reading that handoff; repositories without `.engineering/` get the continuity install first. A handoff names open owner steps, what is next, who is on it and known blockers. The continuity contract (`standards/agent-continuity.md`) is unchanged.
+
 ## 1.1.0 (2026-12-26)
 
 - New policy `project-context`: agents read `docs/PRODUCT.md`, `docs/DESIGN.md` and `docs/SECURITY.md` (threat model) before working in their area, keep every control the threat model lists without adding friction for accepted risks, and follow `.claude/skills/verify/SKILL.md` before reporting work as done.
