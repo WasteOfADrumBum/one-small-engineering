@@ -1,4 +1,4 @@
-<!-- generated from .engineering/state.json (revision 3); edit state.json through a checkpoint, not this file -->
+<!-- generated from .engineering/state.json (revision 4); edit state.json through a checkpoint, not this file -->
 
 # one-small-engineering: development status
 
@@ -8,11 +8,11 @@ All values are **agent-reported**, not independently verified. Check GitHub befo
 - Active task: none recorded
 - Branch: `claude/pr-watch`
 - Recorded commit: `4975c15` on `claude/pr-watch`
-- Last checkpoint: 2026-12-30T18:10:59Z by Claude Code (Claude Duet)
+- Last checkpoint: 2026-12-30T18:11:21Z by Claude Code (Claude Duet)
 
 ## Next action
 
-Nothing queued for agents beyond keeping provenance and the handoff current in every PR. Leave the owner PRs below to Joshua Small.
+Nothing queued for agents beyond keeping provenance and the handoff current in every PR. Merge green PRs and fix red ones until mergeable (standards/release.md, Stale and red work); the daily PR watch issue lists anything left.
 
 ## Completed
 
@@ -24,7 +24,7 @@ Nothing queued for agents beyond keeping provenance and the handoff current in e
 
 ## In progress
 
-- PR #445: weekly reports refresh from the sync bot (open)
+_none recorded_
 
 ## Tests (agent-reported)
 
