@@ -127,9 +127,15 @@ export function planSync(source, target, options = {}) {
   const projectName = /^# Project rules: (.+)$/m.exec(normalizeEol(projectMd))?.[1]?.trim() || target.name
 
   // Project context docs: starters written once when missing, then project-owned (never changed).
+  // skipIfExists: another file or folder already serves the purpose (target.present comes from
+  // readTarget; an in-memory target can list such paths in files instead).
+  const present = p => read(p) !== null || Boolean(target.present && target.present[p])
   for (const doc of projectDocs(source)) {
     const current = read(doc.path)
-    if (current === null) {
+    const alternative = current === null ? (doc.skipIfExists || []).find(p => p !== doc.path && present(p)) : undefined
+    if (alternative) {
+      actions.push({ path: doc.path, kind: 'seed', op: 'unchanged', content: null, original: null, reason: `not created: ${alternative} already serves this purpose`, part: null })
+    } else if (current === null) {
       const content = renderProjectDoc(source, doc, { projectName })
       actions.push({ path: doc.path, kind: 'seed', op: 'create', content, original: null, reason: `${doc.title} starter created (project-owned from now on)`, part: { before: null, after: content } })
     } else {

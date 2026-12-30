@@ -87,7 +87,7 @@ All eight active projects have a `sync` block (observe mode: nothing is needed i
 
 ## AI engineering standards
 
-[`ai-standards/`](ai-standards/) is the single source of the shared AI engineering policies (risk-based autonomy, security, testing, accessibility and more) for every One Small repository. `ose ai` ([docs/ai-standards.md](docs/ai-standards.md)) installs them into a repository as a versioned, checksummed copy in `.ai/` plus one marked block in `CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md` and `GEMINI.md`, and a portable ChatGPT Projects file. Project-specific rules stay in each repository. Change a policy here, then:
+[`ai-standards/`](ai-standards/) is the single source of the shared AI engineering policies (risk-based autonomy, security, testing, accessibility and more) for every One Small repository. `ose ai` ([docs/ai-standards.md](docs/ai-standards.md)) installs them into a repository as a versioned, checksummed copy in `.ai/` plus one marked block in `CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md` and `GEMINI.md`, and a portable ChatGPT Projects file. Project-specific rules stay in each repository. Every change also records which AI made, reviewed, approved or merged it, and why (commit trailers, a PR Provenance section and `.engineering/PROVENANCE.md`; [section 12b](docs/ai-standards.md#12b-provenance-who-did-what-and-why-policy-130)). Change a policy here, then:
 
 ```sh
 ose ai sync --all --dry-run   # what would change
