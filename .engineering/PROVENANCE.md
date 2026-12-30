@@ -7,3 +7,4 @@ Rules: `.ai/shared/provenance.md` (One Small AI Engineering Standards). Agent id
 One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <agent>: <role> | <why>`.
 
 - 2026-12-28 | #565 | claude-duet: made | ai-standards 1.3.0: provenance policy with per-agent instructions, ledger, PR template and advisory check
+- 2026-12-30 | #600 | claude-duet: made | daily PR watch issue for stale or red work across the repos

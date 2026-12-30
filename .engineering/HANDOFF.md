@@ -1,22 +1,22 @@
-<!-- generated from .engineering/state.json (revision 2) -->
+<!-- generated from .engineering/state.json (revision 4) -->
 
 # Handoff: one-small-engineering
 
 Read this, then **verify against GitHub** (branch head, open PRs, CI) before continuing. Nothing below is independently verified.
 
-- Checkpoint: revision 2, `provenance-2026-12-28`, 2026-12-28T17:36:36Z by Claude Code (Claude Duet)
+- Checkpoint: revision 4, `pr-watch-2026-12-30b`, 2026-12-30T18:11:21Z by Claude Code (Claude Duet)
 - Written by: a local edit that the agent then pushed; confirm the branch head matches
 - Uncommitted work outside this checkpoint: **none**
 
 ## Continue with
 
-Read docs/agent-continuity.md and ai-standards/CHANGELOG.md. Policy changes go through ose ai bump, then ose ai sync --all from a workspace that holds the project clones. Do not merge #297, #406 or #409 from an agent session.
+Read docs/agent-continuity.md and ai-standards/CHANGELOG.md. Policy changes go through ose ai bump, then ose ai sync --all from a workspace that holds the project clones. Joshua Small's Dec 30 rule: merge green PRs, fix red ones until mergeable.
 
 ## Unfinished
 
-- Owner: PR #297 records Cortex 2.0 sign-off; the approve-and-Undo check is still open (Joshua Small)
-- Owner: PR #406 regenerates release readiness reports; released projects read 0% because of the 30-day staleness rule, so it waits on his decision
-- Owner: PR #409 lets automerge take the weekly reports PR; needs his review
+- Cortex 2.0: the approve-and-Undo check and its audit-log line are still open (need a real morning briefing in Drive)
+- Reports: under the 30-day evidence window, shipped releases read 0% until fresh evidence lands (Joshua Small's call whether to keep that window)
+- Owner settings for docs/pr-watch.md: Allow auto-merge, delete head branches, Dependabot security updates, secret scanning per repo
 - Issue #5 (registry sync status) stays open as the sync dashboard
 
 ## Blockers

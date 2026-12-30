@@ -27,6 +27,7 @@ export const WRITE_MODULES = {
   'scripts/sync/write.mjs': 'restrictWrites: sync/* branches, draft PRs into main, the status issue, Validate registry dispatch',
   'scripts/sync/automerge.mjs': 'restrictAutomergeWrites: mark ready, merge on exact head, comment, Registry sync dispatch',
   'scripts/verify/remediation.mjs': 'ALLOWED endpoint list: one draft PR on a new branch; manual, gated workflow only',
+  'scripts/sync/pr-watch.mjs': 'restrictPrWatchWrites: create, update or close the one hub tracking issue with its fixed title',
   'scripts/state/push.mjs': 'fast-forward-only checkpoint commit on a project branch; run by agents, never by a hub workflow'
 }
 

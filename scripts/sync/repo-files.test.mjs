@@ -162,7 +162,7 @@ test('no workflow holds the SYNC_READER_TOKEN personal access token; private rea
     }
   }
   const readers = workflows.filter(([, t]) => /- id: reader\r?\n/.test(t)).map(([f]) => f).sort()
-  assert.deepEqual(readers, ['engineering.yml', 'registry-sync.yml', 'state.yml', 'watch.yml'])
+  assert.deepEqual(readers, ['engineering.yml', 'pr-watch.yml', 'registry-sync.yml', 'state.yml', 'watch.yml'])
   // In the orchestrator only the observe job gets it; the job that runs project code never does.
   const eng = read('.github/workflows/engineering.yml').replace(/\r\n/g, '\n')
   const execute = eng.split(/\n(?= {2}[a-z]+:$)/m).find(j => /^ {2}execute:/m.test(j))
