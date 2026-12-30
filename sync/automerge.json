@@ -12,6 +12,19 @@
     "workflowPath": ".github/workflows/validate.yml"
   },
   "holdLabel": "hold",
+  "reportsRefresh": {
+    "$comment": "Weekly refresh PRs from .github/workflows/reports-refresh.yml (docs/automerge.md#reports-refresh). Merged under the same author, review, single-commit-on-main, hold-label and required-check rules as sync PRs, but instead of the registry guard every changed file must match allowedPaths (generated reports and the orchestrator's ledgers; never the registry, policies, workflows or code). A stale refresh PR is rebuilt by dispatching the refresh workflow. Set enabled to false to leave refresh PRs to a person.",
+    "enabled": true,
+    "branch": "reports/refresh",
+    "commitAuthor": "One Small Reports Refresh",
+    "allowedPaths": [
+      "^reports/[A-Za-z0-9._/-]+\\.(?:md|json)$",
+      "^engineering/state\\.json$",
+      "^verification/evidence/[a-z0-9-]+\\.json$",
+      "^verification/runs/[A-Za-z0-9._-]+\\.json$"
+    ],
+    "maxFiles": 300
+  },
   "maxMergesPerRun": 8,
   "reconcileAfterMerge": true
 }

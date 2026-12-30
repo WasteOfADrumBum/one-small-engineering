@@ -434,3 +434,121 @@ test('a sync PR opened by the sync GitHub App, validated by its pull_request run
     assert.equal(out.results[0].decision, decision, login)
   }
 })
+
+// ---- Weekly reports refresh PRs (policy reportsRefresh, docs/automerge.md#reports-refresh) ----
+
+const { checkRefreshPolicy, refreshPathProblems } = await import('./automerge.mjs')
+const REFRESH_FILES = [
+  { filename: 'reports/dashboard.md', status: 'modified' },
+  { filename: 'reports/releases/cortex/2.0.0/checklist.md', status: 'modified' },
+  { filename: 'reports/verification/projects/cortex.json', status: 'added' },
+  { filename: 'engineering/state.json', status: 'modified' },
+  { filename: 'verification/evidence/cortex.json', status: 'modified' },
+  { filename: 'verification/runs/latest.json', status: 'modified' }
+]
+function refreshWorld(mutate = {}) {
+  const w = world()
+  w.st.pr.head.ref = 'reports/refresh'
+  w.st.pr.draft = false
+  w.st.pr.title = 'reports: weekly refresh as of 2026-12-21T06:37:00Z'
+  w.st.pr.user = { login: 'one-small-registry-sync[bot]', type: 'Bot' }
+  w.st.commit = { parents: [{ sha: MAIN }], commit: { author: { name: 'One Small Reports Refresh' } } }
+  w.st.files = REFRESH_FILES.map(f => ({ ...f }))
+  Object.assign(w.st, mutate)
+  return w
+}
+
+test('refresh: a weekly reports PR inside the allowed paths merges on its exact head', async () => {
+  const w = refreshWorld()
+  const out = await go(w)
+  assert.equal(out.results[0].decision, 'merged', out.results[0].reasons.join('; '))
+  assert.equal(w.st.merged[0].sha, HEAD)
+  assert.match(w.st.comments[0], /changed only generated reports and ledgers/)
+  assert.deepEqual(w.st.dispatches, [])
+})
+
+test('refresh: the registry, policies, workflows, code, renames and parent paths are never merged', async () => {
+  for (const f of [
+    { filename: 'projects/registry.json', status: 'modified' },
+    { filename: 'sync/automerge.json', status: 'modified' },
+    { filename: 'verification/policy.json', status: 'modified' },
+    { filename: 'engineering/remediation-prs.json', status: 'modified' },
+    { filename: '.github/workflows/automerge.yml', status: 'modified' },
+    { filename: 'scripts/sync/automerge.mjs', status: 'modified' },
+    { filename: 'reports/dashboard.sh', status: 'added' },
+    { filename: 'reports/../projects/registry.json', status: 'modified' },
+    { filename: 'reports/new.md', status: 'renamed', previous_filename: 'standards/release.md' }
+  ]) {
+    const w = refreshWorld({ files: [...REFRESH_FILES, f] })
+    const out = await go(w)
+    assert.equal(out.results[0].decision, 'reject', f.filename)
+    assert.deepEqual(w.st.writes, [], f.filename)
+  }
+})
+
+test('refresh: wrong commit author, untrusted PR author, two commits, a hold label or an empty diff is not merged', async () => {
+  const cases = [
+    w => { w.st.commit.commit.author.name = 'Someone' },
+    w => { w.st.pr.user = { login: 'mallory', type: 'User' } },
+    w => { w.st.pr.commits = 2 },
+    w => { w.st.pr.labels = [{ name: 'hold' }] },
+    w => { w.st.files = [] }
+  ]
+  for (const edit of cases) {
+    const w = refreshWorld()
+    edit(w)
+    const out = await go(w)
+    assert.notEqual(out.results[0].decision, 'merged')
+    assert.deepEqual(w.st.writes, [])
+  }
+})
+
+test('refresh: red or missing required checks keep it open', async () => {
+  for (const checks of [[chk(1, 'validate'), chk(2, 'ci-gate', 'completed', 'failure')], [chk(1, 'validate')]]) {
+    const w = refreshWorld({ checks })
+    const out = await go(w)
+    assert.notEqual(out.results[0].decision, 'merged')
+    assert.equal(w.st.merged.length, 0)
+  }
+})
+
+test('refresh: a stale refresh PR waits and, on a healing run, its workflow is dispatched to rebuild it', async () => {
+  const w = refreshWorld({ commit: { parents: [{ sha: fakeSha('old-main') }], commit: { author: { name: 'One Small Reports Refresh' } } } })
+  const out = await go(w, { healStale: true })
+  assert.equal(out.results[0].decision, 'wait')
+  assert.match(out.results[0].reasons[0], /refresh workflow must rebuild/)
+  assert.deepEqual(w.st.writes, ['POST /repos/WasteOfADrumBum/one-small-engineering/actions/workflows/reports-refresh.yml/dispatches'])
+  assert.deepEqual(w.st.dispatches, [{ ref: 'main' }])
+  // An event-chained run with no merge does not dispatch (no ping-pong).
+  const quiet = refreshWorld({ commit: { parents: [{ sha: fakeSha('old-main') }], commit: { author: { name: 'One Small Reports Refresh' } } } })
+  await go(quiet)
+  assert.deepEqual(quiet.st.writes, [])
+})
+
+test('refresh: disabled in the policy, a refresh branch is left to a person', async () => {
+  const w = refreshWorld()
+  const out = await run({ client: w.client, policy: { ...policy, reportsRefresh: { ...policy.reportsRefresh, enabled: false } }, validate })
+  assert.deepEqual(out.results, [])
+  assert.deepEqual(w.st.writes, [])
+})
+
+test('refresh policy cannot be widened to governed files, unanchored patterns or a sync branch', () => {
+  const ok = policy.reportsRefresh
+  assert.doesNotThrow(() => checkRefreshPolicy(ok))
+  assert.throws(() => checkRefreshPolicy({ ...ok, allowedPaths: [...ok.allowedPaths, '^projects/.*$'] }), /must not match projects\/registry\.json/)
+  assert.throws(() => checkRefreshPolicy({ ...ok, allowedPaths: ['^.*$'] }), /must not match/)
+  assert.throws(() => checkRefreshPolicy({ ...ok, allowedPaths: ['reports/.*'] }), /anchored/)
+  assert.throws(() => checkRefreshPolicy({ ...ok, branch: 'sync/reports' }), /outside sync/)
+  assert.throws(() => checkRefreshPolicy({ ...ok, commitAuthor: '' }), /commitAuthor/)
+  assert.deepEqual(refreshPathProblems(REFRESH_FILES, ok), [])
+})
+
+test('refresh dispatch is the only new write: ref main and no inputs', async () => {
+  const calls = []
+  const c = restrictAutomergeWrites({ request: async (m, p, o) => { calls.push(`${m} ${p}`); return {} }, paginate: async () => [] })
+  await c.request('POST', `${HUB}/actions/workflows/reports-refresh.yml/dispatches`, { body: { ref: 'main' } })
+  assert.throws(() => c.request('POST', `${HUB}/actions/workflows/reports-refresh.yml/dispatches`, { body: { ref: 'other' } }), AutomergeRefused)
+  assert.throws(() => c.request('POST', `${HUB}/actions/workflows/reports-refresh.yml/dispatches`, { body: { ref: 'main', inputs: { x: '1' } } }), AutomergeRefused)
+  assert.throws(() => c.request('POST', `${HUB}/actions/workflows/validate.yml/dispatches`, { body: { ref: 'main' } }), AutomergeRefused)
+  assert.equal(calls.length, 1)
+})
