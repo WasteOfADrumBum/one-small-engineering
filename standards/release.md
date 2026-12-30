@@ -57,6 +57,13 @@ A defect in the released scope is a maintenance fix: patch version, its own shor
 ### Future enhancement requests
 Add them to `release.enhancements`. They never reopen a released version. When enough accumulate, start a new release cycle at step 1.
 
+## Stale and red work
+
+A green, mergeable, revertible pull request is merged, not left for review. A red check on main or on a pull request is
+fixed until the change is mergeable, then merged, as long as nothing breaks. The daily [PR watch](../docs/pr-watch.md)
+keeps one hub issue listing anything open more than three days or red, Dependabot minor and patch updates merge on their
+own once required checks pass, and CodeQL runs on every public project. Release approval is unchanged.
+
 ## Cross-AI governance
 
 The registry ([`projects/registry.json`](../projects/registry.json)) on `main` is the **only authoritative status record**.

@@ -35,7 +35,7 @@ Every workflow in this repository, what starts it, and what it may change. "Hub"
 | Refresh reports (`reports-refresh.yml`) | `37 6 * * 1` (Mondays) | Run workflow | The newest scheduled orchestrator artifact; hub checkout | Main only, with the sync App token: the `reports/refresh` branch (one commit of generated reports and ledgers only) and one PR. Never merges | Job summary; `reports-refresh-<run>` artifact, 14 days |
 | Remediation (`remediation.yml`) | Never | By hand from main, with confirmation text | One target repository | One draft PR, only when `REMEDIATION_WRITE_ENABLED=true` and `REMEDIATION_TOKEN` are set. **Off by default**: `REMEDIATION_WRITE_ENABLED` is unset | The draft PR |
 
-The only workflow that merges is Auto-merge, and only routine sync PRs and the weekly reports refresh PR ([automerge.md](automerge.md)); pause it with the `AUTOMERGE_PAUSED=true` variable or a `hold` label. No workflow approves, tags, publishes or deploys. Release approval is Joshua Small's alone and is recorded by hand ([release.md](../standards/release.md)).
+The only workflow that merges is Auto-merge, and only routine sync PRs and the weekly reports refresh PR ([automerge.md](automerge.md)); pause it with the `AUTOMERGE_PAUSED=true` variable or a `hold` label. [PR watch](pr-watch.md) keeps one issue listing stale or red work across the repositories. No workflow approves, tags, publishes or deploys. Release approval is Joshua Small's alone and is recorded by hand ([release.md](../standards/release.md)).
 
 ### Credentials
 
