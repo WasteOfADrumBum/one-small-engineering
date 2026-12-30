@@ -14,7 +14,7 @@ Each project repository holds `.engineering/state.json` (schema: `schemas/projec
 | Agent-reported work | `.engineering/state.json` | A claim. Useful, never proof. |
 | Human decision | `decisions.made[]` with `decidedBy: human` and a `humanRef` | Only with a cited reference to where the human decided. |
 | Independent verification | Hub registry only, recorded by the assigned human verifier | Never in `state.json`. `provenance.independentVerification` is always `none` there. |
-| Missing or stale | `null`, empty, or a flag in the hub aggregation | Say "unknown". Never guess. |
+| Missing or stale | `null`, empty, a flag in the hub aggregation, or a Checkpoint freshness warning in project CI (older than 21 days, or `activePr` merged or closed; [docs](../docs/agent-continuity.md#freshness)) | Say "unknown". Never guess. Refresh the checkpoint. |
 
 ## Protocol
 

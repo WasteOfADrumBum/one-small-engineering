@@ -46,7 +46,7 @@ Defined in [`sync/field-ownership.json`](../sync/field-ownership.json) and enfor
 | `sync.lastSyncedAt` / `lastSyncedHead` / `configSource` | When the registry last absorbed a sync. |
 | top-level `lastUpdatedAt` | Set when a change is proposed. |
 
-Everything else is manual, including the project's own `visibility` (a mismatch with GitHub is a suggestion) and `sync.repositoryId`: gates, blockers, release status, target version, scope, ownership, approval, tier, lifecycle, ModsPack integration, missing evidence, manual evidence, other projects. When the facts suggest a manual change, it appears under **Suggested manual updates** in the PR and the status issue, and stays a suggestion.
+Everything else is manual, including the project's own `visibility` (a mismatch with GitHub appears as a suggestion, and the validator rejects the registry until a manual PR sets `visibility`, plus `repositorySnapshot.visibility` if `main` still holds the old snapshot, to what GitHub reports) and `sync.repositoryId`: gates, blockers, release status, target version, scope, ownership, approval, tier, lifecycle, ModsPack integration, missing evidence, manual evidence, other projects. When the facts suggest a manual change, it appears under **Suggested manual updates** in the PR and the status issue, and stays a suggestion.
 
 ### What counts as material
 

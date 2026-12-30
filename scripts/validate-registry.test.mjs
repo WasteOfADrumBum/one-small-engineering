@@ -393,3 +393,17 @@ test('maxLength, maxItems and minimum keywords are enforced', () => {
   const errors = validateAgainstSchema({ a: 'long', b: [1, 2], c: 1 }, s)
   assert.equal(errors.length, 3, errors.join('\n'))
 })
+
+test('recorded visibility must match the visibility registry sync last observed', () => {
+  const r = clone()
+  const p = project(r, 'one-small-ai-workforce')
+  p.repositorySnapshot.visibility = 'public'
+  p.visibility = 'private'
+  rejects(r, 'registry sync last observed the repository as "public"')
+  // Agreement passes, and a snapshot without a visibility (pre-1.2.0 or not yet read) is not judged.
+  p.visibility = 'public'
+  assert.deepEqual(run(r), [])
+  p.visibility = 'private'
+  delete p.repositorySnapshot.visibility
+  assert.deepEqual(run(r), [])
+})

@@ -114,7 +114,7 @@
         "archived": { "type": ["boolean", "null"] },
         "observedAt": { "$ref": "#/$defs/timestamp" },
         "visibility": {
-          "description": "Visibility GitHub reported. The project's own visibility field stays manual; a mismatch is a suggestion.",
+          "description": "Visibility GitHub reported. The project's own visibility field stays manual, and the validator rejects a registry where the two differ.",
           "type": "string",
           "enum": ["public", "private", "internal"]
         },

@@ -578,3 +578,90 @@ test('generated JSON uses the layout Prettier expects (short primitive arrays in
   const long = Array.from({ length: 12 }, (_, i) => `adapter-number-${i}`)
   assert.match(serializeJson({ long }), /"long": \[\n {4}"adapter-number-0",/)
 })
+
+// ---------------------------------------------------------------- project context docs
+
+const DOC_PATHS = ['docs/PRODUCT.md', 'docs/DESIGN.md', 'docs/SECURITY.md', '.claude/skills/verify/SKILL.md']
+
+test('project docs: missing starters are created once, named for the project, and never changed afterwards', () => {
+  const { root } = demoRepo()
+  install(source, root)
+  const after = snapshotTree(root)
+  for (const p of DOC_PATHS) assert.ok(after[p], `${p} created`)
+  assert.match(after['docs/SECURITY.md'], /^# Threat model: /)
+  assert.match(after['.claude/skills/verify/SKILL.md'], /^---\nname: verify\n/)
+  writeFileSync(join(root, 'docs/PRODUCT.md'), '# Product principles: Demo\n\n1. Real content.\n')
+  const again = install(source, root)
+  assert.equal(again.plan.changed, false, 'an edited starter is project-owned, not a conflict')
+  assert.equal(readFileSync(join(root, 'docs/PRODUCT.md'), 'utf8'), '# Product principles: Demo\n\n1. Real content.\n')
+})
+
+test('project docs: existing files are adopted untouched, including a root SECURITY.md policy', () => {
+  const existing = { 'docs/SECURITY.md': '# Threat model: mine\n', 'SECURITY.md': '# Security policy\n', '.claude/skills/verify/SKILL.md': '---\nname: verify\ndescription: mine\n---\n' }
+  const { root } = demoRepo(existing)
+  const { plan } = install(source, root)
+  const seeds = plan.actions.filter(a => a.kind === 'seed')
+  assert.deepEqual(seeds.filter(a => a.op === 'create').map(a => a.path).sort(), ['.ai/project.md', '.engineering/PROVENANCE.md', '.github/pull_request_template.md', '.github/workflows/provenance.yml', 'docs/DESIGN.md', 'docs/PRODUCT.md'])
+  const tree = snapshotTree(root)
+  for (const [p, text] of Object.entries(existing)) assert.equal(tree[p], text)
+})
+
+test('project docs: rollback of an install removes untouched starters and keeps edited ones', () => {
+  const { root } = demoRepo()
+  install(source, root)
+  writeFileSync(join(root, 'docs/DESIGN.md'), '# Design principles: Demo\n\nEdited.\n')
+  const r = cli(['ai', 'rollback', '--target', root])
+  assert.equal(r.code, 0, r.stderr)
+  assert.equal(existsSync(join(root, 'docs/PRODUCT.md')), false)
+  assert.equal(readFileSync(join(root, 'docs/DESIGN.md'), 'utf8'), '# Design principles: Demo\n\nEdited.\n')
+})
+
+test('project docs: source validation rejects unsafe or conflicting starter paths', () => {
+  const dir = copySource()
+  const mp = join(dir, 'manifest.json')
+  const m = JSON.parse(readFileSync(mp, 'utf8'))
+  m.projectDocs.push({ id: 'bad', title: 'Bad', path: '.ai/x.md', template: 'doc.product' }, { id: 'dup', title: 'Dup', path: 'CLAUDE.md', template: 'nope' })
+  writeFileSync(mp, JSON.stringify(m, null, 2) + '\n')
+  const problems = loadSource(dir).problems.join('\n')
+  assert.match(problems, /projectDocs bad: starter docs live outside \.ai\//)
+  assert.match(problems, /projectDocs dup: path is also written by an adapter/)
+  assert.match(problems, /projectDocs dup: unknown template nope/)
+})
+
+// ---------------------------------------------------------------- provenance (policy 1.3.0)
+
+test('provenance: install seeds the ledger, PR template and advisory workflow once', () => {
+  const { root } = demoRepo()
+  install(source, root)
+  const tree = snapshotTree(root)
+  assert.match(tree['.engineering/PROVENANCE.md'], /^# Provenance ledger: /)
+  assert.match(tree['.engineering/PROVENANCE.md'], /^One line per pull request, oldest first: /m)
+  assert.match(tree['.github/pull_request_template.md'], /^## Provenance$/m)
+  assert.match(tree['.github/workflows/provenance.yml'], /^permissions: \{\}$/m)
+  assert.doesNotMatch(tree['.github/workflows/provenance.yml'], /\$\{\{/, 'no expressions: values come from the event file')
+  assert.match(tree['.ai/shared/provenance.md'], /^## Core rules$/m)
+  writeFileSync(join(root, '.engineering/PROVENANCE.md'), tree['.engineering/PROVENANCE.md'] + '- 2026-12-28 | #1 | claude-duet: made | demo\n')
+  assert.equal(install(source, root).plan.changed, false, 'an appended ledger is project-owned, not a conflict')
+})
+
+test('provenance: an existing pull request template anywhere GitHub reads one is kept and no second one is added', () => {
+  for (const existing of [{ '.github/PULL_REQUEST_TEMPLATE.md': '## Mine\n' }, { 'docs/pull_request_template.md': '## Mine\n' }, { '.github/PULL_REQUEST_TEMPLATE/feature.md': '## Mine\n' }]) {
+    const { root } = demoRepo(existing)
+    const { plan } = install(source, root)
+    const seed = plan.actions.find(a => a.path === '.github/pull_request_template.md')
+    assert.equal(seed.op, 'unchanged')
+    assert.match(seed.reason, /already serves this purpose/)
+    assert.equal(existsSync(join(root, '.github/pull_request_template.md')), false)
+    const tree = snapshotTree(root)
+    for (const [p, text] of Object.entries(existing)) assert.equal(tree[p], text)
+  }
+})
+
+test('provenance: source validation rejects skipIfExists paths outside the repository', () => {
+  const dir = copySource()
+  const mp = join(dir, 'manifest.json')
+  const m = JSON.parse(readFileSync(mp, 'utf8'))
+  m.projectDocs.find(d => d.id === 'pr-template').skipIfExists.push('../elsewhere.md')
+  writeFileSync(mp, JSON.stringify(m, null, 2) + '\n')
+  assert.match(loadSource(dir).problems.join('\n'), /projectDocs pr-template: skipIfExists must list relative paths/)
+})

@@ -28,7 +28,7 @@ The single source of truth for the status, release readiness and quality evidenc
 | One Small Photography | [one-small-photography](https://github.com/WasteOfADrumBum/one-small-photography) | Showcase |
 | TaskForge | [TaskForge](https://github.com/WasteOfADrumBum/TaskForge) | Application |
 | Cortex | [cortex-brain-task](https://github.com/WasteOfADrumBum/cortex-brain-task) | Application |
-| One Small AI Workforce | [one-small-ai-workforce](https://github.com/WasteOfADrumBum/one-small-ai-workforce) (private) | Application |
+| One Small AI Workforce | [one-small-ai-workforce](https://github.com/WasteOfADrumBum/one-small-ai-workforce) | Application |
 
 Legacy and profile repositories (`one-small-photo`, `README-Generator`, `i18next_translation`, `react-flask-edu`, `WasteOfADrumBum`) are inventoried under `legacyRepositories`. Every other repository found on the account is listed under `otherRepositories` as `unclassified` until evidence supports a classification; none is assumed to be legacy.
 
@@ -66,6 +66,7 @@ Beyond the schema (required fields, enums, UTC timestamps, https URLs, SHAs):
 13. Automated evidence links inside the project's own repository and names a commit.
 14. A blocker's `gates` belong to the project, and `severity` is only used for `category: security`. A release `candidate` needs a `targetVersion` and is not dated after `lastUpdatedAt`.
 15. Dependencies name another registry project once, cite evidence, and release-required dependencies never form a cycle.
+16. A project's `visibility` equals the visibility registry sync last observed (`repositorySnapshot.visibility`), so the registry cannot keep calling a public repository private, or the reverse.
 
 ## How AI assistants should use it
 
@@ -86,7 +87,7 @@ All eight active projects have a `sync` block (observe mode: nothing is needed i
 
 ## AI engineering standards
 
-[`ai-standards/`](ai-standards/) is the single source of the shared AI engineering policies (risk-based autonomy, security, testing, accessibility and more) for every One Small repository. `ose ai` ([docs/ai-standards.md](docs/ai-standards.md)) installs them into a repository as a versioned, checksummed copy in `.ai/` plus one marked block in `CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md` and `GEMINI.md`, and a portable ChatGPT Projects file. Project-specific rules stay in each repository. Change a policy here, then:
+[`ai-standards/`](ai-standards/) is the single source of the shared AI engineering policies (risk-based autonomy, security, testing, accessibility and more) for every One Small repository. `ose ai` ([docs/ai-standards.md](docs/ai-standards.md)) installs them into a repository as a versioned, checksummed copy in `.ai/` plus one marked block in `CLAUDE.md`, `AGENTS.md`, `.github/copilot-instructions.md` and `GEMINI.md`, and a portable ChatGPT Projects file. Project-specific rules stay in each repository. Every change also records which AI made, reviewed, approved or merged it, and why (commit trailers, a PR Provenance section and `.engineering/PROVENANCE.md`; [section 12b](docs/ai-standards.md#12b-provenance-who-did-what-and-why-policy-130)). Change a policy here, then:
 
 ```sh
 ose ai sync --all --dry-run   # what would change
@@ -129,14 +130,18 @@ npm run sync:preview  # read-only: what registry sync would propose right now (n
 npm run sync:pilot    # read-only ModsPack pilot: seven checks against live GitHub
 npm run readiness     # release readiness for every project, from the registry alone
 npm run release:reports -- --as-of <UTC time>  # dashboard, per-project readiness and release prep (reports/)
-npm run release:check   # are the committed reports current?
+npm run release:check   # are the committed reports current? (refreshed weekly by reports-refresh.yml)
 npm run engineering:check   # observe all projects: sync, collect, verify, evaluate, prioritize (read-only on GitHub)
 npm run engineering:report -- --check   # are the committed engineering reports current? (offline)
 npm run engineering:prepare  # candidate fixes as local proposal files; writes nothing to GitHub
 npm run ai -- status          # AI standards: applied policy version per repository (offline)
 ```
 
-CI ([`.github/workflows/validate.yml`](.github/workflows/validate.yml)) runs on every pull request, push to `main`, merge-queue group and sync branch, with read-only permissions: `npm run check`, the field-ownership guard on `sync/*` branches, security scans, a project-code isolation test, and a final `ci-gate` job that is the one result a merge depends on ([docs/ci-cd.md](docs/ci-cd.md)). [Main integrity](.github/workflows/main-integrity.yml) runs on push and every six hours and flags any change to `main` that did not come from a merged PR. These are detection and code-level controls, not branch protection, which GitHub Free does not enforce on this private repository.
+CI ([`.github/workflows/validate.yml`](.github/workflows/validate.yml)) runs on every pull request, push to `main`, merge-queue group and sync branch, with read-only permissions: `npm run check`, the field-ownership guard on `sync/*` branches, security scans, a project-code isolation test, and a final `ci-gate` job that is the one result a merge depends on ([docs/ci-cd.md](docs/ci-cd.md)). [Main integrity](.github/workflows/main-integrity.yml) runs on push and every six hours and flags any change to `main` that did not come from a merged PR. These are detection and code-level controls on top of the **Protect main** ruleset (required `ci-gate`), which GitHub Free enforces only while this repository is public.
+
+## Reporting a vulnerability
+
+Report privately through a GitHub security advisory, never in a public issue: see [SECURITY.md](SECURITY.md).
 
 ## Proposing changes
 
@@ -169,4 +174,5 @@ agents/                         shared AI specs: project assessor, onboarding
 fixtures/sync/                  in-memory GitHub used by the tests
 docs/                           sync, readiness, verification and orchestrator docs; operations runbook; owner setup
 .github/                        PR template, workflows, Copilot instructions and prompts
+SECURITY.md                     how to report a vulnerability privately
 ```

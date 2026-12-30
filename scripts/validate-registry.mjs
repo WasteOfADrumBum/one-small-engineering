@@ -274,6 +274,14 @@ export function checkRules(registry, { now = new Date(), dod = parseDefinitionOf
     projectIds.set(p.id, at)
     noteRepo(p.repository, at)
 
+    // The hand-kept visibility must agree with what registry sync last read from GitHub. A sync PR
+    // that observes a change fails here until a manual PR sets visibility (and, if main still holds
+    // the old snapshot, repositorySnapshot.visibility) to what GitHub reports.
+    const seen = p.repositorySnapshot && p.repositorySnapshot.visibility
+    if (seen && seen !== p.visibility) {
+      err(at, `visibility is "${p.visibility}" but registry sync last observed the repository as "${seen}" (repositorySnapshot.visibility, ${p.repositorySnapshot.observedAt}); correct visibility to match GitHub`)
+    }
+
     // Evidence: IDs unique across the whole registry; every timestamp not after lastUpdatedAt.
     const evidence = new Map()
     const eventKeys = new Map()
