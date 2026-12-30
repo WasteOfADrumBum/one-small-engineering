@@ -1,10 +1,10 @@
 {
   "kind": "one-small-engineering/project-readiness",
   "generatedBy": "npm run release:reports",
-  "asOf": "2026-12-02T05:03:30Z",
+  "asOf": "2026-12-28T06:53:53Z",
   "staleDays": 30,
   "engineVersion": 1,
-  "registrySha256": "8cf121a44fc7ffaf8ec594d04d256403ac9504db2afc8bc19de20db49e0b4e5f",
+  "registrySha256": "c621dca0f7f72a12b253c2cc71ee6de4fb70548cfc741c55a94587a528d79888",
   "notice": "Readiness percentages are progress indicators, not release authorization. Only Joshua Small approves a release.",
   "project": {
     "id": "cortex",
@@ -15,13 +15,20 @@
       "currentVersion": "1.0.0",
       "targetVersion": "2.0.0",
       "releaseStatus": "in_progress",
-      "scopeDocument": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/main/CHANGELOG.md",
+      "scopeDocument": "https://github.com/WasteOfADrumBum/cortex-brain-task/blob/claude/release-2.0.0/CHANGELOG.md",
       "candidate": null,
-      "openPullRequests": [],
-      "head": "42c8c7a7966509052f9ee7a27b577976775211ef",
-      "snapshotObservedAt": "2026-11-20T04:28:15Z",
-      "lastSyncedAt": "2026-11-20T04:28:15Z",
-      "lastEvidenceAt": "2026-12-02T05:01:47Z",
+      "openPullRequests": [
+        {
+          "number": 63,
+          "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/63",
+          "headSha": "5ce8bfcfd3ba6fb0415eda660e0b9d7061210106",
+          "draft": false
+        }
+      ],
+      "head": "c6fcad225b6a0c8c9de0440f2df2959aff28576f",
+      "snapshotObservedAt": "2026-12-28T02:21:26Z",
+      "lastSyncedAt": "2026-12-28T02:21:26Z",
+      "lastEvidenceAt": "2026-12-28T02:13:43Z",
       "ownership": {
         "builder": "Claude Code",
         "verifier": "Joshua Small",
@@ -33,32 +40,49 @@
         "approvedAt": null,
         "evidenceRefs": []
       },
-      "registryNextAction": "Owner: once a morning briefing exists in /Cortex/briefings, approve one proposal, press Undo, and confirm /Cortex/logs/audit-YYYY-MM.jsonl has both lines; say so on hub PR #295 or in chat. Then critical-workflows and audit-logging are verified, the blocker resolves, his 2026-12-02 approval (cortex-owner-signoff-2026-12-02) is recorded, and 2.0.0 is marked released (changelog Unreleased folds into 2.0.0). The v2.0.0 tag is the owner's to create or ask for.",
+      "registryNextAction": "Owner: review the refreshed docs/acceptance/cortex-2.0-release-package.md (main at 42c8c7a), do the listed checks and sign off on the package refresh PR. Then record the approval and fold the cortex-brain-task changelog's Unreleased section into 2.0.0. The v2.0.0 tag is the owner's to create or ask for.",
       "missingEvidence": []
     },
     "derived": {
       "readiness": {
         "totalGates": 20,
-        "applicableGates": 18,
-        "verifiedGates": 15,
-        "remainingGates": 3,
+        "applicableGates": 19,
+        "verifiedGates": 0,
+        "remainingGates": 19,
         "byState": {
-          "verified": 15,
-          "in_progress": 2,
+          "verified": 0,
+          "in_progress": 1,
           "not_started": 0,
-          "blocked": 1,
-          "not_applicable": 2,
-          "unknown_stale": 0
+          "blocked": 4,
+          "not_applicable": 1,
+          "unknown_stale": 14
         },
-        "percentage": 83.3,
+        "percentage": 0,
         "prePublication": {
-          "applicable": 17,
-          "verified": 14
+          "applicable": 18,
+          "verified": 0
         },
-        "blockingFindings": 4,
-        "registryBlockers": 1,
+        "blockingFindings": 17,
+        "registryBlockers": 0,
         "missingIndependentVerification": [
-          "no-release-blockers"
+          "scope-complete",
+          "automated-checks",
+          "security-privacy-review",
+          "wcag-22-aa",
+          "keyboard-screen-reader",
+          "responsive-layouts",
+          "critical-workflows",
+          "production-deployment",
+          "documentation-accurate",
+          "no-release-blockers",
+          "authorization-boundaries",
+          "sensitive-data-handling",
+          "api-integration-security",
+          "integration-failure-handling",
+          "backup-recovery",
+          "audit-logging",
+          "deployment-rollback",
+          "e2e-critical-workflows"
         ],
         "candidateMoved": false,
         "ownershipValid": true,
@@ -71,22 +95,22 @@
           "id": "scope-complete",
           "requirement": "The approved release scope document is complete; every in-scope item is done.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
-              "id": "cortex-assistant-pr-42",
+              "id": "cortex-ops-pr-39",
               "type": "pull_request",
               "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
-              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/39",
+              "commitSha": "5ee4589d2e91706edc1a8165a760712b676224c8",
               "verifiedAt": "2026-11-12T12:49:26Z",
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-ops-pr-39 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-finances-pr-40",
@@ -98,7 +122,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-finances-pr-40 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-news-pr-41",
@@ -110,31 +134,19 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-news-pr-41 is 45 days old (window 30 days)"
             },
             {
-              "id": "cortex-ops-pr-39",
+              "id": "cortex-assistant-pr-42",
               "type": "pull_request",
               "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/39",
-              "commitSha": "5ee4589d2e91706edc1a8165a760712b676224c8",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
+              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
               "verifiedAt": "2026-11-12T12:49:26Z",
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-release-prep-pr-44",
@@ -146,37 +158,35 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-release-prep-pr-44 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ops-pr-39 is 45 days old (window 30 days)",
+            "current evidence: cortex-finances-pr-40 is 45 days old (window 30 days)",
+            "current evidence: cortex-news-pr-41 is 45 days old (window 30 days)",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "current evidence: cortex-release-prep-pr-44 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-scope-complete"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "automated-checks",
           "requirement": "Applicable build, lint, type check and automated tests pass in CI on the release commit.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-ci-main-42c8c7a",
-              "type": "workflow_run",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-ci-main-87e7723",
               "type": "workflow_run",
@@ -187,36 +197,30 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ci-main-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-automated-checks"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "security-privacy-review",
           "requirement": "Security and privacy review completed against [security.md](security.md).",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
               "id": "cortex-assistant-pr-42",
@@ -228,7 +232,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-finances-pr-40",
@@ -240,49 +244,32 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-finances-pr-40 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "current evidence: cortex-finances-pr-40 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-security-privacy-review"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "wcag-22-aa",
           "requirement": "Applicable WCAG 2.2 AA success criteria verified (automated checks plus manual review).",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-ci-main-42c8c7a",
-              "type": "workflow_run",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-ci-main-87e7723",
               "type": "workflow_run",
@@ -293,49 +280,31 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ci-main-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-wcag-22-aa"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "keyboard-screen-reader",
           "requirement": "Keyboard-only and screen-reader testing completed on the critical pages.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-ci-main-42c8c7a",
-              "type": "workflow_run",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-ci-main-87e7723",
               "type": "workflow_run",
@@ -346,49 +315,31 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ci-main-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-keyboard-screen-reader"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "responsive-layouts",
           "requirement": "Layouts tested at phone, tablet and desktop widths and at 200% zoom.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-ci-main-42c8c7a",
-              "type": "workflow_run",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-ci-main-87e7723",
               "type": "workflow_run",
@@ -399,36 +350,30 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ci-main-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-responsive-layouts"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "critical-workflows",
           "requirement": "Critical user workflows (navigation, contact form, media playback, galleries) tested.",
           "phase": "pre-publication",
-          "registryStatus": "in_progress",
-          "state": "in_progress",
+          "registryStatus": "blocked",
+          "state": "blocked",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
               "id": "cortex-assistant-pr-42",
@@ -440,7 +385,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-finances-pr-40",
@@ -452,67 +397,32 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-finances-pr-40 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
           "missing": [
             "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
-            "registry notes: Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run)"
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "current evidence: cortex-finances-pr-40 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
           ],
-          "notes": "Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run).",
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation.",
           "blockers": [
-            "approval-undo-not-run",
             "auto-critical-workflows-unverified"
           ],
-          "nextAction": "Finish the work and record evidence, then have the verifier re-check."
+          "nextAction": "Resolve auto-critical-workflows-unverified, then verify."
         },
         {
           "id": "production-deployment",
           "requirement": "The production deployment serves the release commit and behaves as tested.",
           "phase": "post-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
-            },
-            {
-              "id": "cortex-vercel-prod-42c8c7a",
-              "type": "deployment",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/deployments",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-vercel-prod-87e7723",
               "type": "deployment",
@@ -523,37 +433,31 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-vercel-prod-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-vercel-prod-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-production-deployment"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "documentation-accurate",
           "requirement": "README and essential docs describe the actual project, setup and deployment.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
-            },
             {
               "id": "cortex-release-prep-pr-44",
               "type": "pull_request",
@@ -564,15 +468,21 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-release-prep-pr-44 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-release-prep-pr-44 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-documentation-accurate"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "no-release-blockers",
@@ -593,58 +503,47 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-release-prep-pr-44 is 45 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
           "missing": [
             "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
-            "registry notes: Blocked by approval-undo-not-run until one approval and Undo have run"
+            "current evidence: cortex-release-prep-pr-44 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
           ],
-          "notes": "Blocked by approval-undo-not-run until one approval and Undo have run.",
-          "blockers": [
-            "approval-undo-not-run"
-          ],
-          "nextAction": "Resolve approval-undo-not-run, then verify."
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [],
+          "nextAction": "Record why the gate is blocked, resolve it, then verify."
         },
         {
           "id": "authentication",
           "requirement": "Sign-in, sign-out, session expiry and credential handling verified.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "in_progress",
           "applicable": true,
-          "provenance": "independent",
-          "evidence": [
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
-            }
-          ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "provenance": "none",
+          "evidence": [],
+          "lastObservedAt": null,
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
+          "missing": [
+            "evidence for this gate",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. Evidence (cortex-brain-task #40 and #42: dashboard key on every new route, bearer token on ingest) is listed in the release package; refs are left off this gate because the generated report line trips the gitleaks generic-api-key rule"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. Evidence (cortex-brain-task #40 and #42: dashboard key on every new route, bearer token on ingest) is listed in the release package; refs are left off this gate because the generated report line trips the gitleaks generic-api-key rule.",
           "blockers": [],
-          "nextAction": null
+          "nextAction": "Finish the work and record evidence, then have the verifier re-check."
         },
         {
           "id": "authorization-boundaries",
           "requirement": "Permission boundaries verified: users and agents can only do what they are allowed to.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
               "id": "cortex-assistant-pr-42",
@@ -656,49 +555,31 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-authorization-boundaries"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "sensitive-data-handling",
           "requirement": "Personal, financial and other sensitive data handling reviewed (collection, storage, display, retention).",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-assistant-pr-42",
-              "type": "pull_request",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
-              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
-              "verifiedAt": "2026-11-12T12:49:26Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-finances-pr-40",
               "type": "pull_request",
@@ -709,36 +590,43 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-finances-pr-40 is 45 days old (window 30 days)"
             },
             {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
+              "id": "cortex-assistant-pr-42",
+              "type": "pull_request",
+              "result": "builder_reported",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
+              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
+              "verifiedAt": "2026-11-12T12:49:26Z",
+              "recordedBy": "Claude Code",
               "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "provenance": "builder-reported",
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-finances-pr-40 is 45 days old (window 30 days)",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-sensitive-data-handling"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "api-integration-security",
           "requirement": "APIs and third-party integrations (Drive, Todoist, Calendar, AI providers, databases) secured and least-privilege.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
               "id": "cortex-assistant-pr-42",
@@ -750,7 +638,7 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-ops-pr-39",
@@ -762,48 +650,43 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ops-pr-39 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "current evidence: cortex-ops-pr-39 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-api-integration-security"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "integration-failure-handling",
           "requirement": "Behavior when each integration fails or times out is tested.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
-              "id": "cortex-assistant-pr-42",
+              "id": "cortex-ops-pr-39",
               "type": "pull_request",
               "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
-              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/39",
+              "commitSha": "5ee4589d2e91706edc1a8165a760712b676224c8",
               "verifiedAt": "2026-11-12T12:49:26Z",
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-ops-pr-39 is 45 days old (window 30 days)"
             },
             {
               "id": "cortex-news-pr-41",
@@ -815,77 +698,77 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-news-pr-41 is 45 days old (window 30 days)"
             },
             {
-              "id": "cortex-ops-pr-39",
+              "id": "cortex-assistant-pr-42",
               "type": "pull_request",
               "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/39",
-              "commitSha": "5ee4589d2e91706edc1a8165a760712b676224c8",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/42",
+              "commitSha": "5f219e4444cee1b644fa62792c4004db2f7a9536",
               "verifiedAt": "2026-11-12T12:49:26Z",
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ops-pr-39 is 45 days old (window 30 days)",
+            "current evidence: cortex-news-pr-41 is 45 days old (window 30 days)",
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-integration-failure-handling"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "backup-recovery",
           "requirement": "Backup and recovery verified with an actual restore, where the application stores data.",
           "phase": "pre-publication",
-          "registryStatus": "not_applicable",
-          "state": "not_applicable",
-          "applicable": false,
-          "provenance": "independent",
+          "registryStatus": "blocked",
+          "state": "blocked",
+          "applicable": true,
+          "provenance": "builder-reported",
           "evidence": [
             {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
+              "id": "cortex-finances-pr-40",
+              "type": "pull_request",
+              "result": "builder_reported",
+              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/pull/40",
+              "commitSha": "305ad8622abb46b5811c1ecd11d454a9c136c83a",
+              "verifiedAt": "2026-11-12T12:49:26Z",
+              "recordedBy": "Claude Code",
               "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "provenance": "builder-reported",
+              "stale": "cortex-finances-pr-40 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Not applicable to 2.0 since cortex-brain-task #49: Cortex no longer stores finance data (the P&L sheet stays in the owner's Drive with Drive's version history). Agreed by Joshua Small in his sign-off on hub PR #295.",
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-finances-pr-40 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation.",
           "blockers": [],
-          "nextAction": null
+          "nextAction": "Record why the gate is blocked, resolve it, then verify."
         },
         {
           "id": "audit-logging",
           "requirement": "Security-relevant and approval actions are logged appropriately, without logging secrets.",
           "phase": "pre-publication",
-          "registryStatus": "in_progress",
-          "state": "in_progress",
+          "registryStatus": "blocked",
+          "state": "blocked",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
             {
               "id": "cortex-assistant-pr-42",
@@ -897,66 +780,29 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-assistant-pr-42 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
           "missing": [
             "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
-            "registry notes: Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run)"
+            "current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation"
           ],
-          "notes": "Cortex 2.0: signed off by Joshua Small on 2026-12-02, but the approve-and-Undo step needs a morning briefing in /Cortex/briefings and none existed when this was recorded (no /Cortex/logs audit file either). Verified once one approval and its Undo have run and the audit file shows both lines (blocker approval-undo-not-run).",
-          "blockers": [
-            "approval-undo-not-run"
-          ],
-          "nextAction": "Finish the work and record evidence, then have the verifier re-check."
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation. The owner's Vercel settings are in place (blocker live-config-pending resolved 2026-11-25); the live check waits on the owner's attestation.",
+          "blockers": [],
+          "nextAction": "Record why the gate is blocked, resolve it, then verify."
         },
         {
           "id": "deployment-rollback",
           "requirement": "Deployment and rollback procedure verified.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
-            },
-            {
-              "id": "cortex-vercel-prod-42c8c7a",
-              "type": "deployment",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/deployments",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-vercel-prod-87e7723",
               "type": "deployment",
@@ -967,37 +813,31 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
+              "stale": "cortex-vercel-prod-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-vercel-prod-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-stale-deployment-rollback"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "e2e-critical-workflows",
           "requirement": "End-to-end tests of critical workflows pass against the release.",
           "phase": "pre-publication",
-          "registryStatus": "verified",
-          "state": "verified",
+          "registryStatus": "in_progress",
+          "state": "unknown_stale",
           "applicable": true,
-          "provenance": "independent",
+          "provenance": "builder-reported",
           "evidence": [
-            {
-              "id": "cortex-ci-main-42c8c7a",
-              "type": "workflow_run",
-              "result": "builder_reported",
-              "url": "https://github.com/WasteOfADrumBum/cortex-brain-task/actions/runs/44671742563",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-11-25T17:42:13Z",
-              "recordedBy": "Claude Code",
-              "origin": "manual",
-              "provenance": "builder-reported",
-              "stale": null
-            },
             {
               "id": "cortex-ci-main-87e7723",
               "type": "workflow_run",
@@ -1008,27 +848,22 @@
               "recordedBy": "Claude Code",
               "origin": "manual",
               "provenance": "builder-reported",
-              "stale": null
-            },
-            {
-              "id": "cortex-owner-signoff-2026-12-02",
-              "type": "manual_test",
-              "result": "pass",
-              "url": "https://github.com/WasteOfADrumBum/one-small-engineering/pull/295#issuecomment-7335497246",
-              "commitSha": "42c8c7a7966509052f9ee7a27b577976775211ef",
-              "verifiedAt": "2026-12-02T05:01:47Z",
-              "recordedBy": "Joshua Small",
-              "origin": "manual",
-              "provenance": "independent",
-              "stale": null
+              "stale": "cortex-ci-main-87e7723 is 45 days old (window 30 days)"
             }
           ],
-          "lastObservedAt": "2026-12-02T05:01:47Z",
+          "lastObservedAt": "2026-11-12T12:49:26Z",
           "failed": false,
-          "missing": [],
-          "notes": "Cortex 2.0: verified on Joshua Small's attestation of 2026-12-02 (hub PR #295) against the refreshed release package for main at 42c8c7a.",
-          "blockers": [],
-          "nextAction": null
+          "missing": [
+            "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+            "current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days)",
+            "registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation"
+          ],
+          "notes": "Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+          "blockers": [
+            "auto-critical-workflows-unverified",
+            "auto-stale-e2e-critical-workflows"
+          ],
+          "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
         },
         {
           "id": "user-data-isolation",
@@ -1049,7 +884,7 @@
               "recordedBy": "Joshua Small",
               "origin": "manual",
               "provenance": "independent",
-              "stale": null
+              "stale": "cortex-owner-final-verification-2026-11-11 is 47 days old (window 30 days)"
             }
           ],
           "lastObservedAt": "2026-11-11T05:46:33Z",
@@ -1064,23 +899,6 @@
         "merge": [],
         "release": [
           {
-            "id": "approval-undo-not-run",
-            "origin": "registry",
-            "status": "open",
-            "category": "manual",
-            "severity": null,
-            "blocks": "release",
-            "gates": [
-              "critical-workflows",
-              "audit-logging"
-            ],
-            "description": "Open: the release package's approve-and-Undo check and its audit-log line need one morning briefing in /Cortex/briefings. None existed when Joshua Small's sign-off was recorded on 2026-12-02 (Drive had no briefings folder and no /Cortex/logs file).",
-            "evidenceRefs": [
-              "cortex-owner-signoff-2026-12-02"
-            ],
-            "rule": null
-          },
-          {
             "id": "auto-critical-workflows-unverified",
             "origin": "derived",
             "status": "proposed",
@@ -1088,12 +906,13 @@
             "severity": null,
             "blocks": "release",
             "gates": [
-              "critical-workflows"
+              "critical-workflows",
+              "e2e-critical-workflows"
             ],
-            "description": "Critical workflows are not independently verified (critical-workflows).",
+            "description": "Critical workflows are not independently verified (critical-workflows, e2e-critical-workflows).",
             "evidenceRefs": [],
             "rule": "critical workflow gates must be verified before release",
-            "action": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+            "action": "Test the critical workflows on the candidate commit (critical-workflows, e2e-critical-workflows) and have the verifier record the result."
           },
           {
             "id": "auto-missing-verification",
@@ -1104,9 +923,11 @@
             "blocks": "release",
             "gates": [
               "critical-workflows",
+              "authentication",
+              "backup-recovery",
               "audit-logging"
             ],
-            "description": "2 applicable pre-publication gate(s) lack current independent verification.",
+            "description": "4 applicable pre-publication gate(s) lack current independent verification.",
             "evidenceRefs": [],
             "rule": "every applicable gate needs independent pass evidence",
             "action": null
@@ -1123,6 +944,253 @@
             "evidenceRefs": [],
             "rule": "approval.status approved with evidence, by the approval owner",
             "action": "Ask Joshua Small to review the evidence and approve or decline the release."
+          },
+          {
+            "id": "auto-stale-api-integration-security",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "api-integration-security"
+            ],
+            "description": "api-integration-security: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); current evidence: cortex-ops-pr-39 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-assistant-pr-42",
+              "cortex-ops-pr-39"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for api-integration-security on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-authorization-boundaries",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "authorization-boundaries"
+            ],
+            "description": "authorization-boundaries: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-assistant-pr-42"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for authorization-boundaries on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-automated-checks",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "automated-checks"
+            ],
+            "description": "automated-checks: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ci-main-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-deployment-rollback",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "deployment-rollback"
+            ],
+            "description": "deployment-rollback: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-vercel-prod-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-vercel-prod-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for deployment-rollback on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-documentation-accurate",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "documentation-accurate"
+            ],
+            "description": "documentation-accurate: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-release-prep-pr-44 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-release-prep-pr-44"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-e2e-critical-workflows",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "e2e-critical-workflows"
+            ],
+            "description": "e2e-critical-workflows: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ci-main-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for e2e-critical-workflows on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-integration-failure-handling",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "integration-failure-handling"
+            ],
+            "description": "integration-failure-handling: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ops-pr-39 is 45 days old (window 30 days); current evidence: cortex-news-pr-41 is 45 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ops-pr-39",
+              "cortex-news-pr-41",
+              "cortex-assistant-pr-42"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for integration-failure-handling on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-keyboard-screen-reader",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "keyboard-screen-reader"
+            ],
+            "description": "keyboard-screen-reader: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ci-main-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-production-deployment",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "production-deployment"
+            ],
+            "description": "production-deployment: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-vercel-prod-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-vercel-prod-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-responsive-layouts",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "responsive-layouts"
+            ],
+            "description": "responsive-layouts: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ci-main-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-scope-complete",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "scope-complete"
+            ],
+            "description": "scope-complete: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ops-pr-39 is 45 days old (window 30 days); current evidence: cortex-finances-pr-40 is 45 days old (window 30 days); current evidence: cortex-news-pr-41 is 45 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); current evidence: cortex-release-prep-pr-44 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ops-pr-39",
+              "cortex-finances-pr-40",
+              "cortex-news-pr-41",
+              "cortex-assistant-pr-42",
+              "cortex-release-prep-pr-44"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-security-privacy-review",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "security-privacy-review"
+            ],
+            "description": "security-privacy-review: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); current evidence: cortex-finances-pr-40 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-assistant-pr-42",
+              "cortex-finances-pr-40"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-sensitive-data-handling",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "sensitive-data-handling"
+            ],
+            "description": "sensitive-data-handling: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-finances-pr-40 is 45 days old (window 30 days); current evidence: cortex-assistant-pr-42 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-finances-pr-40",
+              "cortex-assistant-pr-42"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for sensitive-data-handling on the release candidate and have the verifier re-check it."
+          },
+          {
+            "id": "auto-stale-wcag-22-aa",
+            "origin": "derived",
+            "status": "proposed",
+            "category": "stale-evidence",
+            "severity": null,
+            "blocks": "release",
+            "gates": [
+              "wcag-22-aa"
+            ],
+            "description": "wcag-22-aa: independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: cortex-ci-main-87e7723 is 45 days old (window 30 days); registry notes: Cortex 2.0: builder evidence prepared for review in docs/acceptance/cortex-2.0-release-package.md; verified only by Joshua Small's attestation.",
+            "evidenceRefs": [
+              "cortex-ci-main-87e7723"
+            ],
+            "rule": "verified or in-progress gates need current evidence for the candidate",
+            "action": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
           }
         ],
         "postRelease": [
@@ -1147,10 +1215,11 @@
           "origin": "derived",
           "blocks": "release",
           "gates": [
-            "critical-workflows"
+            "critical-workflows",
+            "e2e-critical-workflows"
           ],
-          "text": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result.",
-          "summary": "Test the critical workflows on the candidate commit (critical-workflows) and have the verifier record the result."
+          "text": "Test the critical workflows on the candidate commit (critical-workflows, e2e-critical-workflows) and have the verifier record the result.",
+          "summary": "Test the critical workflows on the candidate commit (critical-workflows, e2e-critical-workflows) and have the verifier record the result."
         },
         {
           "rank": 2,
@@ -1161,24 +1230,194 @@
           "blocks": "release",
           "gates": [
             "critical-workflows",
+            "authentication",
+            "backup-recovery",
             "audit-logging"
           ],
-          "text": "Then verify critical-workflows, audit-logging once their blockers are resolved.",
-          "summary": "Then verify critical-workflows, audit-logging once their blockers are resolved."
+          "text": "Independently re-check the builder evidence for backup-recovery, audit-logging; produce evidence for authentication; then verify critical-workflows once their blockers are resolved.",
+          "summary": "Independently re-check the builder evidence for backup-recovery, audit-logging."
         },
         {
           "rank": 3,
-          "priority": 7,
-          "bucket": "Documentation and lower priority",
-          "source": "approval-undo-not-run",
-          "origin": "registry",
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-api-integration-security",
+          "origin": "derived",
           "blocks": "release",
           "gates": [
-            "critical-workflows",
-            "audit-logging"
+            "api-integration-security"
           ],
-          "text": "Resolve blocker approval-undo-not-run: Open: the release package's approve-and-Undo check and its audit-log line need one morning briefing in /Cortex/briefings. None existed when Joshua Small's sign-off was recorded on 2026-12-02 (Drive had no briefings folder and no /Cortex/logs file).",
-          "summary": "Resolve blocker approval-undo-not-run."
+          "text": "Re-collect current evidence for api-integration-security on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for api-integration-security on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 4,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-authorization-boundaries",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "authorization-boundaries"
+          ],
+          "text": "Re-collect current evidence for authorization-boundaries on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for authorization-boundaries on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 5,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-automated-checks",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "automated-checks"
+          ],
+          "text": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for automated-checks on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 6,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-deployment-rollback",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "deployment-rollback"
+          ],
+          "text": "Re-collect current evidence for deployment-rollback on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for deployment-rollback on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 7,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-documentation-accurate",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "documentation-accurate"
+          ],
+          "text": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for documentation-accurate on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 8,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-e2e-critical-workflows",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "e2e-critical-workflows"
+          ],
+          "text": "Re-collect current evidence for e2e-critical-workflows on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for e2e-critical-workflows on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 9,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-integration-failure-handling",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "integration-failure-handling"
+          ],
+          "text": "Re-collect current evidence for integration-failure-handling on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for integration-failure-handling on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 10,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-keyboard-screen-reader",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "keyboard-screen-reader"
+          ],
+          "text": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for keyboard-screen-reader on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 11,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-production-deployment",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "production-deployment"
+          ],
+          "text": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for production-deployment on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 12,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-responsive-layouts",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "responsive-layouts"
+          ],
+          "text": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for responsive-layouts on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 13,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-scope-complete",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "scope-complete"
+          ],
+          "text": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for scope-complete on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 14,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-security-privacy-review",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "security-privacy-review"
+          ],
+          "text": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for security-privacy-review on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 15,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-sensitive-data-handling",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "sensitive-data-handling"
+          ],
+          "text": "Re-collect current evidence for sensitive-data-handling on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for sensitive-data-handling on the release candidate and have the verifier re-check it."
+        },
+        {
+          "rank": 16,
+          "priority": 3,
+          "bucket": "Missing required verification",
+          "source": "auto-stale-wcag-22-aa",
+          "origin": "derived",
+          "blocks": "release",
+          "gates": [
+            "wcag-22-aa"
+          ],
+          "text": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it.",
+          "summary": "Re-collect current evidence for wcag-22-aa on the release candidate and have the verifier re-check it."
         }
       ],
       "dependencies": [
@@ -1199,7 +1438,7 @@
           "minVersion": null,
           "kind": "stale",
           "blocking": false,
-          "message": "Evidence for the dependency on one-small-ui is 40 days old (window 30 days); re-confirm the relationship.",
+          "message": "Evidence for the dependency on one-small-ui is 66 days old (window 30 days); re-confirm the relationship.",
           "rule": "dependency evidence must be inside the staleness window"
         },
         {
@@ -1219,7 +1458,7 @@
           "minVersion": null,
           "kind": "stale",
           "blocking": false,
-          "message": "Evidence for the dependency on personal-portfolio is 40 days old (window 30 days); re-confirm the relationship.",
+          "message": "Evidence for the dependency on personal-portfolio is 66 days old (window 30 days); re-confirm the relationship.",
           "rule": "dependency evidence must be inside the staleness window"
         }
       ],
@@ -1232,7 +1471,7 @@
     "unverified": [
       {
         "gate": "scope-complete",
-        "evidence": "cortex-assistant-pr-42",
+        "evidence": "cortex-ops-pr-39",
         "provenance": "builder-reported"
       },
       {
@@ -1247,7 +1486,7 @@
       },
       {
         "gate": "scope-complete",
-        "evidence": "cortex-ops-pr-39",
+        "evidence": "cortex-assistant-pr-42",
         "provenance": "builder-reported"
       },
       {
@@ -1257,11 +1496,6 @@
       },
       {
         "gate": "automated-checks",
-        "evidence": "cortex-ci-main-42c8c7a",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "automated-checks",
         "evidence": "cortex-ci-main-87e7723",
         "provenance": "builder-reported"
       },
@@ -1277,27 +1511,12 @@
       },
       {
         "gate": "wcag-22-aa",
-        "evidence": "cortex-ci-main-42c8c7a",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "wcag-22-aa",
         "evidence": "cortex-ci-main-87e7723",
         "provenance": "builder-reported"
       },
       {
         "gate": "keyboard-screen-reader",
-        "evidence": "cortex-ci-main-42c8c7a",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "keyboard-screen-reader",
         "evidence": "cortex-ci-main-87e7723",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "responsive-layouts",
-        "evidence": "cortex-ci-main-42c8c7a",
         "provenance": "builder-reported"
       },
       {
@@ -1313,11 +1532,6 @@
       {
         "gate": "critical-workflows",
         "evidence": "cortex-finances-pr-40",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "production-deployment",
-        "evidence": "cortex-vercel-prod-42c8c7a",
         "provenance": "builder-reported"
       },
       {
@@ -1342,12 +1556,12 @@
       },
       {
         "gate": "sensitive-data-handling",
-        "evidence": "cortex-assistant-pr-42",
+        "evidence": "cortex-finances-pr-40",
         "provenance": "builder-reported"
       },
       {
         "gate": "sensitive-data-handling",
-        "evidence": "cortex-finances-pr-40",
+        "evidence": "cortex-assistant-pr-42",
         "provenance": "builder-reported"
       },
       {
@@ -1362,7 +1576,7 @@
       },
       {
         "gate": "integration-failure-handling",
-        "evidence": "cortex-assistant-pr-42",
+        "evidence": "cortex-ops-pr-39",
         "provenance": "builder-reported"
       },
       {
@@ -1372,7 +1586,12 @@
       },
       {
         "gate": "integration-failure-handling",
-        "evidence": "cortex-ops-pr-39",
+        "evidence": "cortex-assistant-pr-42",
+        "provenance": "builder-reported"
+      },
+      {
+        "gate": "backup-recovery",
+        "evidence": "cortex-finances-pr-40",
         "provenance": "builder-reported"
       },
       {
@@ -1382,17 +1601,7 @@
       },
       {
         "gate": "deployment-rollback",
-        "evidence": "cortex-vercel-prod-42c8c7a",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "deployment-rollback",
         "evidence": "cortex-vercel-prod-87e7723",
-        "provenance": "builder-reported"
-      },
-      {
-        "gate": "e2e-critical-workflows",
-        "evidence": "cortex-ci-main-42c8c7a",
         "provenance": "builder-reported"
       },
       {

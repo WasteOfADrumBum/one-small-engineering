@@ -3,530 +3,31 @@
   "evidence": [
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-8770fa90",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "wcag-22-aa"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "accessibility",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "21a6e29e51bd57dd",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "a7ea97198e2f2e099db8db2f2e78281f649b7c84b1de67f9ff3564e8a01bb1be"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-73f101ba",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "46dab306dfcc6786",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "a76c9eaffaa94bc3998c4b6855028388635a62c01dbffaa72598d96d7ad57d88"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-1f512833",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1cb5c81ff64074ae",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:07:08Z"
-      },
-      "digest": "1a3052083e2441dc8637f47583aaed02860a81453cd0175da2a293d06fecd8ff"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-ad200744",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6b84fb49f66fee73",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:07:08Z"
-      },
-      "digest": "4495245895da0bf15a6cef245b6563056a24fe470792b5b21f9cc83ff7b1a613"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-ffee6cea",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e0a6fc44bf8f7c15",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "fb012d3e09674f78cc9423acd8cf339442cd6c2a6971ce787e58018288723f24"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-0e87bc58",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ece3c1172f9ab42f",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "eb200651d6c975806cfd942a4e05157e9ef1965dd1bd3468e120528bd03fee81"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-956c945b",
-      "project": "one-small-ai-workforce",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "efa1949d9742f51c",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "93adbbf3d9d6def0ec58c253319083440a8dad616febe7e18478d70d418a1948"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-ade537e3",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "2bd786721d148c9a",
-      "execute": false,
-      "executedAt": "2026-10-28T21:07:08Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:07:08Z"
-      },
-      "digest": "8731fed333a0af0a850fd4e9854d61a6fa29294c6e593118ebb38e9c66f53ab4"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-16e78852",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "wcag-22-aa"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "accessibility",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "21a6e29e51bd57dd",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "d7e5bebdb9eaf4a45d1a5f3cea7caba6d4ac46e9ac42dfb1fae9b791256143f1"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-dfd953a4",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "46dab306dfcc6786",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "54a8c6296be8c93c2d04b42231f693539d9b40835cdfaee39d62dafb992f0962"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-14044d1b",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "1cb5c81ff64074ae",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:34Z"
-      },
-      "digest": "1429eb9bdaaa03bb287a2a8c5d3701752fefb1677eeb998ca9b3098a3984476d"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-aeeabd8a",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6b84fb49f66fee73",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-04T21:04:34Z"
-      },
-      "digest": "eb41cc04999c7a6f3754e9cb44c820991ee9dac28853496aa1d35da965d32a02"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-d972a810",
+      "id": "ev-one-small-ai-workforce-deployment-health-3bf3725-eb8e9f2e",
       "project": "one-small-ai-workforce",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6c5ca18519c29286",
+      "cacheKey": "1d82ebc45e3be8f8",
       "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
+      "executedAt": "2026-12-27T12:27:38Z",
       "result": "inconclusive",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "not run or inconclusive: deployment configuration (no checkout); health check (no productionUrl in the registry)",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
       "checks": [
         {
           "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no checkout"
+          "result": "pass",
+          "detail": "vercel.json"
         },
         {
           "name": "health check",
@@ -538,1044 +39,163 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/52108375946/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-29T21:04:34Z"
+        "expiresAt": "2026-12-28T12:27:38Z"
       },
-      "digest": "ee182f3f25f9a40b649cdee5edec4b88a56624a48c7cf1fcb7efcdee35016d60"
+      "digest": "e4872b5941d1184a707d1a2943b77cfaac52ef600c1cab2e1ce1824abd5fcf3c"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-9230e55c",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e0a6fc44bf8f7c15",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "b151d62147fe59b0c52f2fc9e82cfc573694b81ff3c5cc2f9f9b6b0970ef9b65"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-3d760e4d",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ece3c1172f9ab42f",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "4ca217e06a6a3111664790223f4a8b3a51942963a9820ec6b55a1219677ce2ca"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-559afd1d",
-      "project": "one-small-ai-workforce",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "efa1949d9742f51c",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "10dde0d6d95951b761ca2d9833251d914257ec3ac8f53903ddbaaf8947942558"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-4ad7a258",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "2bd786721d148c9a",
-      "execute": false,
-      "executedAt": "2026-10-28T21:04:34Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "local run via engineering:check",
-        "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-27T21:04:34Z"
-      },
-      "digest": "ad732dcb55fa9f9c3d63f1be9a58ac5554d0c76e5ed2ff81aff59ff00cee52f2"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-a1500480",
+      "id": "ev-one-small-ai-workforce-accessibility-3bf3725-1d5cf564",
       "project": "one-small-ai-workforce",
       "gates": [
         "wcag-22-aa"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "accessibility",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "21a6e29e51bd57dd",
+      "cacheKey": "8a8e48c97067af69",
       "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
+      "executedAt": "2026-12-26T06:30:19Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
+        "expiresAt": "2027-01-25T06:30:19Z"
       },
-      "digest": "b5bc25e2b060e03eb36ecd345484204fe8aa22f6b93a2db65e990ce7a0ba3a4e"
+      "digest": "3586ed1c165ad006a0c61cba49042e085f9e819dc15313b86a949c2a152515b2"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-821d76cd",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "46dab306dfcc6786",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
-      },
-      "digest": "b39fd41dc939fa6789501a0029aa933ee297fb7be67193b762c15885aa3673e5"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-e50e2e11",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "bd57edb3d5869004",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:26Z"
-      },
-      "digest": "fe35a4204f71d3146d8d94cedb10310b96aeab62028c32098b76ebb17694bd8c"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-8417e8f4",
+      "id": "ev-one-small-ai-workforce-dependency-audit-3bf3725-8bd10ad7",
       "project": "one-small-ai-workforce",
       "gates": [
         "security-privacy-review",
         "supply-chain-review"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "dependency-audit",
         "version": "1.1.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6b84fb49f66fee73",
+      "cacheKey": "c216f05885064667",
       "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
+      "executedAt": "2026-12-26T06:30:19Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 679 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "ea0dd36c570983e733c32db8dbfe0bb212aa458fd56f29c0a7df487bf3e209c7",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 3bf3725)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:56:26Z"
+        "expiresAt": "2027-01-02T06:30:19Z"
       },
-      "digest": "af4de958bdf8422d00f5ad1af34f6b0c651e1092818b93b6132fa74779f97098"
+      "digest": "09cc997fda5182bb4bde45972ff82620b72261d6f86d6e3bd4a98daba6685394"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-06b855f1",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e0a6fc44bf8f7c15",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
-      },
-      "digest": "f71116a47a1d2f889d901e86366f32ff3798a647f247163993016eef7e65ad37"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-547f714e",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ece3c1172f9ab42f",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
-      },
-      "digest": "3ad21c9babe3e4a164b2b24940f9702e1a730d18dd9a1d0a9ca9a17dc3bd9005"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-2cf1a4f1",
-      "project": "one-small-ai-workforce",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "efa1949d9742f51c",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
-      },
-      "digest": "95482995582da817c4c63be664226e9cf43a147f83e1090866c9cf62c8fec45e"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e8bbb86c",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "2bd786721d148c9a",
-      "execute": false,
-      "executedAt": "2026-10-27T01:56:26Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:56:26Z"
-      },
-      "digest": "2278ed73dac8a4f45773ac9f51350f0dd2c9f4c1a5adfc7326bed858b6d0c417"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-8b5cb63c",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "wcag-22-aa"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "accessibility",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "21a6e29e51bd57dd",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "a10b2b3953bfa58f218999f19dbb792cd927518f01ffc76e5d0c30558042db52"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-61ee42d8",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "46dab306dfcc6786",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "637c0994687ed6f43cd55d387d667334cdaec0170f0da47f3123d9fa6c9b665f"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-b9aeba37",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "bd57edb3d5869004",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:47Z"
-      },
-      "digest": "6377be07cc9bf3642a61a09f2f1f789d29036b16eec845e2af8d08dfe8c6358e"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-00e29bfc",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "6b84fb49f66fee73",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:55:47Z"
-      },
-      "digest": "a768ddeb1220dba5a973deb9ecf2fe5920e5339b0618d5948490f4242b882859"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-44a8558d",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e0a6fc44bf8f7c15",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "09e3b5ecad7e432c96dc8139609656a215493a897332f7e4f4866fafa9f8f017"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-332471aa",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "ece3c1172f9ab42f",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "439aaa670188b4dc13c744ad5bba88db5aaa11311b0b74d46e0494e73ae23458"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-133a9486",
-      "project": "one-small-ai-workforce",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "efa1949d9742f51c",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "ce5ae1529cb39da8ab102690dd26940a8b7ed41d9a8c46c191f13d8f5820b148"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-6b35d7b9",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "2bd786721d148c9a",
-      "execute": false,
-      "executedAt": "2026-10-27T01:55:47Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run, incremental) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:55:47Z"
-      },
-      "digest": "8a5b5bf3ee77cd52922db7cf9384ef9680641956ca81c4db8e1a7d9c545a68fa"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-23a85e5a",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "wcag-22-aa"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "accessibility",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "99c3673eed840e03",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
-      },
-      "digest": "848a7e7e43cce09fc77cf1e8a008789f95215b85515df4940761b466dbca0b77"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-2f66b9c8",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks",
-        "critical-workflows",
-        "e2e-critical-workflows"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "build-test",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "f564037344818790",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
-      },
-      "digest": "e6b601e2d8e5dd75c33d7faed769a934378371f163d2891f7af272a0ef72a6da"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-7f896de6",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "ci-results",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "405b9fa1a79d4322",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:44Z"
-      },
-      "digest": "a94e86a3c13bad2b68f1f172385e05fb6bd7cc3ef5910bddad303660778435e6"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-c759f6b9",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.1.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "e87bbae2ad1b8e8a",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:54:44Z"
-      },
-      "digest": "c080d8161d14823293a1c1c303179de0f9285467c8366b028a9444f4589dbae7"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-3207da65",
+      "id": "ev-one-small-ai-workforce-deployment-health-3bf3725-15ac8017",
       "project": "one-small-ai-workforce",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "db0c5194e20d330a",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
+      "cacheKey": "1d82ebc45e3be8f8",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:19Z",
       "result": "inconclusive",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "not run or inconclusive: deployment configuration (no checkout); health check (no productionUrl in the registry)",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
       "checks": [
         {
           "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no checkout"
+          "result": "pass",
+          "detail": "vercel.json"
         },
         {
           "name": "health check",
@@ -1587,24 +207,24 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T01:54:44Z"
+        "expiresAt": "2026-12-27T06:30:19Z"
       },
-      "digest": "7a00078947964d8d64aa5e7e72417e4fcbf66dfc8c696f78f13b4071a2758b00"
+      "digest": "7e91ed9a83df1957abfb14e416c7cc5cc341fdc3598759843d5219ad8fd1b7f1"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-74211a64",
+      "id": "ev-one-small-ai-workforce-documentation-3bf3725-4d100cd8",
       "project": "one-small-ai-workforce",
       "gates": [
         "documentation-accurate",
@@ -1612,205 +232,127 @@
         "upgrade-rollback-uninstall-docs"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "documentation",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "038717fba3e6be17",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
+      "cacheKey": "4a41c7ed06c88882",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:19Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "25 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
         }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
-      },
-      "digest": "d3bc3f45561f3a6bd03de43787ec6c1013334d1661d3b3246640b1088b64b971"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-8ae528e8",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "automated-checks"
       ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "lint-format-types",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "24e7c9c89eb5f59c",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
+        "expiresAt": "2027-01-25T06:30:19Z"
       },
-      "digest": "c56ee93979f481b9d99d6a8e05b028741d05f294a878f23827f815f294fced22"
+      "digest": "cc64d6996e7fd4a67e5c8a9b3c0f867a0ada57c78649d8932984f6e7c76c0adf"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-241d217e",
-      "project": "one-small-ai-workforce",
-      "gates": [],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "repo-structure",
-        "version": "1.0.0"
-      },
-      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "8fc8ee9505689ff4",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
-      },
-      "digest": "d10f93866e81cd1023b6647fae79243846921203eab51af081af09e3e622be43"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-e3f5f265",
+      "id": "ev-one-small-ai-workforce-secret-scan-3bf3725-1311048b",
       "project": "one-small-ai-workforce",
       "gates": [
         "security-privacy-review",
         "sensitive-data-handling"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "secret-scan",
         "version": "1.0.0"
       },
       "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
-      "cacheKey": "a41db5854337445e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:54:44Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 5 live orchestration run) via engineering:check",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
+      "cacheKey": "71aa3b6ddaa233b4",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:19Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "87 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
         }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:54:44Z"
-      },
-      "digest": "e88b65df38209da274945fd67a5f1626ddd28c39ff7635f21b0bc8ebcf4ad8e1"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-accessibility-c70d8b1-51744bcd",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "wcag-22-aa"
       ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "accessibility",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "bea702111b8d4470",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "accessibility: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
+        "expiresAt": "2027-01-25T06:30:19Z"
       },
-      "digest": "0d73f426de5ad942211a473fe5100f6c2ab84c1fa11641e1f4812c8b3e976f8b"
+      "digest": "9fa367b2df4e5042763978f00f42aea706cb65ef4902165eaef13f89ad35f579"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-build-test-c70d8b1-b96eb217",
+      "id": "ev-one-small-ai-workforce-build-test-3bf3725-9bf7e9de",
       "project": "one-small-ai-workforce",
       "gates": [
         "automated-checks",
@@ -1818,314 +360,241 @@
         "e2e-critical-workflows"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "build-test",
         "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "775e2c9fac72f9e1",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "build and test: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b8476f5375498034",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:18Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
+        "expiresAt": "2027-01-25T06:30:18Z"
       },
-      "digest": "de3253e8b7f10661e7af535a1c162433b75ea2a081902831f9a7600263f8341d"
+      "digest": "4f3e89b04948141f2840ffcbb581500336acbddc70d14bc7138dc9c8aa5127f7"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-ci-results-c70d8b1-d29eecc7",
+      "id": "ev-one-small-ai-workforce-ci-results-3bf3725-ba015b49",
       "project": "one-small-ai-workforce",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "ci-results",
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "6c8e8b0a4123fc54",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "CI results: not readable",
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "checks": [],
-      "artifacts": [],
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dfed311b77897c88",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:18Z",
+      "result": "pass",
+      "summary": "CI check runs: 2 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51881143324/job/160400506641"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51881143378/job/160400506963"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:03:52Z"
+        "expiresAt": "2027-01-02T06:30:18Z"
       },
-      "digest": "77385e00ac6b9bb3644a6ed8e2176b0cf0320b5813a27d4a604e206c2f6c085d"
+      "digest": "3a2aeceb3a0f1a2d2b0fc72be7825b4f49963270f7d7bbbfbeff76faa4e62a79"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-dependency-audit-c70d8b1-9621791e",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "supply-chain-review"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "dependency-audit",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "334979ae7847ee1c",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "dependency audit: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 7 day(s) after collection",
-        "expiresAt": "2026-11-03T01:03:52Z"
-      },
-      "digest": "4a167304247ee85aee947606b5f1df958179bdac0a0c2d67d58b2f10e02bb995"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-documentation-c70d8b1-3bb81c01",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "documentation-accurate",
-        "public-docs-accurate",
-        "upgrade-rollback-uninstall-docs"
-      ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "documentation",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "89ac5905e09f027e",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "documentation: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
-        }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
-      },
-      "digest": "a2b1a7ef44c3954b15e2952e9dd026de2af0ad0b3e01a3f69be06d843b75663d"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-lint-format-types-c70d8b1-1e2a62c6",
+      "id": "ev-one-small-ai-workforce-lint-format-types-3bf3725-b2262f38",
       "project": "one-small-ai-workforce",
       "gates": [
         "automated-checks"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "lint-format-types",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "910399d905bcfed7",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "lint, format and types: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a6304ccedf66490a",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:18Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
       "checks": [],
       "artifacts": [],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
+        "expiresAt": "2027-01-25T06:30:18Z"
       },
-      "digest": "4cd821e33b9a5c1a5691bed9615b7df808780b207b15bb7dfc3d92ab48ea3d10"
+      "digest": "99fa88cc4b29c04b74389b981cd6ea04386b4461affc912d954fee74e023e01d"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-repo-structure-c70d8b1-681715fd",
+      "id": "ev-one-small-ai-workforce-repo-structure-3bf3725-91a2a933",
       "project": "one-small-ai-workforce",
       "gates": [],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "3bf3725f85ef7538e937dce4666ee1197627600f",
       "ref": null,
       "collector": {
         "name": "repo-structure",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "1bf0d7eca44449fc",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "repository not readable",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
-      "reproduce": null,
-      "provenance": {
-        "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
-        "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
-          "os": "linux"
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "43fcad9b24087ba4",
+      "execute": false,
+      "executedAt": "2026-12-26T06:30:18Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
         }
-      },
-      "freshness": {
-        "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
-      },
-      "digest": "a548e198c5090bc474cfd5d6c84d5d2b9cbf1a9e61538fbecab6d0ad5e7d4d7a"
-    },
-    {
-      "schema": 1,
-      "id": "ev-one-small-ai-workforce-secret-scan-c70d8b1-c894ee6e",
-      "project": "one-small-ai-workforce",
-      "gates": [
-        "security-privacy-review",
-        "sensitive-data-handling"
       ],
-      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
-      "ref": null,
-      "collector": {
-        "name": "secret-scan",
-        "version": "1.0.0"
-      },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "ba5a84968b6aef90",
-      "execute": true,
-      "executedAt": "2026-10-27T01:03:52Z",
-      "result": "unavailable",
-      "summary": "secret scan: no checkout",
-      "failureReason": "repository not found or not visible without a reader credential (private repositories need one)",
-      "checks": [],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "1c5ecf2569a50868c7c9ce9481396ab86ee2debb4ccf3e93411bf59d55be89ea",
+          "ref": "93 files"
+        }
+      ],
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51909377059/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "24.22.1",
-          "npm": "11.21.1",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 30 day(s) after collection",
-        "expiresAt": "2026-11-26T01:03:52Z"
+        "expiresAt": "2027-01-25T06:30:18Z"
       },
-      "digest": "95705fed32f2fffb754f82e79dc78a8518e8a292a89288968a1a52051339dd99"
+      "digest": "6b0d453b9c0751b3f3bcd18aac258f716390b293baa86c832de81be5d426db33"
     },
     {
       "schema": 1,
-      "id": "ev-one-small-ai-workforce-deployment-health-c70d8b1-115e0410",
+      "id": "ev-one-small-ai-workforce-deployment-health-7056947-b7811922",
       "project": "one-small-ai-workforce",
       "gates": [
         "deployment-rollback",
         "production-deployment"
       ],
       "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
-      "commitSha": "c70d8b117c3c5a046583e7ee83016d4a3ed4b065",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
       "ref": null,
       "collector": {
         "name": "deployment-health",
         "version": "1.0.0"
       },
-      "policyHash": "8fe0f4b9032dd8822732e1722c887348fbe4c2983012377c36081d701f7b6a27",
-      "cacheKey": "056491f3ba9d6a76",
-      "execute": true,
-      "executedAt": "2026-10-27T00:56:07Z",
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5d847152f26e8513",
+      "execute": false,
+      "executedAt": "2026-12-25T00:40:10Z",
       "result": "inconclusive",
-      "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
-      "failureReason": "not run or inconclusive: deployment configuration (no checkout); health check (no productionUrl in the registry)",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
       "checks": [
         {
           "name": "deployment configuration",
-          "result": "inconclusive",
-          "detail": "no checkout"
+          "result": "pass",
+          "detail": "vercel.json"
         },
         {
           "name": "health check",
@@ -2137,20 +606,2943 @@
       "reproduce": null,
       "provenance": {
         "collectorIdentity": "One Small Engineering Verify",
-        "executor": "local",
-        "runUrl": null,
-        "invokedBy": "Claude Code cloud session (Phase 4 eight-project run)",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51695527686/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
         "toolchain": {
-          "node": "22.22.0",
-          "npm": "10.9.4",
+          "node": "24.24.0",
+          "npm": "11.21.3",
           "os": "linux"
         }
       },
       "freshness": {
         "policy": "commit-bound; expires 1 day(s) after collection",
-        "expiresAt": "2026-10-28T00:56:07Z"
+        "expiresAt": "2026-12-26T00:40:10Z"
       },
-      "digest": "e24fb89f0237e7f01d7512a30d7bcb7472891d804a3a31ef8bbf6efcea83f9b6"
+      "digest": "ced872057b1836dbbfc218c634ef085860c11255a7d42ec8c667a2da5f9ceafb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-accessibility-7056947-acb3c916",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "26373cc3402502c0",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "ca301e06500ac92da4965dc5bb68e116c068d57d442191b055b61101235ae273"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-build-test-7056947-d831132b",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "6d68e40408daa372",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "f810b50fb0029e287152c28b9afcd7b68bbb8634d105d12d3912c90bc0abf119"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-ci-results-7056947-3fd6a52e",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9ca5b57ad12eacf3",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "pass",
+      "summary": "CI check runs: 2 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51420681793/job/158888171986"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51420679336/job/158888163502"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-31T00:39:40Z"
+      },
+      "digest": "93e5d0fbca646b593947d3377ed36ec9a02d1ffa2a7b4a129b9b275b40b92d8e"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-dependency-audit-7056947-e7dde5ea",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "96d93b34de9178b7",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "pass",
+      "summary": "dependency audit: critical 0, high 0, moderate 0, low 0, info 0",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "pass",
+          "detail": "critical 0, high 0, moderate 0, low 0, info 0 across 679 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "ea0dd36c570983e733c32db8dbfe0bb212aa458fd56f29c0a7df487bf3e209c7",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 7056947)",
+      "details": {
+        "advisories": [],
+        "productionAudit": "not run"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-31T00:39:40Z"
+      },
+      "digest": "03679ccf396a7522b039fe80a759821a3b5aebf318d8b57dd548b0cec4c1a134"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-deployment-health-7056947-77bdae36",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5d847152f26e8513",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "not_run",
+          "detail": "no productionUrl in the registry"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-25T00:39:40Z"
+      },
+      "digest": "c6d982180e6eda7b17ab1d0ddd801bf56723e801931c20868a42c440704643e1"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-documentation-7056947-8b42040f",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cbf779e8bcc63f15",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "20 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "ec9b656749a2bb870ec4489fbc8ed584b2e1abf690eaa5646020138c0c696556"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-lint-format-types-7056947-728ff58c",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "65f0d449b854206f",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "58b39a96e223180624af3513b3edcf811226ea49b5a00420df1a5730b91aa263"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-repo-structure-7056947-9d8f54f2",
+      "project": "one-small-ai-workforce",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9edcf0e423126ab1",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "f34d05730a1af5248b04a53deb0bfa3681c614b3d79baf6e4e4f63d2487f77b2",
+          "ref": "86 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "f8f8f1faca641e2d0d5b8d087f7a220178956c7ffbc62743341ae5fbef8a4795"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-secret-scan-7056947-ceabb6c7",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "7056947d0557d9cc38ded79bc7d7022c7d5b2f2e",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b6de370a74585d0c",
+      "execute": false,
+      "executedAt": "2026-12-24T00:39:40Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "80 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51474899766/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-23T00:39:40Z"
+      },
+      "digest": "de374b42f06fb940059a30c1b163bbadd6f3036f30a62de0b578ade2327a69fb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-accessibility-2f55bad-7d8568d8",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "2cd0b8fd832a9d7b",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:15Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:15Z"
+      },
+      "digest": "dcfd601422d28951dbe09e497b3be1c894b3b2a90d762365cd08efb0086fb952"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-dependency-audit-2f55bad-db73b693",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "df42b1e9c9c7f5cd",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:15Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 3, high 5, moderate 6, low 0, info 0",
+      "failureReason": "critical or high advisories: @prisma/config, deepmerge-ts, effect, parse5, prisma, tinypool, vite, vitest",
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "fail",
+          "detail": "critical 3, high 5, moderate 6, low 0, info 0 across 656 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "2b8368fb88ba16dc0b1e77751b8240cf4280d9b94fc41755eabb2490763778df",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 2f55bad)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@prisma/config",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@8.0.1"
+          },
+          {
+            "name": "@vitest/coverage-v8",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "@vitest/mocker",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "deepmerge-ts",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@8.0.1"
+          },
+          {
+            "name": "effect",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@8.0.1"
+          },
+          {
+            "name": "glob",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "minimatch",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "parse5",
+            "severity": "high",
+            "direct": false,
+            "production": false,
+            "fix": "available"
+          },
+          {
+            "name": "prisma",
+            "severity": "high",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@8.0.1"
+          },
+          {
+            "name": "semver",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "available"
+          },
+          {
+            "name": "test-exclude",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "tinypool",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "vite",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "available"
+          },
+          {
+            "name": "vitest",
+            "severity": "critical",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-30T18:26:15Z"
+      },
+      "digest": "8b3510779a165c7dd9ed2e9c81d402691691edce4c623cb0739ba1079a01b977"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-deployment-health-2f55bad-5f60aab8",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "5432259fd4438cf6",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:15Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "not_run",
+          "detail": "no productionUrl in the registry"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-24T18:26:15Z"
+      },
+      "digest": "5d434ed1333c6007c51fc1dbe4207e88f273a304a0dd6c28cde531799cd3d72c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-documentation-2f55bad-32d3c15f",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "db17413895926b21",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:15Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "20 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:15Z"
+      },
+      "digest": "5f222ed7f51741c094ba3938d5ae283e99464ab5f3f2847c44187ca354c412bb"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-secret-scan-2f55bad-fd635715",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ea58aecf7ca8b830",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:15Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "79 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:15Z"
+      },
+      "digest": "7d0094083995ceb4b9fa668cfdb17b45a0c9396b20626fc03343d884b85cbd5e"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-build-test-2f55bad-e0bb40f4",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9169b8e09f184a9b",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:10Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:10Z"
+      },
+      "digest": "b808e6c606d325024da015be777c5ea771e4d642484971227d00ccf1a9aac0b2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-ci-results-2f55bad-a3e3bef3",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "728b4fb455b5c3a5",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:10Z",
+      "result": "pass",
+      "summary": "CI check runs: 2 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51404151893/job/158831029315"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/51404151729/job/158831029949"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-30T18:26:10Z"
+      },
+      "digest": "2c2053ffef1b7ef8ab6378b41bb4a5ea5a123ac1ffa2a42d07a24593a0b60545"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-lint-format-types-2f55bad-74455bd9",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "01a27210cb41e41a",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:10Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:10Z"
+      },
+      "digest": "ac6ad2b35a7038390a675e0ef4430b85150e6819a8f479b074ecc45bcee1bf21"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-repo-structure-2f55bad-2bb60d7d",
+      "project": "one-small-ai-workforce",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "2f55badb39ddb36f9cb8c390b0a1331578238861",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "d0544103b0960310",
+      "execute": false,
+      "executedAt": "2026-12-23T18:26:10Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "549b4f2a72cf899f932f0025359fed1077b20059344fb1adba4f9a3a0eb03121",
+          "ref": "85 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51406348598/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-22T18:26:10Z"
+      },
+      "digest": "f02bde38bcc017fe00cb8c7ac986c7f032aaa5cd7a53274e9aa21b92397fa97b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-deployment-health-cb25498-fa38c4e7",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "deployment-rollback",
+        "production-deployment"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "deployment-health",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "ac0fa0d6fb78c10d",
+      "execute": false,
+      "executedAt": "2026-12-23T12:28:27Z",
+      "result": "inconclusive",
+      "summary": "deployment health: 1 of 2 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: health check (no productionUrl in the registry)",
+      "checks": [
+        {
+          "name": "deployment configuration",
+          "result": "pass",
+          "detail": "vercel.json"
+        },
+        {
+          "name": "health check",
+          "result": "not_run",
+          "detail": "no productionUrl in the registry"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/51332095001/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 1 day(s) after collection",
+        "expiresAt": "2026-12-24T12:28:27Z"
+      },
+      "digest": "541a1a02c0026261a7f2ce2f0166e41faa0dc2f0e851698ce0bfde2e7c9546e6"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-accessibility-cb25498-bcd5b905",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "aef83c151ad84030",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:15Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:15Z"
+      },
+      "digest": "5f04d88e3074bc77708073684c0940abeefd2da6bb4923a98170f6d336fbbd67"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-dependency-audit-cb25498-a1b753e9",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dc4c04e7c99b2a10",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:15Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 3, high 4, moderate 7, low 0, info 0",
+      "failureReason": "critical or high advisories: @prisma/config, deepmerge-ts, effect, prisma, tinypool, vite, vitest",
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "fail",
+          "detail": "critical 3, high 4, moderate 7, low 0, info 0 across 646 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "4b98a537dd508bdbd57876ee533d52a6e6456675f3fd87f151a3291123648e8a",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at cb25498)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@prisma/config",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "@vitest/coverage-v8",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "@vitest/mocker",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "deepmerge-ts",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "effect",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "glob",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "minimatch",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "next",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "available",
+            "fixVia": "next@16.5.3"
+          },
+          {
+            "name": "prisma",
+            "severity": "high",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "semver",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          },
+          {
+            "name": "test-exclude",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "tinypool",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "vite",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "available"
+          },
+          {
+            "name": "vitest",
+            "severity": "critical",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T00:39:15Z"
+      },
+      "digest": "3c9d8d5493bd750fae0c9520eb28882054662ac62d0bc9960a845fdd12ff375b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-documentation-cb25498-21e52f6c",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "f08af0fdc8232d87",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:15Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "20 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:15Z"
+      },
+      "digest": "0bc2dad0b292a9482f072f08a1c36609114fb32e1baf317bc91070bd4fe029a5"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-secret-scan-cb25498-772a480f",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "b8a754dd0d55f565",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:15Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "79 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:15Z"
+      },
+      "digest": "683004152830d04aac8938d36c45f1ec86987909d35be641f9b2c0eb4ff8fe21"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-build-test-cb25498-ab57cf25",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "7663522e2a6b0341",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:07Z"
+      },
+      "digest": "99e8bad882b940e0e51d5d6bffade1bb049df6edc910139bb74149cc85678245"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-ci-results-cb25498-209644dd",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "eb8bd6998499cc1b",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "pass",
+      "summary": "CI check runs: 4 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50531692180/job/155919421147"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50531690163/job/155919413687"
+        },
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50531556196/job/155918989623"
+        },
+        {
+          "name": "ModsPack release check (advisory)",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50531556044/job/155918989636"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-27T00:39:07Z"
+      },
+      "digest": "ee8be10ac2a4e9a0b037262aaed8a1008537ddd7f1398457b78cdf341ae773a7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-lint-format-types-cb25498-ff5a8233",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "72be4a0bd638ce88",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:07Z"
+      },
+      "digest": "1b0981070f49798bb578b5eb2c5311e573b064a643abd7f56d1735daccfee6e8"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-repo-structure-cb25498-1bd7fc59",
+      "project": "one-small-ai-workforce",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "cb25498631b87942871ffd77fee07339ead344c4",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9f293004f378ce90",
+      "execute": false,
+      "executedAt": "2026-12-20T00:39:07Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml, modspack.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "8d53d0601dbeed9e14a6e3c3add5fd71413a8826d5b1d165efdbfd7a225ada36",
+          "ref": "85 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50560390580/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-19T00:39:07Z"
+      },
+      "digest": "e26458aac9a5475ccff3e984120e3edeeee34743d63d9316724e21534ee9ed50"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-accessibility-d5c0977-1c64f6eb",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "af89e67c284027ed",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:53Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:53Z"
+      },
+      "digest": "d2217079f89c6ea9630b282079750882c72ed90c93ad04c7771c8dbc6d103e75"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-dependency-audit-d5c0977-bba7c7eb",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c24351423e129be1",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:53Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 3, high 4, moderate 7, low 0, info 0",
+      "failureReason": "critical or high advisories: @prisma/config, deepmerge-ts, effect, prisma, tinypool, vite, vitest",
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "fail",
+          "detail": "critical 3, high 4, moderate 7, low 0, info 0 across 645 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "2e24baf2188c9d82e279bc0ae73b249299d85d237e7a3b5da6b12020b8c84090",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at d5c0977)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@prisma/config",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "@vitest/coverage-v8",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "@vitest/mocker",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "deepmerge-ts",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "effect",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "glob",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "minimatch",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "next",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "available",
+            "fixVia": "next@16.5.3"
+          },
+          {
+            "name": "prisma",
+            "severity": "high",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "semver",
+            "severity": "moderate",
+            "direct": false,
+            "production": true,
+            "fix": "available"
+          },
+          {
+            "name": "test-exclude",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "tinypool",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "vite",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "available"
+          },
+          {
+            "name": "vitest",
+            "severity": "critical",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:53Z"
+      },
+      "digest": "dd76ba57fe1bbbfef3fc0371a8c42112e62d5052acbb2ee4f5923fb0cbbf5c09"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-documentation-d5c0977-df422369",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "f8c9cf5d244edcfc",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:53Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "20 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:53Z"
+      },
+      "digest": "c3db9f6dc6194d4d53f944a8b0fd128ae66fd047c221e40fa41330efa7ce9e74"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-secret-scan-d5c0977-e2cc6902",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "c42371bcafe3c64c",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:53Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "77 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:53Z"
+      },
+      "digest": "328f28f98c6d05af7a19e080e7597f22fee16525eddb3416bc962b0065dff670"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-build-test-d5c0977-4f1b4333",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "e7c0a38442be89b7",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:48Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:48Z"
+      },
+      "digest": "51cedca38fa36f113e54a09c4e73361db1abad4b974a6c767486f53005689c1c"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-ci-results-d5c0977-6661dfda",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "38e1d8c6b0bc9eb9",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:48Z",
+      "result": "pass",
+      "summary": "CI check runs: 4 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "Dependabot",
+          "result": "pass",
+          "detail": "completed/success"
+        },
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50396330019/job/155487169684"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50396326112/job/155487156224"
+        },
+        {
+          "name": "Dependabot",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50396326060/job/155487155270"
+        },
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/50396157865/job/155486564411"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-26T00:37:48Z"
+      },
+      "digest": "15d780912d16c2aad557b754f3c75e4b888a755bf0c97e907a02267a9df075bc"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-lint-format-types-d5c0977-a7674bbc",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8746668b7edcbcba",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:48Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:48Z"
+      },
+      "digest": "6a397caae24727e7e6b70cd5c13dde7e6b4dbb1f3e08e06eb16bd90c65d78d14"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-repo-structure-d5c0977-6d629a02",
+      "project": "one-small-ai-workforce",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "d5c0977a97339bda36507e6b93d1f27ddd0f500b",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "dd88338f85e7d065",
+      "execute": false,
+      "executedAt": "2026-12-19T00:37:48Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "2d6514ab1e31684cfb10115908aaeab414147b5c63bee59fbca5a863b4130fa4",
+          "ref": "83 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/50419316802/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.24.0",
+          "npm": "11.21.3",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-18T00:37:48Z"
+      },
+      "digest": "09755d4913fa96642d2f27c7620b59667f1fc46f3f20035317ed5efb21e3aa04"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-accessibility-45cff5b-97995ad8",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "wcag-22-aa"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "accessibility",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "8f08cfe04df62043",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:15Z",
+      "result": "inconclusive",
+      "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "checks": [
+        {
+          "name": "automated accessibility tooling",
+          "result": "inconclusive",
+          "detail": "none declared in package.json"
+        },
+        {
+          "name": "automated accessibility run",
+          "result": "not_run",
+          "detail": "no automated accessibility command is configured for this project"
+        },
+        {
+          "name": "manual review",
+          "result": "not_run",
+          "detail": "Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA."
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:15Z"
+      },
+      "digest": "b04b678fa46c54763d01a98bc24e4426d89b8499b89bc62dc2f3efc69104e5dd"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-dependency-audit-45cff5b-26e2665b",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "supply-chain-review"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "dependency-audit",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "95d13248ffdf4020",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:15Z",
+      "result": "fail",
+      "summary": "dependency audit: critical 2, high 4, moderate 6, low 0, info 0",
+      "failureReason": "critical or high advisories: @prisma/config, deepmerge-ts, effect, prisma, tinypool, vitest",
+      "checks": [
+        {
+          "name": "npm audit",
+          "result": "fail",
+          "detail": "critical 2, high 4, moderate 6, low 0, info 0 across 656 packages"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "npm-audit.json",
+          "sha256": "712672dd2c1237eb348a7a7a127d830311ac6eb4d4020ce90456aa22a261bf33",
+          "ref": null
+        }
+      ],
+      "reproduce": "npm audit --json --package-lock-only (at 45cff5b)",
+      "details": {
+        "advisories": [
+          {
+            "name": "@prisma/config",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "@vitest/coverage-v8",
+            "severity": "moderate",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "@vitest/mocker",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "deepmerge-ts",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "effect",
+            "severity": "high",
+            "direct": false,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "glob",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "minimatch",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "next",
+            "severity": "moderate",
+            "direct": true,
+            "production": true,
+            "fix": "available",
+            "fixVia": "next@16.5.1"
+          },
+          {
+            "name": "prisma",
+            "severity": "high",
+            "direct": true,
+            "production": true,
+            "fix": "major",
+            "fixVia": "prisma@7.10.1"
+          },
+          {
+            "name": "test-exclude",
+            "severity": "moderate",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "@vitest/coverage-v8@5.1.2"
+          },
+          {
+            "name": "tinypool",
+            "severity": "critical",
+            "direct": false,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          },
+          {
+            "name": "vitest",
+            "severity": "critical",
+            "direct": true,
+            "production": false,
+            "fix": "major",
+            "fixVia": "vitest@5.1.2"
+          }
+        ],
+        "productionAudit": "ran"
+      },
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:15Z"
+      },
+      "digest": "d2ea9d3e80b82b3375b307c721ca3902308044481e5a4f784e6aff02b90c512b"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-documentation-45cff5b-c6f1f24f",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "documentation-accurate",
+        "public-docs-accurate",
+        "upgrade-rollback-uninstall-docs"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "documentation",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "db90594c7d17ad4f",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:15Z",
+      "result": "inconclusive",
+      "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: accuracy against behaviour (whether the documentation matches the product is a manual review)",
+      "checks": [
+        {
+          "name": "README",
+          "result": "pass",
+          "detail": "86 lines"
+        },
+        {
+          "name": "README install or usage section",
+          "result": "pass",
+          "detail": "heading naming install, usage, setup or getting started"
+        },
+        {
+          "name": "relative links resolve",
+          "result": "pass",
+          "detail": "20 Markdown file(s)"
+        },
+        {
+          "name": "accuracy against behaviour",
+          "result": "not_run",
+          "detail": "whether the documentation matches the product is a manual review"
+        }
+      ],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:15Z"
+      },
+      "digest": "80c9d06479ea071f1868cf07c0518eaea5c5c44cacea53de0abbb4de5cc923ba"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-secret-scan-45cff5b-cbcd5c4c",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "security-privacy-review",
+        "sensitive-data-handling"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "secret-scan",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "cf5e0cfa36ea73ce",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:15Z",
+      "result": "pass",
+      "summary": "secret scan: 3 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "credential patterns outside tests and docs",
+          "result": "pass",
+          "detail": "77 files scanned"
+        },
+        {
+          "name": "committed .env files with sensitive keys",
+          "result": "pass",
+          "detail": "none"
+        },
+        {
+          "name": "credential-shaped values in tests and docs",
+          "result": "pass",
+          "detail": "none"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "secret-scan-locations",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": "0 location(s), values withheld"
+        }
+      ],
+      "reproduce": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:15Z"
+      },
+      "digest": "19a7ef94ea04ed2df1c32e7723b53de394a988699d14b683da5ded779d7953c2"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-build-test-45cff5b-ed0cdd41",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks",
+        "critical-workflows",
+        "e2e-critical-workflows"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "build-test",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "47dc33666a2b25b4",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:10Z",
+      "result": "inconclusive",
+      "summary": "build and test: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:10Z"
+      },
+      "digest": "6d08786a4d22135e09f26177b6f8beb0d5c0f6badb4cbd5b476ca57e591b85f7"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-ci-results-45cff5b-dee630b5",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "ci-results",
+        "version": "1.1.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "52228229a41adc3b",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:10Z",
+      "result": "pass",
+      "summary": "CI check runs: 1 check(s) passed",
+      "failureReason": null,
+      "checks": [
+        {
+          "name": "lint-test-build",
+          "result": "pass",
+          "detail": "completed/success"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "lint-test-build",
+          "sha256": null,
+          "ref": "https://github.com/WasteOfADrumBum/one-small-ai-workforce/actions/runs/49130060308/job/151130817603"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 7 day(s) after collection",
+        "expiresAt": "2026-12-20T18:29:10Z"
+      },
+      "digest": "68c413da7a37ac8e49dae4da6b1ffaef0b99513c034e996118c9f01ad50b1962"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-lint-format-types-45cff5b-03276d62",
+      "project": "one-small-ai-workforce",
+      "gates": [
+        "automated-checks"
+      ],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "lint-format-types",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "a193c0aec0fb2931",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:10Z",
+      "result": "inconclusive",
+      "summary": "lint, format and types: project code was not executed",
+      "failureReason": "execution is disabled for this run (pass --execute in an isolated job to run project commands)",
+      "checks": [],
+      "artifacts": [],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:10Z"
+      },
+      "digest": "aae52e3d1a8ba360f879583cc7d779cdc9b542cfc1a2cbf81e8dd68e8c06f940"
+    },
+    {
+      "schema": 1,
+      "id": "ev-one-small-ai-workforce-repo-structure-45cff5b-886654eb",
+      "project": "one-small-ai-workforce",
+      "gates": [],
+      "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
+      "commitSha": "45cff5bfb8ffe680516c707cfc3e59e848e018db",
+      "ref": null,
+      "collector": {
+        "name": "repo-structure",
+        "version": "1.0.0"
+      },
+      "policyHash": "823b0544f445e395fce69af92db9032599ded2db7474cc36d338d33947143e54",
+      "cacheKey": "9d0c9bbc7259d6a8",
+      "execute": false,
+      "executedAt": "2026-12-13T18:29:10Z",
+      "result": "inconclusive",
+      "summary": "repository structure: 4 of 5 check(s) passed; 1 not run or inconclusive",
+      "failureReason": "not run or inconclusive: license (absent)",
+      "checks": [
+        {
+          "name": "package.json",
+          "result": "pass",
+          "detail": "one-small-ai-workforce@0.1.0 (private)"
+        },
+        {
+          "name": "lockfile",
+          "result": "pass",
+          "detail": "package-lock.json"
+        },
+        {
+          "name": "readme",
+          "result": "pass",
+          "detail": "README.md"
+        },
+        {
+          "name": "license",
+          "result": "inconclusive",
+          "detail": "absent"
+        },
+        {
+          "name": "workflows",
+          "result": "pass",
+          "detail": "ci.yml"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "file-list",
+          "sha256": "199adc01e6430eaab44e69ef77bd7f3bf4a9534981d38bfe71b2a07b268f4a9b",
+          "ref": "83 files"
+        }
+      ],
+      "reproduce": null,
+      "provenance": {
+        "collectorIdentity": "One Small Engineering Verify",
+        "executor": "github-actions",
+        "runUrl": "https://github.com/WasteOfADrumBum/one-small-engineering/actions/runs/49147009396/attempts/1",
+        "invokedBy": "GitHub Actions Engineering orchestrator (schedule)",
+        "toolchain": {
+          "node": "24.22.3",
+          "npm": "11.19.1",
+          "os": "linux"
+        }
+      },
+      "freshness": {
+        "policy": "commit-bound; expires 30 day(s) after collection",
+        "expiresAt": "2027-01-12T18:29:10Z"
+      },
+      "digest": "3865262c8e703c5c6e58962bfeae4e3a5ea47ac1536da8043f9ee6283b867b8a"
     }
   ]
 }

@@ -1,37 +1,37 @@
 {
   "kind": "one-small-engineering/verification-project",
-  "asOf": "2026-11-11T13:12:06Z",
+  "asOf": "2026-12-28T06:53:55Z",
   "id": "one-small-photography",
   "name": "One Small Photography",
   "tier": "showcase",
   "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
   "target": {
-    "sha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+    "sha": "225090c8e2400e34664d581292aea634465f655a",
     "source": "live head of main",
-    "liveSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
-    "drift": "registry snapshot is 2471b18; live head is fa2d17f (registry sync refreshes it)"
+    "liveSha": "225090c8e2400e34664d581292aea634465f655a",
+    "drift": null
   },
   "readiness": {
-    "percentage": 100,
-    "previousPercentage": 100,
+    "percentage": 0,
+    "previousPercentage": 0,
     "applicableGates": 10,
-    "verifiedGates": 10,
-    "eligibility": "released",
+    "verifiedGates": 0,
+    "eligibility": "not-eligible",
     "ownershipValid": true
   },
   "gateStates": {
-    "independently_verified": 10,
+    "independently_verified": 0,
     "passed_by_builder": 0,
-    "failed": 0,
-    "inconclusive": 0,
+    "failed": 1,
+    "inconclusive": 9,
     "not_tested": 0,
     "not_applicable": 0
   },
   "gates": [
     {
       "id": "scope-complete",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -39,148 +39,254 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "current evidence: photo-closeout-pr-29 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "automated-checks",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "full",
       "manualReviewRequired": false,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-build-test-fa2d17f-6207ff46",
+          "id": "ev-one-small-photography-build-test-225090c-4bdaf1b7",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:21Z",
+          "executedAt": "2026-12-26T06:30:08Z",
           "summary": "build and test: project code was not executed"
         },
         {
-          "id": "ev-one-small-photography-ci-results-fa2d17f-05128f81",
+          "id": "ev-one-small-photography-ci-results-225090c-23cf0c6e",
           "collector": "ci-results",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:56Z",
-          "summary": "CI results: not readable"
+          "result": "pass",
+          "executedAt": "2026-12-26T06:30:08Z",
+          "summary": "CI check runs: 13 check(s) passed"
         },
         {
-          "id": "ev-one-small-photography-lint-format-types-fa2d17f-5a25ef9a",
+          "id": "ev-one-small-photography-lint-format-types-225090c-11ef6285",
           "collector": "lint-format-types",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:21Z",
+          "executedAt": "2026-12-26T06:30:08Z",
           "summary": "lint, format and types: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-photography-lint-format-types-45a74ba-040ed0be",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-ci-results-7264f1c-03d7fba2",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-1c559c0f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-build-test-7264f1c-a401a8d6",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-1883a99f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-lint-format-types-7264f1c-e9f3b00a",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-lint-format-types-45a74ba-e909ffaa",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-build-test-dcd4bf9-45e543b8",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-469ea48f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-ci-results-dcd4bf9-c0393aba",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-lint-format-types-dcd4bf9-eb24f714",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-build-test-c1b9f3f-bac30c70",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-ci-results-c1b9f3f-c665be4c",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-lint-format-types-c1b9f3f-6705588c",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-build-test-78bb12e-f07b86e1",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-ci-results-78bb12e-99cb2522",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-lint-format-types-78bb12e-34c93fe9",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-build-test-a32ca44-2e013c9f",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-ci-results-a32ca44-d4929b02",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-lint-format-types-a32ca44-d5f22679",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-ci-main is 66 days old (window 30 days)",
+        "current evidence: photo-ci-run-c850853 is 55 days old (window 30 days)",
+        "current evidence: photo-ci-run-e3bc6d2 is 55 days old (window 30 days)",
+        "current evidence: photo-ci-run-d70f75f is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "security-privacy-review",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "failed",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-secret-scan-fa2d17f-ea7ed43e",
+          "id": "ev-one-small-photography-dependency-audit-225090c-5340396e",
+          "collector": "dependency-audit",
+          "result": "pass",
+          "executedAt": "2026-12-26T06:30:10Z",
+          "summary": "dependency audit: critical 0, high 0, moderate 9, low 0, info 0"
+        },
+        {
+          "id": "ev-one-small-photography-secret-scan-225090c-a8696839",
           "collector": "secret-scan",
-          "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:22Z",
-          "summary": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive"
+          "result": "fail",
+          "executedAt": "2026-12-26T06:30:10Z",
+          "summary": "secret scan: 1 of 3 check(s) failed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-photography-dependency-audit-fa2d17f-7b1ff911",
-          "reason": "expired 2026-11-04"
+          "id": "ev-one-small-photography-dependency-audit-7264f1c-8204d296",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-dependency-audit-45a74ba-e4c11401",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-secret-scan-7264f1c-10256bf3",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-secret-scan-45a74ba-3a0e0c19",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-dependency-audit-dcd4bf9-4e2f9253",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-dependency-audit-45a74ba-c75a1f11",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-secret-scan-dcd4bf9-b6777e1a",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-secret-scan-45a74ba-38ccfe10",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-dependency-audit-c1b9f3f-7b9fe945",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-secret-scan-c1b9f3f-5d88d5c5",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-dependency-audit-78bb12e-27d6608e",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-secret-scan-78bb12e-4a9fba67",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-dependency-audit-a32ca44-6c5a80f5",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-secret-scan-a32ca44-05600b03",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "current evidence: photo-closeout-pr-22 is 55 days old (window 30 days)",
+        "current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "wcag-22-aa",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-accessibility-fa2d17f-1abce92c",
+          "id": "ev-one-small-photography-accessibility-225090c-b27d0b79",
           "collector": "accessibility",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:22Z",
-          "summary": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive"
+          "executedAt": "2026-12-26T06:30:10Z",
+          "summary": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-photography-accessibility-45a74ba-5ad5aff3",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-accessibility-7264f1c-c4c308be",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-accessibility-45a74ba-933f23e4",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-accessibility-dcd4bf9-4125a9b6",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-accessibility-c1b9f3f-eae2a1b7",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-accessibility-78bb12e-15e0120e",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-accessibility-a32ca44-3f1dc585",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "current evidence: photo-closeout-pr-28 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "keyboard-screen-reader",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -188,14 +294,18 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "responsive-layouts",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -203,105 +313,172 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "critical-workflows",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-build-test-fa2d17f-6207ff46",
+          "id": "ev-one-small-photography-build-test-225090c-4bdaf1b7",
           "collector": "build-test",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:21Z",
+          "executedAt": "2026-12-26T06:30:08Z",
           "summary": "build and test: project code was not executed"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-1c559c0f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-build-test-7264f1c-a401a8d6",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-1883a99f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-build-test-dcd4bf9-45e543b8",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-build-test-45a74ba-469ea48f",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-build-test-c1b9f3f-bac30c70",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-build-test-78bb12e-f07b86e1",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-build-test-a32ca44-2e013c9f",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: one-small-photography-owner-report-2026-11-02 is 55 days old (window 30 days)",
+        "current evidence: photo-smoke-run-c850853 is 55 days old (window 30 days)",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "production-deployment",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-deployment-health-fa2d17f-f67b9da9",
+          "id": "ev-one-small-photography-deployment-health-225090c-a5486776",
           "collector": "deployment-health",
-          "result": "unavailable",
-          "executedAt": "2026-10-28T21:06:58Z",
-          "summary": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive"
+          "result": "inconclusive",
+          "executedAt": "2026-12-28T06:42:41Z",
+          "summary": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive"
         }
       ],
-      "staleEvidence": [],
+      "staleEvidence": [
+        {
+          "id": "ev-one-small-photography-deployment-health-225090c-dac6f940",
+          "reason": "expired 2026-12-28"
+        },
+        {
+          "id": "ev-one-small-photography-deployment-health-225090c-d9a5a663",
+          "reason": "expired 2026-12-27"
+        },
+        {
+          "id": "ev-one-small-photography-deployment-health-7264f1c-c0f44124",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-deployment-health-7264f1c-099105f9",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-deployment-health-dcd4bf9-020cbbbb",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+        }
+      ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-vercel-e3bc6d2 is 55 days old (window 30 days)",
+        "current evidence: one-small-photography-vercel-c850853 is 55 days old (window 30 days)",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "documentation-accurate",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "partial",
       "manualReviewRequired": true,
       "humanOnly": false,
       "collectorEvidence": [
         {
-          "id": "ev-one-small-photography-documentation-fa2d17f-25b82d41",
+          "id": "ev-one-small-photography-documentation-225090c-4922ffae",
           "collector": "documentation",
           "result": "inconclusive",
-          "executedAt": "2026-10-28T21:04:22Z",
+          "executedAt": "2026-12-26T06:30:12Z",
           "summary": "documentation: 3 of 4 check(s) passed; 1 not run or inconclusive"
         }
       ],
       "staleEvidence": [
         {
-          "id": "ev-one-small-photography-documentation-45a74ba-a1411b23",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-documentation-7264f1c-67860aac",
+          "reason": "collected for 7264f1c, not the evaluated commit 225090c"
         },
         {
-          "id": "ev-one-small-photography-documentation-45a74ba-34cb2a4c",
-          "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+          "id": "ev-one-small-photography-documentation-dcd4bf9-4126f8de",
+          "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-documentation-c1b9f3f-686f8702",
+          "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-documentation-78bb12e-1a415344",
+          "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+        },
+        {
+          "id": "ev-one-small-photography-documentation-a32ca44-4ee96305",
+          "reason": "collected for a32ca44, not the evaluated commit 225090c"
         }
       ],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence",
+        "current evidence: photo-release-record-d70f75f is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     },
     {
       "id": "no-release-blockers",
-      "state": "independently_verified",
-      "engineState": "verified",
+      "state": "inconclusive",
+      "engineState": "unknown_stale",
       "applicable": true,
       "automation": "none",
       "manualReviewRequired": true,
@@ -309,101 +486,308 @@
       "collectorEvidence": [],
       "staleEvidence": [],
       "verifications": [],
-      "missingVerification": false,
-      "missing": [],
-      "nextAction": null
+      "missingVerification": true,
+      "missing": [
+        "current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days)",
+        "registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex"
+      ],
+      "nextAction": "Re-collect evidence for the current release candidate and have the verifier re-check it."
     }
   ],
-  "missingVerification": [],
+  "missingVerification": [
+    "scope-complete",
+    "automated-checks",
+    "security-privacy-review",
+    "wcag-22-aa",
+    "keyboard-screen-reader",
+    "responsive-layouts",
+    "critical-workflows",
+    "production-deployment",
+    "documentation-accurate",
+    "no-release-blockers"
+  ],
   "staleEvidence": [
     {
-      "id": "ev-one-small-photography-lint-format-types-45a74ba-040ed0be",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-ci-results-7264f1c-03d7fba2",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-build-test-45a74ba-1c559c0f",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-build-test-7264f1c-a401a8d6",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-build-test-45a74ba-1883a99f",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-lint-format-types-7264f1c-e9f3b00a",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-lint-format-types-45a74ba-e909ffaa",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-build-test-dcd4bf9-45e543b8",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-build-test-45a74ba-469ea48f",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-ci-results-dcd4bf9-c0393aba",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-dependency-audit-fa2d17f-7b1ff911",
-      "reason": "expired 2026-11-04"
+      "id": "ev-one-small-photography-lint-format-types-dcd4bf9-eb24f714",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-dependency-audit-45a74ba-e4c11401",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-build-test-c1b9f3f-bac30c70",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-secret-scan-45a74ba-3a0e0c19",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-ci-results-c1b9f3f-c665be4c",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-dependency-audit-45a74ba-c75a1f11",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-lint-format-types-c1b9f3f-6705588c",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-secret-scan-45a74ba-38ccfe10",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-build-test-78bb12e-f07b86e1",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-accessibility-45a74ba-5ad5aff3",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-ci-results-78bb12e-99cb2522",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-accessibility-45a74ba-933f23e4",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-lint-format-types-78bb12e-34c93fe9",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-documentation-45a74ba-a1411b23",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-build-test-a32ca44-2e013c9f",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
     },
     {
-      "id": "ev-one-small-photography-documentation-45a74ba-34cb2a4c",
-      "reason": "collected for 45a74ba, not the evaluated commit fa2d17f"
+      "id": "ev-one-small-photography-ci-results-a32ca44-d4929b02",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-lint-format-types-a32ca44-d5f22679",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-dependency-audit-7264f1c-8204d296",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-secret-scan-7264f1c-10256bf3",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-dependency-audit-dcd4bf9-4e2f9253",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-secret-scan-dcd4bf9-b6777e1a",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-dependency-audit-c1b9f3f-7b9fe945",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-secret-scan-c1b9f3f-5d88d5c5",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-dependency-audit-78bb12e-27d6608e",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-secret-scan-78bb12e-4a9fba67",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-dependency-audit-a32ca44-6c5a80f5",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-secret-scan-a32ca44-05600b03",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-accessibility-7264f1c-c4c308be",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-accessibility-dcd4bf9-4125a9b6",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-accessibility-c1b9f3f-eae2a1b7",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-accessibility-78bb12e-15e0120e",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-accessibility-a32ca44-3f1dc585",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-deployment-health-225090c-dac6f940",
+      "reason": "expired 2026-12-28"
+    },
+    {
+      "id": "ev-one-small-photography-deployment-health-225090c-d9a5a663",
+      "reason": "expired 2026-12-27"
+    },
+    {
+      "id": "ev-one-small-photography-deployment-health-7264f1c-c0f44124",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-deployment-health-7264f1c-099105f9",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-deployment-health-dcd4bf9-020cbbbb",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-documentation-7264f1c-67860aac",
+      "reason": "collected for 7264f1c, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-documentation-dcd4bf9-4126f8de",
+      "reason": "collected for dcd4bf9, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-documentation-c1b9f3f-686f8702",
+      "reason": "collected for c1b9f3f, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-documentation-78bb12e-1a415344",
+      "reason": "collected for 78bb12e, not the evaluated commit 225090c"
+    },
+    {
+      "id": "ev-one-small-photography-documentation-a32ca44-4ee96305",
+      "reason": "collected for a32ca44, not the evaluated commit 225090c"
     }
   ],
-  "blockers": [],
+  "blockers": [
+    {
+      "id": "auto-critical-workflows-unverified",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "workflow",
+      "description": "Critical workflows are not independently verified (critical-workflows)."
+    },
+    {
+      "id": "auto-stale-automated-checks",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "automated-checks: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-ci-main is 66 days old (window 30 days); current evidence: photo-ci-run-c850853 is 55 days old (window 30 days); current evidence: photo-ci-run-e3bc6d2 is 55 days old (window 30 days); current evidence: photo-ci-run-d70f75f is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-critical-workflows",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "critical-workflows: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: one-small-photography-owner-report-2026-11-02 is 55 days old (window 30 days); current evidence: photo-smoke-run-c850853 is 55 days old (window 30 days); current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-documentation-accurate",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "documentation-accurate: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-keyboard-screen-reader",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "keyboard-screen-reader: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-no-release-blockers",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "no-release-blockers: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-production-deployment",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "production-deployment: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-vercel-e3bc6d2 is 55 days old (window 30 days); current evidence: one-small-photography-vercel-c850853 is 55 days old (window 30 days); current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-responsive-layouts",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "responsive-layouts: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-scope-complete",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "scope-complete: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); current evidence: photo-closeout-pr-29 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-security-privacy-review",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "security-privacy-review: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); current evidence: photo-closeout-pr-22 is 55 days old (window 30 days); current evidence: photo-owner-report-2026-11-03 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    },
+    {
+      "id": "auto-stale-wcag-22-aa",
+      "origin": "derived",
+      "severity": "unclassified",
+      "blocks": "release",
+      "category": "stale-evidence",
+      "description": "wcag-22-aa: current evidence: one-small-photography-owner-final-verification-2026-11-03 is 54 days old (window 30 days); independent re-check of the builder-reported result, recorded by the verifier as its own pass evidence; current evidence: photo-release-record-d70f75f is 54 days old (window 30 days); current evidence: photo-closeout-pr-28 is 54 days old (window 30 days); registry notes: Joshua Small, assigned independent human verifier, confirmed his recorded manual checks and accepted the linked evidence for this gate in the final closeout attestation. The prior source evidence keeps its builder/owner-reported provenance; no tests are represented as newly run by Codex."
+    }
+  ],
   "blockersBySeverity": {
-    "critical": 0,
+    "critical": 1,
     "high": 0,
     "medium": 0,
     "low": 0,
-    "unclassified": 0
+    "unclassified": 11
   },
   "mergeEligible": false,
-  "releaseEligible": true,
+  "releaseEligible": false,
   "lastVerification": null,
-  "lastCollection": "2026-10-28T21:06:58Z",
-  "nextAction": "None",
+  "lastCollection": "2026-12-28T06:42:41Z",
+  "nextAction": "Fix secret-scan at 225090c: secret scan: 1 of 3 check(s) failed.",
   "findings": [
     {
-      "id": "one-small-photography:accessibility:fa2d17f",
+      "id": "one-small-photography:accessibility:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "accessibility",
-      "evidenceId": "ev-one-small-photography-accessibility-fa2d17f-1abce92c",
+      "evidenceId": "ev-one-small-photography-accessibility-225090c-b27d0b79",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
         "wcag-22-aa"
       ],
       "releaseImpact": "blocks verification of wcag-22-aa",
-      "title": "accessibility: 0 of 3 check(s) passed; 3 not run or inconclusive",
+      "title": "accessibility: 1 of 3 check(s) passed; 2 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-photography --collector accessibility",
       "rootCause": null,
-      "failureReason": "not run or inconclusive: automated accessibility tooling (none declared in package.json); automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
+      "failureReason": "not run or inconclusive: automated accessibility run (no automated accessibility command is configured for this project); manual review (Keyboard, screen reader, zoom and contrast review by a person is required for WCAG 2.2 AA.)",
       "proposedFix": null,
       "acceptance": "The accessibility collector reports pass at the new commit, and the verifier records it for wcag-22-aa.",
       "verification": [
@@ -411,12 +795,12 @@
       ]
     },
     {
-      "id": "one-small-photography:build-test:fa2d17f",
+      "id": "one-small-photography:build-test:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "build-test",
-      "evidenceId": "ev-one-small-photography-build-test-fa2d17f-6207ff46",
+      "evidenceId": "ev-one-small-photography-build-test-225090c-4bdaf1b7",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -436,45 +820,22 @@
       ]
     },
     {
-      "id": "one-small-photography:ci-results:fa2d17f",
+      "id": "one-small-photography:deployment-health:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
-      "collector": "ci-results",
-      "evidenceId": "ev-one-small-photography-ci-results-fa2d17f-05128f81",
-      "kind": "access",
-      "severity": "unclassified",
-      "gates": [
-        "automated-checks"
-      ],
-      "releaseImpact": "blocks verification of automated-checks",
-      "title": "CI results: not readable",
-      "reproduction": "node scripts/verify/cli.mjs run --project one-small-photography --collector ci-results",
-      "rootCause": null,
-      "failureReason": "check runs: the token was rejected (HTTP 401); it is missing, expired or revoked",
-      "proposedFix": null,
-      "acceptance": "The ci-results collector reports pass at the new commit, and the verifier records it for automated-checks.",
-      "verification": [
-        "automated-checks: re-executed by the verifier"
-      ]
-    },
-    {
-      "id": "one-small-photography:deployment-health:fa2d17f",
-      "project": "one-small-photography",
-      "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "deployment-health",
-      "evidenceId": "ev-one-small-photography-deployment-health-fa2d17f-f67b9da9",
-      "kind": "access",
-      "severity": "unclassified",
+      "evidenceId": "ev-one-small-photography-deployment-health-225090c-a5486776",
+      "kind": "evidence-gap",
+      "severity": "low",
       "gates": [
         "production-deployment"
       ],
       "releaseImpact": "blocks verification of production-deployment",
-      "title": "deployment health: 0 of 2 check(s) passed; 2 not run or inconclusive",
+      "title": "deployment health: 2 of 3 check(s) passed; 1 not run or inconclusive",
       "reproduction": "node scripts/verify/cli.mjs run --project one-small-photography --collector deployment-health",
       "rootCause": null,
-      "failureReason": "could not reach https://one-small-photography.vercel.app from this runner",
+      "failureReason": "not run or inconclusive: deployed revision matches the commit (the deployed revision is not exposed to an anonymous check; the verifier confirms it in the hosting dashboard)",
       "proposedFix": null,
       "acceptance": "The deployment-health collector reports pass at the new commit, and the verifier records it for production-deployment.",
       "verification": [
@@ -482,12 +843,12 @@
       ]
     },
     {
-      "id": "one-small-photography:documentation:fa2d17f",
+      "id": "one-small-photography:documentation:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "documentation",
-      "evidenceId": "ev-one-small-photography-documentation-fa2d17f-25b82d41",
+      "evidenceId": "ev-one-small-photography-documentation-225090c-4922ffae",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -505,12 +866,12 @@
       ]
     },
     {
-      "id": "one-small-photography:lint-format-types:fa2d17f",
+      "id": "one-small-photography:lint-format-types:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "lint-format-types",
-      "evidenceId": "ev-one-small-photography-lint-format-types-fa2d17f-5a25ef9a",
+      "evidenceId": "ev-one-small-photography-lint-format-types-225090c-11ef6285",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [
@@ -528,12 +889,12 @@
       ]
     },
     {
-      "id": "one-small-photography:repo-structure:fa2d17f",
+      "id": "one-small-photography:repo-structure:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "repo-structure",
-      "evidenceId": "ev-one-small-photography-repo-structure-fa2d17f-12f4047a",
+      "evidenceId": "ev-one-small-photography-repo-structure-225090c-5cb76035",
       "kind": "evidence-gap",
       "severity": "low",
       "gates": [],
@@ -547,22 +908,22 @@
       "verification": []
     },
     {
-      "id": "one-small-photography:secret-scan:fa2d17f",
+      "id": "one-small-photography:secret-scan:225090c",
       "project": "one-small-photography",
       "repository": "https://github.com/WasteOfADrumBum/one-small-photography",
-      "commitSha": "fa2d17fd66ee9bb3d92473dc68a6818ea284711b",
+      "commitSha": "225090c8e2400e34664d581292aea634465f655a",
       "collector": "secret-scan",
-      "evidenceId": "ev-one-small-photography-secret-scan-fa2d17f-ea7ed43e",
-      "kind": "evidence-gap",
-      "severity": "low",
+      "evidenceId": "ev-one-small-photography-secret-scan-225090c-a8696839",
+      "kind": "defect",
+      "severity": "critical",
       "gates": [
         "security-privacy-review"
       ],
       "releaseImpact": "blocks verification of security-privacy-review",
-      "title": "secret scan: 2 of 3 check(s) passed; 1 not run or inconclusive",
+      "title": "secret scan: 1 of 3 check(s) failed",
       "reproduction": "node scripts/verify/cli.mjs collect --project <id> --collector secret-scan",
-      "rootCause": null,
-      "failureReason": "not run or inconclusive: credential-shaped values in tests and docs (needs human review (often deliberate fixtures): .github/workflows/ci.yml:42 (credentials in URL))",
+      "rootCause": "credential patterns outside tests and docs: .gitleaks.toml:10 (credentials in URL)",
+      "failureReason": "failed: credential patterns outside tests and docs",
       "proposedFix": null,
       "acceptance": "The secret-scan collector reports pass at the new commit, and the verifier records it for security-privacy-review.",
       "verification": [
@@ -571,38 +932,168 @@
     }
   ],
   "verifications": [],
-  "relatedPullRequests": [
-    {
-      "number": 31,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/31",
-      "draft": false
-    },
-    {
-      "number": 34,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/34",
-      "draft": false
-    },
-    {
-      "number": 35,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/35",
-      "draft": false
-    },
-    {
-      "number": 36,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/36",
-      "draft": false
-    },
-    {
-      "number": 37,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/37",
-      "draft": false
-    },
-    {
-      "number": 43,
-      "url": "https://github.com/WasteOfADrumBum/one-small-photography/pull/43",
-      "draft": false
-    }
-  ],
+  "relatedPullRequests": [],
   "remediation": [],
-  "verificationRequests": []
+  "verificationRequests": [
+    {
+      "gate": "scope-complete",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "automated-checks",
+      "automation": "full",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-build-test-225090c-4bdaf1b7",
+          "digest": "2bd76b922fcbbd540e44b115086e478fa67363f9376bd73059002d46ed076bc1",
+          "collector": "build-test",
+          "result": "inconclusive"
+        },
+        {
+          "id": "ev-one-small-photography-ci-results-225090c-23cf0c6e",
+          "digest": "a90e99d3c4216ecb283ac0447024fc120fd77d54e2b0242b64f6bcee31df0eb7",
+          "collector": "ci-results",
+          "result": "pass"
+        },
+        {
+          "id": "ev-one-small-photography-lint-format-types-225090c-11ef6285",
+          "digest": "ae0be1bd54d55e5199f92976de280dacda73cc459b23df185c9b4d411f68f2e7",
+          "collector": "lint-format-types",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "re-executed",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "security-privacy-review",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-dependency-audit-225090c-5340396e",
+          "digest": "57169e925d8199c2b12c29bb4755c7641fd2b93770fdb6c266355c7e60c4ed4b",
+          "collector": "dependency-audit",
+          "result": "pass"
+        },
+        {
+          "id": "ev-one-small-photography-secret-scan-225090c-a8696839",
+          "digest": "90f3ae6c4279c509be33102c18aab1a17b5a8aa9bb3965f76d8ed30bbdedb763",
+          "collector": "secret-scan",
+          "result": "fail"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "wcag-22-aa",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-accessibility-225090c-b27d0b79",
+          "digest": "c90de0488752075acfe692e2e4212384011fb519f4412cfc1c62288e34335b22",
+          "collector": "accessibility",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "keyboard-screen-reader",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "responsive-layouts",
+      "automation": "none",
+      "humanOnly": false,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    },
+    {
+      "gate": "critical-workflows",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-build-test-225090c-4bdaf1b7",
+          "digest": "2bd76b922fcbbd540e44b115086e478fa67363f9376bd73059002d46ed076bc1",
+          "collector": "build-test",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "production-deployment",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-deployment-health-225090c-a5486776",
+          "digest": "a6953b22625af24a1e4055c4125b901f7b04553c6caca473646a6eb6bf0254f2",
+          "collector": "deployment-health",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "documentation-accurate",
+      "automation": "partial",
+      "humanOnly": false,
+      "evidence": [
+        {
+          "id": "ev-one-small-photography-documentation-225090c-4922ffae",
+          "digest": "eef3f8ee71b734c7d1398eedb9d8ff6d449b077a8c021e50c17b4b43e4f6eca9",
+          "collector": "documentation",
+          "result": "inconclusive"
+        }
+      ],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "ready for verifier"
+    },
+    {
+      "gate": "no-release-blockers",
+      "automation": "none",
+      "humanOnly": true,
+      "evidence": [],
+      "missingCollectors": [],
+      "method": "manual-test",
+      "routedTo": "Joshua Small",
+      "status": "manual verification only"
+    }
+  ]
 }
